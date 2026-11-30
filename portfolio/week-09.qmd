@@ -18,68 +18,116 @@ Membangun desired state bersama target dan menghubungkannya dengan solution seca
 - Feature–benefit–value–outcome chain.
 - Risk, evidence threshold, response, dan adaptation.
 
-## Current dan desired state
+## Konteks performance
 
-Dalam kegiatan Finguard (*Financial with Vanguard*), saya berkomunikasi secara langsung dengan guru dan kepala sekolah SMA untuk memperoleh izin melaksanakan edukasi literasi keuangan bagi siswa. Komunikasi ini menjadi bagian penting karena keberhasilan kegiatan tidak hanya bergantung pada kesiapan panitia, tetapi juga pada persetujuan dan kesesuaian kegiatan dengan kebutuhan sekolah.
+**Tanggal dan setting:** Sekitar Maret 2026, bertemu langsung di sebuah SMA. Konteksnya kegiatan Finguard (*Financial with Vanguard*), yaitu edukasi singkat tentang saham dan literasi keuangan untuk siswa SMA.
+
+**Persons dan relationship:** Aku sebagai perwakilan panitia Finguard, guru BK, dan guru pendamping ekskul saham di sekolah tersebut. Hubungannya formal: aku pihak luar yang meminta izin, dan mereka pihak sekolah yang berwenang memberi izin dan mengatur waktu siswa. Identitas sekolah dan guru tidak disebut.
+
+**Objective dan initial state:** Objective-nya adalah sekolah memberi izin agar Finguard bisa memberikan pendidikan singkat tentang saham kepada siswa. Initial state: pihak sekolah belum mengenal program Finguard dan belum punya alasan untuk memberi waktu kepada pihak luar.
+
+## Current dan desired state
 
 | Elemen | Rumusan |
 |---|---|
-| Current state | Pelaksanaan edukasi literasi keuangan di lingkungan sekolah membutuhkan koordinasi dan persetujuan pihak sekolah terlebih dahulu. |
-| Desired state | Pihak sekolah memahami tujuan dan manfaat Finguard serta memberikan izin agar edukasi literasi keuangan dapat dilaksanakan kepada siswa. |
-| Value | Siswa mendapatkan kesempatan untuk memahami pengelolaan keuangan sejak dini, sedangkan sekolah memperoleh kegiatan edukatif tambahan yang mendukung pengetahuan siswa. |
-| Acceptable risk | Kegiatan tidak dilaksanakan tanpa persetujuan sekolah atau apabila waktu pelaksanaannya mengganggu kegiatan belajar mengajar. |
-| Evidence threshold | Adanya persetujuan pihak sekolah dan kejelasan mengenai waktu serta teknis pelaksanaan kegiatan. |
+| Current state | Sekolah sudah memiliki ekskul saham dan literasi ekonomi di sekolah sudah cukup baik, tetapi belum ada kegiatan Finguard. Kegiatan dari pihak luar membutuhkan persetujuan guru terlebih dahulu. |
+| Desired state | Guru BK dan pendamping ekskul saham memahami tujuan dan manfaat Finguard, lalu memberi izin dengan waktu yang tidak mengganggu pelajaran. |
+| Value bagi sekolah | Siswa, terutama yang tertarik pada saham, mendapat pengalaman belajar tambahan yang melengkapi literasi ekonomi yang sudah ada. |
+| Acceptable risk | Kegiatan tidak dilaksanakan tanpa persetujuan sekolah atau apabila waktunya mengganggu kegiatan belajar mengajar. |
+| Evidence threshold | Persetujuan guru, serta kejelasan waktu dan teknis pelaksanaan. |
 
 ## Feature–benefit–value–outcome chain
 
-`Edukasi literasi keuangan melalui Finguard` → siswa memperoleh materi dan pengalaman belajar mengenai keuangan → siswa memahami dasar pengelolaan keuangan → siswa lebih bijak dalam mengambil keputusan finansial → meningkatnya kesadaran literasi keuangan di kalangan siswa SMA.
+`Edukasi singkat tentang saham melalui Finguard` → siswa memperoleh materi dan pengalaman belajar tentang saham → siswa memahami dasar investasi dan pengelolaan keuangan → siswa lebih bijak dalam mengambil keputusan finansial → kesadaran literasi keuangan siswa SMA meningkat.
 
-Rangkaian tersebut merupakan hipotesis mengenai manfaat kegiatan. Keberhasilan penyampaian materi belum tentu secara langsung menunjukkan perubahan perilaku peserta. Oleh karena itu, dampak kegiatan tetap perlu dilihat melalui pelaksanaan dan evaluasi setelah edukasi berlangsung.
+Rangkaian ini adalah hipotesis manfaat. Persetujuan sekolah dan penyampaian materi belum membuktikan perubahan perilaku peserta. Dampaknya perlu dilihat melalui evaluasi setelah kegiatan.
 
-## Evidence: Percakapan dan response
+## Evidence
 
-Dalam proses perizinan Finguard, saya melakukan komunikasi langsung dengan guru dan kepala sekolah. Saya perlu menjelaskan tujuan kegiatan, manfaat yang ingin diberikan kepada siswa, serta rencana pelaksanaannya agar pihak sekolah dapat memahami program yang kami tawarkan.
+::: {.evidence-block}
+**1. Pitch yang disampaikan** (rekonstruksi dari ingatan, bukan rekaman)
 
-Hal yang menjadi perhatian saya adalah bahwa pihak sekolah memiliki pertimbangan tersendiri sebelum menerima kegiatan dari pihak luar. Karena itu, saya tidak bisa hanya berfokus pada kebutuhan panitia untuk menyelenggarakan program, tetapi juga perlu mempertimbangkan manfaat dan kesesuaian kegiatan bagi sekolah.
+Aku meminta izin untuk memberikan pendidikan singkat tentang saham kepada siswa SMA. Aku menyampaikan rincian lengkap kegiatan:
 
-**Fokus komunikasi:**
+- rencana acara (alur dan materi edukasi saham);
+- usulan waktu pelaksanaan;
+- kebutuhan tempat.
 
-- Menjelaskan identitas dan tujuan program Finguard.
-- Menyampaikan bahwa kegiatan berfokus pada edukasi literasi keuangan bagi siswa SMA.
-- Menjelaskan manfaat yang diharapkan dari kegiatan.
-- Berkoordinasi dengan guru dan kepala sekolah mengenai perizinan serta pelaksanaan kegiatan.
+**2. Respons guru BK dan pendamping ekskul saham** (rekonstruksi dari ingatan)
 
-**Response dan adaptation:**
+| Giliran | Pembicara | Isi pokok |
+|---|---|---|
+| 1 | Aku | Meminta izin memberikan pendidikan singkat tentang saham kepada siswa, dan menyampaikan rencana acara, usulan waktu, dan kebutuhan tempat. |
+| 2 | Guru BK dan pendamping ekskul saham | Menanggapi dengan baik dan sangat antusias, karena literasi ekonomi di sekolah sudah diberikan cukup baik. Mereka meminta waktu pemaparan digeser ke luar jam pelajaran. |
+| 3 | Aku | Menerima perubahan waktu tersebut dan menyesuaikan jadwal kegiatan. |
 
-Dari pengalaman tersebut, saya memahami bahwa menyampaikan tujuan program saja belum cukup. Pihak sekolah juga perlu mengetahui alasan kegiatan tersebut relevan bagi siswa dan bagaimana pelaksanaannya dapat disesuaikan dengan kondisi sekolah.
+**3. Hasil**
 
-Saya kemudian memandang perizinan bukan sekadar proses administratif, melainkan kesempatan untuk membangun kesepahaman antara tujuan panitia dan kebutuhan pihak sekolah. Pendekatan komunikasi perlu berfokus pada manfaat yang dapat diterima siswa dan sekolah, bukan hanya pada keberhasilan program dari sisi penyelenggara.
+- Izin diberikan karena pihak sekolah menilai programnya baik dan panitia bisa menyesuaikan waktu mereka. Syaratnya, pemaparan dilakukan di luar jam pelajaran.
+- Kegiatan terlaksana di luar jam pelajaran dan diikuti sekitar 30 siswa (satu ruang kelas).
+- Pemahaman peserta dievaluasi dengan post-test. Secara agregat, sekitar 70% peserta lulus post-test. Hasil per peserta tidak ditampilkan untuk menjaga privasi.
+- Tidak ada surat izin atau foto yang ditampilkan di portfolio ini.
+
+**Kontribusi individual:** permintaan izin, penyampaian rincian kegiatan, dan penyesuaian jadwal dilakukan olehku sebagai perwakilan panitia Finguard.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Guru BK memperhatikan kepentingan siswa dan jam pelajaran. Pendamping ekskul saham relevan karena topiknya sesuai dengan ekskul yang ia dampingi. Keduanya memiliki authority atas izin dan waktu siswa. |
+| Objective & state | Objective: memperoleh izin. State berpindah dari belum mengenal Finguard menjadi **Desire**: mereka tidak hanya setuju, tetapi sangat antusias, karena kegiatan ini melengkapi literasi ekonomi yang sudah ada di sekolah. |
+| Repertoire & language | Pitch disampaikan langsung dan formal, dengan rincian konkret: rencana acara, waktu, dan kebutuhan tempat. Rincian ini membuat permintaan mudah dinilai dan menunjukkan kesiapan panitia. |
+| Response & adaptation | Respons positif, dengan satu syarat: waktu pemaparan di luar jam pelajaran. Aku menyesuaikan jadwal sesuai permintaan itu, sehingga kegiatan tidak mengganggu pembelajaran. |
+| Agreement/action | Izin diberikan dengan waktu di luar jam pelajaran, dan action terbukti: kegiatan terlaksana dengan sekitar 30 siswa (satu ruang kelas). |
+| Relationship outcome | Hubungan dengan pihak sekolah baik. Kesediaan menyesuaikan jadwal menunjukkan bahwa panitia menghormati aturan sekolah. |
 
 ## Risk dan evidence
 
-Risiko utama dalam pelaksanaan Finguard adalah tidak diperolehnya izin dari pihak sekolah atau adanya ketidaksesuaian jadwal kegiatan dengan aktivitas akademik.
+Risiko utama adalah tidak diperolehnya izin atau jadwal yang bentrok dengan kegiatan akademik. Risiko kedua terbukti muncul, karena sekolah meminta waktu di luar jam pelajaran, dan diatasi dengan menyesuaikan jadwal.
 
-Untuk mengantisipasi hal tersebut, beberapa hal yang perlu diperhatikan adalah:
+Langkah antisipasi yang dilakukan:
 
-1. Menjelaskan tujuan dan manfaat kegiatan secara jelas kepada pihak sekolah.
-2. Memastikan materi edukasi sesuai dengan sasaran peserta, yaitu siswa SMA.
-3. Melakukan koordinasi dengan guru dan kepala sekolah mengenai waktu serta teknis pelaksanaan.
-4. Mengikuti ketentuan dan keputusan pihak sekolah terkait perizinan kegiatan.
+1. Menyampaikan rencana acara, waktu, dan kebutuhan tempat secara lengkap sejak awal.
+2. Menyesuaikan topik dengan sekolah yang sudah memiliki ekskul saham.
+3. Mengikuti keputusan sekolah mengenai waktu pelaksanaan.
 
-Evidence keberhasilan pada tahap komunikasi adalah adanya persetujuan pihak sekolah dan kejelasan mengenai pelaksanaan kegiatan. Namun, persetujuan tersebut belum membuktikan bahwa literasi keuangan siswa telah meningkat. Dampak tersebut tetap perlu dievaluasi setelah kegiatan dilaksanakan.
+Persetujuan sekolah dan terlaksananya kegiatan dengan sekitar 30 siswa membuktikan keberhasilan tahap komunikasi. Pemahaman peserta sudah dievaluasi dengan post-test: sekitar 70% peserta lulus, sedangkan hasil per peserta tidak ditampilkan untuk menjaga privasi. Karena tidak ada pre-test sebagai pembanding, angka ini menunjukkan tingkat pemahaman setelah kegiatan, bukan besarnya peningkatan. Post-test juga hanya mengukur pemahaman sesaat setelah kegiatan, belum perubahan perilaku finansial.
+
+## Penggunaan AI
+
+- **Alat dan peran:** AI (Claude) dipakai untuk membantu menyusun struktur dokumen ini dan merapikan poin-poin cerita yang kuberikan.
+- **Yang tidak dibuat AI:** kejadian, isi pembicaraan, respons guru, dan hasil berasal dari pengalamanku sendiri. AI tidak dipakai untuk mengarang data atau isi percakapan.
+- **Privacy:** nama sekolah, guru, dan siswa tidak disebut. Hanya peran yang ditulis. Hasil post-test per peserta tidak ditampilkan; hanya persentase kelulusan agregat yang ditulis.
+- **Authority:** permintaan izin disampaikan kepada guru yang berwenang atas kegiatan siswa, dan keputusan waktu sepenuhnya mengikuti pihak sekolah.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Pihak sekolah antusias dan meminta waktu pemaparan di luar jam pelajaran.
+
+**Adaptation/replay:** Jadwal pemaparan digeser ke luar jam pelajaran sesuai permintaan sekolah.
+
+**Next practice:** menanyakan batasan waktu dan aturan sekolah lebih dulu sebelum mengusulkan jadwal, supaya usulan pertama sudah sesuai.
 
 ## Self-assessment
 
-| Dimensi | Skor | Evidence singkat |
+| Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Person & Character | 4 | Mempertimbangkan kepentingan sekolah dan siswa, bukan hanya kepentingan panitia untuk menyelenggarakan kegiatan. |
-| Objective & State | 4 | Memiliki tujuan komunikasi yang jelas, yaitu memperoleh izin dan membangun kesepahaman mengenai manfaat kegiatan. |
-| Repertoire, Language & AI | 3 | Menjelaskan program dan manfaat edukasi literasi keuangan dengan mempertimbangkan sudut pandang pihak sekolah. |
-| Response & Adaptation | 4 | Memahami bahwa pendekatan komunikasi perlu mempertimbangkan kebutuhan dan kondisi sekolah, bukan hanya rencana panitia. |
-| Agreement, Action & Relationship | 3 | Melakukan komunikasi dan koordinasi langsung dengan guru serta kepala sekolah untuk membangun persetujuan pelaksanaan kegiatan. |
+| Person & Character | 4 | Menghubungi guru BK dan pendamping ekskul saham, yang relevan dan berwenang; mempertimbangkan kepentingan sekolah, bukan hanya panitia |
+| Objective & State | 4 | Objective jelas (izin), state berubah menjadi antusias dan setuju |
+| Repertoire, Language & AI | 3 | Pitch lengkap dengan rencana acara, waktu, dan kebutuhan tempat |
+| Response & Adaptation | 4 | Permintaan sekolah untuk menggeser waktu langsung diterima dan jadwal disesuaikan |
+| Agreement, Action & Relationship | 3 | Izin diberikan dan kegiatan terlaksana dengan sekitar 30 siswa; hubungan dengan sekolah baik; sekitar 70% peserta lulus post-test, tetapi belum ada pre-test sebagai pembanding |
 
-**Total: 18/20 **
+**Total:** 18 / 20
 
-Pengalaman Finguard mengajarkan saya bahwa membangun desired state membutuhkan kemampuan memahami sudut pandang pihak lain. Sebuah program tidak cukup hanya memiliki tujuan yang baik, tetapi juga harus mampu menunjukkan manfaat yang relevan bagi pihak yang terlibat. Melalui komunikasi dengan guru dan kepala sekolah, saya belajar bahwa keberhasilan sebuah kegiatan dimulai dari kesepahaman antara tujuan penyelenggara dan kebutuhan pihak yang menerima kegiatan.
+**Refleksi:** Pengalaman Finguard mengajarkan bahwa membangun desired state membutuhkan pemahaman sudut pandang pihak lain. Program tidak cukup hanya punya tujuan yang baik; ia juga harus relevan bagi pihak yang menerima, dan siap menyesuaikan diri dengan aturan mereka.
 
-{{< include ../includes/evidence-template.md >}}
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
