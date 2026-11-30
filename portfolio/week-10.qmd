@@ -1,8 +1,8 @@
 ---
 title: "Action & Agreement Challenge"
 week: 10
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18/20"
 assessor_score: "—"
 description: "Barrier, authority, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
@@ -22,4 +22,106 @@ Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eks
 [Buka contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** Sekitar Maret 2026, lanjutan dari pertemuan perizinan Finguard di sebuah SMA ([Minggu 9](week-09.qmd)). Koordinasi dilakukan langsung dengan pihak sekolah.
+
+**Persons dan relationship:** Aku sebagai perwakilan panitia Finguard, guru BK, dan guru pendamping ekskul saham. Hubungannya formal: panitia adalah pihak luar, sedangkan guru berwenang atas waktu siswa, fasilitas, dan komunikasi ke siswa. Identitas sekolah dan guru tidak disebut.
+
+**Objective dan initial state:** Objective-nya adalah mengubah antusiasme sekolah menjadi kesepakatan operasional yang jelas, lalu kegiatan benar-benar terlaksana. Initial state: **Desire**. Pihak sekolah sudah antusias dan memberi izin (Minggu 9), tetapi waktu, pembagian tugas, dan fasilitas belum disepakati.
+
+## Desire–action gap
+
+Antusiasme sekolah belum otomatis membuat kegiatan berjalan. Hambatan yang harus diselesaikan:
+
+| Barrier | Jenis | Siapa yang berwenang | Cara diselesaikan |
+|---|---|---|---|
+| Kegiatan tidak boleh mengganggu jam pelajaran | Time | Pihak sekolah | Mengikuti keputusan sekolah: pulang sekolah, pukul 14.50 |
+| Siswa perlu tahu dan mau datang setelah jam pulang | Effort, change | Guru ekskul saham dan guru BK | Guru ekskul menyebar flyer ke grup siswa, guru BK mengumpulkan siswa |
+| Penggunaan proyektor perlu izin | Authority, capability | Guru BK | Guru BK membantu langsung mengurus proyektor |
+| Materi dan evaluasi harus siap | Capability | Panitia | Panitia menyiapkan slide materi dan post-test |
+
+## Options dan trade-off
+
+Untuk jadwal, panitia **tidak mengajukan opsi tandingan** dan mengikuti keputusan sekolah. Alasannya, sekolah yang paling berwenang atas waktu siswa, dan menolak keputusan itu berisiko membatalkan izin.
+
+| Opsi | Keuntungan | Trade-off |
+|---|---|---|
+| Saat jam pelajaran (usulan awal panitia, Minggu 9) | Peserta pasti hadir | Mengganggu pembelajaran, tidak disetujui sekolah |
+| Pulang sekolah, pukul 14.50 (disepakati) | Tidak mengganggu pelajaran, sesuai aturan sekolah | Kehadiran bersifat sukarela, sehingga peserta harus diajak lebih aktif |
+
+Untuk menutup risiko kehadiran sukarela, panitia menambahkan kegiatan pendukung: bagi-bagi hadiah pada waktu istirahat dan membuat konten bersama siswa.
+
+## Evidence
+
+::: {.evidence-block}
+**1. Agreement operasional** (rekonstruksi dari ingatan; kesepakatan dikonfirmasi ulang lewat WhatsApp langsung ke guru BK sebelum hari H)
+
+| Owner | Action | Waktu | Review |
+|---|---|---|---|
+| Pihak sekolah | Menetapkan jadwal | Pulang sekolah, pukul 14.50 | Jadwal dipakai saat hari H |
+| Guru pendamping ekskul saham | Menyebar flyer kegiatan ke grup siswa | Sebelum hari H | Siswa datang ke kegiatan |
+| Guru BK | Mengumpulkan siswa dan membantu izin serta penggunaan proyektor | Hari H | Siswa terkumpul, proyektor siap |
+| Panitia (termasuk aku) | Menyiapkan slide materi dan post-test | Sebelum hari H | Materi disampaikan dan post-test dikerjakan |
+| Aku | Mengonfirmasi ulang kesepakatan lewat WhatsApp ke guru BK | Sebelum hari H | Guru BK mengonfirmasi, kegiatan berjalan sesuai jadwal |
+| Panitia | Bagi-bagi hadiah saat istirahat dan membuat konten bersama siswa | Hari H | Interaksi dengan siswa sebelum kegiatan |
+
+**2. Action evidence**
+
+- Kesepakatan dikonfirmasi ulang lewat WhatsApp ke guru BK sebelum hari H.
+- Kegiatan terlaksana pada pukul 14.50, setelah jam pulang sekolah.
+- Diikuti sekitar 30 siswa (satu ruang kelas).
+- Proyektor dapat digunakan dengan bantuan guru BK.
+- Post-test dikerjakan peserta. Sekitar 70% peserta lulus. Hasil per peserta tidak ditampilkan untuk menjaga privasi.
+- Flyer, foto kegiatan, dan konten tidak ditampilkan di portfolio ini.
+
+**Kontribusi individual:** aku berkoordinasi dengan guru BK dan guru pendamping ekskul saham, serta ikut menyiapkan materi dan post-test sebagai bagian dari panitia.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Guru BK berwenang atas pengumpulan siswa dan fasilitas, sedangkan guru ekskul saham punya akses langsung ke siswa yang berminat. Tugas dibagi sesuai kewenangan dan akses masing-masing. |
+| Objective & state | State berpindah dari **Desire** (antusias, izin diberikan) menjadi **Action**: kegiatan terlaksana dengan sekitar 30 siswa. |
+| Repertoire & language | Koordinasi berfokus pada hal operasional: jam, siapa menyebar informasi, siapa mengumpulkan siswa, dan fasilitas apa yang dibutuhkan. |
+| Response & adaptation | Panitia menerima keputusan jadwal sekolah tanpa negosiasi, lalu beradaptasi dengan menambah hadiah dan pembuatan konten untuk menarik siswa yang datang secara sukarela. |
+| Agreement/action | Agreement menyebut owner dan action untuk setiap pihak, lalu dikonfirmasi ulang lewat WhatsApp ke guru BK sebelum hari H. Action terbukti: kegiatan terlaksana, proyektor siap, dan post-test dikerjakan. |
+| Relationship outcome | Guru BK bersedia membantu lebih dari sekadar memberi izin, yaitu ikut mengurus proyektor. Ini menunjukkan hubungan kerja yang baik dengan sekolah. |
+
+## Penggunaan AI
+
+- **Alat dan peran:** AI (Claude) dipakai untuk membantu menyusun struktur dokumen ini, termasuk tabel barrier dan agreement, dari poin-poin yang kuberikan, serta untuk mengevaluasi kelengkapan evidence terhadap rubrik.
+- **Yang tidak dibuat AI:** kesepakatan, pembagian tugas, jam, jumlah peserta, konfirmasi WhatsApp, dan hasil post-test berasal dari pengalamanku sendiri. AI tidak dipakai untuk mengarang data.
+- **Pemeriksaan:** setiap bagian yang disusun AI kuperiksa dan kukoreksi sebelum dipakai. Skor self-assessment kutentukan sendiri.
+- **Privacy:** nama sekolah, guru, dan siswa tidak disebut. Hasil post-test per peserta tidak ditampilkan.
+- **Authority:** jadwal dan fasilitas diputuskan oleh pihak sekolah. Panitia tidak melampaui kewenangan sekolah.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Sekolah menetapkan jadwal di luar jam pelajaran, dan guru BK membantu langsung urusan proyektor.
+
+**Adaptation/replay:** Karena kehadiran bersifat sukarela, panitia menambah bagi-bagi hadiah saat istirahat dan pembuatan konten bersama siswa.
+
+**Next practice:** membuat pesan konfirmasi yang memuat seluruh agreement sekaligus (jam, ruang, owner, tenggat tiap tugas), dan membahas opsi bersama pihak sekolah sebelum keputusan diambil.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Tugas dibagi sesuai kewenangan dan akses: guru ekskul ke grup siswa, guru BK untuk pengumpulan siswa dan proyektor |
+| Objective & State | 4 | Perpindahan dari Desire ke Action jelas dan terbukti dengan kegiatan yang terlaksana dengan sekitar 30 siswa |
+| Repertoire, Language & AI | 3 | Koordinasi operasional jelas; tidak ada opsi yang dinegosiasikan |
+| Response & Adaptation | 3 | Mengikuti keputusan sekolah dan menambah hadiah serta konten untuk menarik peserta |
+| Agreement, Action & Relationship | 4 | Owner dan action jelas, dikonfirmasi lewat WhatsApp ke guru BK, kegiatan terlaksana; guru BK ikut membantu proyektor |
+
+**Total:** 18 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
