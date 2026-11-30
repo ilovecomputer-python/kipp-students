@@ -10,80 +10,104 @@ categories: [Negotiation, Stakeholder]
 
 ## Stakeholder dan multi-state map
 
-Aku merupakan kadiv dokumentasi di kepanitiaan KSEP. Saat persiapan acara, timku membutuhkan rundown untuk melakukan plotting. Namun, rundown yang sama tersebar di dua Drive berbeda sehingga sekitar tiga anggota divisiku kesulitan mencari informasi. Akibatnya, plotting dokumentasi molor dua hari dari rencana.
+Aku merupakan kadiv dokumentasi di kepanitiaan KSEP. Saat persiapan acara, timku membutuhkan rundown untuk melakukan plotting. Namun, rundown yang sama tersebar di dua Drive berbeda. Akibatnya, sekitar tiga anggota divisiku kesulitan mencari informasi dan plotting dokumentasi molor dua hari dari rencana.
 
-Ada beberapa pihak yang berkaitan dengan masalah ini:
+Ada beberapa pihak yang berkaitan dengan masalah ini, yaitu anggota divisi dokumentasi, aku sebagai kadiv dokumentasi, kabid, kadiv acara, dan ketua pelaksana.
 
-| Stakeholder | Kepentingan dan peran |
-|---|---|
-| Anggota divisi dokumentasi | Membutuhkan rundown yang mudah ditemukan agar plotting dapat dilakukan tepat waktu. |
-| Aku sebagai kadiv dokumentasi | Bertanggung jawab memastikan kebutuhan informasi tim terpenuhi. |
-| Kabid | Terdampak miskomunikasi dalam koordinasi informasi. |
-| Kadiv acara | Menyediakan rundown dan memiliki akses untuk mengatur penyimpanannya. |
-| Ketua pelaksana | Memiliki kewenangan dalam aturan dan koordinasi lintas divisi. |
+Aku memilih menghubungi kadiv acara secara langsung karena rundown berasal dari divisinya dan posisi kami sejajar. Menurutku, masalah ini masih bisa diselesaikan melalui koordinasi antarkadiv tanpa harus langsung melibatkan ketua pelaksana.
 
-Meskipun melibatkan beberapa pihak, aku memilih menghubungi kadiv acara secara langsung. Alasannya, masalah berasal dari pengelolaan rundown di divisinya dan posisi kami sejajar. Menurutku, masalah tersebut masih bisa diselesaikan melalui koordinasi antarkadiv tanpa harus langsung melibatkan ketua pelaksana.
+**Pemetaan stakeholder:**
 
-Kepentingan masing-masing pihak sebenarnya masih bisa diselaraskan. Divisi dokumentasi membutuhkan informasi yang jelas, sedangkan divisi acara juga membutuhkan alur penyimpanan dan penyampaian perubahan yang tidak menambah risiko miskomunikasi.
+| Stakeholder | Position | Interest |
+|---|---|---|
+| Anggota dokumentasi | Membutuhkan rundown yang mudah ditemukan | Dapat melakukan plotting tanpa terhambat pencarian informasi |
+| Aku sebagai kadiv dokumentasi | Meminta rundown disatukan | Memastikan pekerjaan tim berjalan sesuai rencana |
+| Kabid | Terdampak miskomunikasi | Mendapatkan informasi yang konsisten untuk koordinasi |
+| Kadiv acara | Bersedia merapikan rundown | Mengelola dokumen dengan lebih teratur dan mengurangi miskomunikasi |
+| Ketua pelaksana | Memiliki kewenangan atas aturan lintas divisi | Memastikan koordinasi kepanitiaan berjalan dengan baik |
+
+Position merupakan hal yang disampaikan atau dilakukan oleh masing-masing pihak, sedangkan interest menjelaskan kebutuhan atau alasan di baliknya. Dengan memisahkan keduanya, aku bisa melihat bahwa kebutuhan kedua divisi sebenarnya sejalan, yaitu memperoleh informasi yang jelas dan menghindari miskomunikasi.
+
+**Multi-state map sebelum negosiasi:**
+
+| Stakeholder | State | Dasar penilaian |
+|---|---|---|
+| Aku | Attention | Menyadari masalah dan dampaknya terhadap pekerjaan tim |
+| Anggota dokumentasi | Attention | Mengalami langsung kesulitan mencari rundown |
+| Kabid | Belum dapat dipastikan | Diketahui sempat terdampak miskomunikasi, tetapi kondisi sebelum negosiasi tidak dijelaskan lebih lanjut |
+| Kadiv acara | Belum dapat dipastikan | Belum ada informasi yang cukup mengenai kesadarannya terhadap dampak masalah sebelum dihubungi |
+| Ketua pelaksana | Belum dapat dipastikan | Tidak terlibat langsung dalam koordinasi penyelesaian |
+
+Aku tidak mengasumsikan bahwa semua pihak memiliki tingkat kesadaran atau ketertarikan yang sama. Pemetaan ini digunakan untuk membedakan pihak yang mengalami masalah secara langsung, pihak yang menjadi tujuan negosiasi, dan pihak yang memiliki kewenangan lebih luas.
 
 ## Negotiation evidence
 
 Pada awal November 2026, aku menghubungi kadiv acara melalui LINE. Aku menjelaskan bahwa tim dokumentasi kesulitan mencari rundown karena tersebar di dua Drive dan meminta agar dokumen tersebut dijadikan satu.
 
-Kadiv acara merespons dengan baik:
+Kadiv acara merespons:
 
 > "Oke aman aja, nanti aku rapikan. Maaf kemarin tim kami chaos juga."
 
-Dari respons tersebut, aku melihat bahwa target memahami kendala yang dialami tim dokumentasi dan bersedia membantu menyelesaikannya.
+Respons tersebut menunjukkan bahwa kadiv acara menerima penyampaian masalah dan bersedia melakukan perbaikan.
 
-Saat membahas masalah ini lebih lanjut, kadiv acara juga mengakui bahwa penyimpanan rundown di dua tempat memang menyulitkan dan sebaiknya dijadikan satu agar tidak terjadi miskomunikasi.
+Saat membahasnya lebih lanjut, kadiv acara juga mengakui bahwa rundown di dua tempat memang menyulitkan dan sebaiknya dijadikan satu agar tidak terjadi miskomunikasi.
 
-Aku kemudian mengarahkan pembicaraan agar tidak hanya berfokus pada merapikan dokumen, tetapi juga memperbaiki cara penyampaian informasi ketika ada perubahan rundown.
+Dari situ, aku melihat bahwa kepentingan kami sebenarnya sejalan. Aku membutuhkan rundown yang mudah diakses untuk tim dokumentasi, sedangkan kadiv acara juga ingin pengelolaan informasi lebih tertata.
 
-Sekitar pertengahan November 2026, aku kembali menghubungi kadiv acara untuk menanyakan apakah rundown sudah dijadikan satu. Aku juga menyampaikan bahwa plotting tim dokumentasi sempat molor dua hari.
-
-Kadiv acara menjelaskan bahwa rundown sekarang sudah berada di satu Drive dan setiap perubahan akan dikabarkan melalui grup koordinasi ring.
+Aku kemudian mengarahkan pembicaraan pada perbaikan alur kerja, bukan hanya pemindahan dokumen. Solusi yang dibahas adalah menggunakan satu Drive sebagai tempat penyimpanan rundown dan satu jalur untuk mengabarkan perubahan.
 
 ## Options, agreement, dan dissent
 
-Dari masalah tersebut, terdapat beberapa alternatif penyelesaian yang bisa dipertimbangkan.
+Ada beberapa alternatif penyelesaian yang dapat dipertimbangkan:
 
-| Opsi | Kelebihan | Kekurangan |
+| Opsi | Keuntungan | Trade-off |
 |---|---|---|
-| Tetap menggunakan dua Drive | Tidak perlu memindahkan dokumen | Risiko kebingungan dan miskomunikasi tetap ada. |
-| Menyatukan rundown dalam satu Drive | Semua divisi dapat mengakses sumber informasi yang sama | Perlu memastikan dokumen yang digunakan selalu diperbarui. |
-| Menyatukan rundown dan menetapkan jalur pemberitahuan perubahan | Informasi utama terpusat dan perubahan lebih mudah diketahui | Membutuhkan konsistensi dalam menyampaikan pembaruan. |
+| Tetap menggunakan dua Drive | Tidak perlu memindahkan dokumen | Risiko kebingungan dan miskomunikasi tetap ada |
+| Menyatukan rundown dalam satu Drive | Semua pihak mengakses sumber informasi yang sama | Dokumen perlu dijaga agar tetap diperbarui |
+| Menyatukan rundown dan menetapkan jalur pemberitahuan perubahan | Informasi utama terpusat dan perubahan lebih mudah diketahui | Membutuhkan konsistensi dalam menyampaikan pembaruan |
 
-Solusi yang akhirnya diterapkan menggabungkan dua hal, yaitu satu Drive sebagai tempat penyimpanan rundown dan grup koordinasi ring sebagai jalur pemberitahuan perubahan.
+Solusi yang diterapkan menggabungkan opsi kedua dan ketiga. Rundown disimpan dalam satu Drive, sedangkan perubahan informasi disampaikan melalui grup koordinasi ring.
 
-Menurutku, opsi ini paling sesuai karena menyelesaikan dua sumber masalah sekaligus. Dokumen yang terpusat mempermudah pencarian informasi, sedangkan jalur pemberitahuan yang jelas membantu mencegah anggota menggunakan informasi yang sudah tidak terbaru.
+Sekitar pertengahan November 2026, aku kembali menghubungi kadiv acara melalui LINE untuk menanyakan apakah rundown sudah dijadikan satu. Aku juga menyampaikan bahwa plotting tim dokumentasi sempat molor dua hari.
 
-Tidak ada penolakan atau perbedaan pendapat yang disampaikan secara eksplisit oleh kadiv acara. Ia menerima permintaan awal dan kemudian menyampaikan mekanisme yang digunakan setelah perubahan diterapkan.
+Kadiv acara menjawab bahwa rundown sekarang sudah berada di satu Drive dan setiap perubahan akan dikabarkan melalui grup koordinasi ring.
 
-Hasilnya, plotting tim dokumentasi pada minggu tersebut tidak mengalami keterlambatan lagi.
+**Perubahan state setelah negosiasi:**
+
+| Stakeholder | Sebelum | Setelah | Indikator |
+|---|---|---|---|
+| Aku | Attention | Action | Melakukan tindak lanjut dan menerima mekanisme koordinasi yang diterapkan |
+| Kadiv acara | Belum dapat dipastikan | Action | Merapikan rundown dan menyampaikan jalur pemberitahuan perubahan |
+| Anggota dokumentasi | Attention | Kondisi kerja membaik | Plotting pada minggu tersebut tidak mengalami keterlambatan |
+| Kabid | Belum dapat dipastikan | Belum dapat dipastikan | Tidak ada informasi lanjutan yang cukup |
+| Ketua pelaksana | Belum dapat dipastikan | Belum dapat dipastikan | Tidak terlibat langsung dalam penyelesaian |
+
+Tidak ada dissent atau penolakan yang disampaikan secara eksplisit oleh kadiv acara. Namun, aku tidak menganggap hal tersebut berarti semua pihak pasti memiliki pandangan yang sama. Kesepakatan yang dapat dipastikan adalah penerapan satu Drive dan satu jalur pemberitahuan perubahan.
+
+Setelah solusi diterapkan, plotting tim dokumentasi pada minggu tersebut tidak molor lagi dan hubungan dengan kadiv acara tetap baik.
 
 ## Relationship review dan AI
 
-Menurutku, koordinasi berjalan dengan baik karena aku menyampaikan masalah berdasarkan dampaknya terhadap pekerjaan tim, bukan menyalahkan divisi acara. Aku juga memilih menghubungi pihak yang paling berkaitan dengan masalah agar penyelesaiannya tidak perlu melibatkan lebih banyak orang.
+Menurutku, koordinasi berjalan baik karena aku menyampaikan masalah berdasarkan dampaknya terhadap pekerjaan tim, bukan menyalahkan divisi acara. Aku juga memilih pihak yang paling berkaitan dengan sumber masalah agar penyelesaiannya tidak perlu melibatkan lebih banyak orang.
 
-Dari pengalaman ini, aku belajar bahwa negosiasi tidak selalu harus melibatkan perbedaan pendapat yang besar. Menyamakan kebutuhan dan mencari mekanisme yang dapat diterima kedua pihak juga merupakan bagian dari proses negosiasi.
+Dari pengalaman ini, aku belajar bahwa negosiasi bukan hanya tentang menyampaikan permintaan, tetapi juga memahami kepentingan pihak lain. Dengan mengetahui bahwa kedua divisi sama-sama membutuhkan informasi yang jelas, solusi dapat diarahkan pada kebutuhan bersama.
 
-AI digunakan secara retrospektif sebagai alat bantu untuk:
-- Memetakan stakeholder dan kepentingan masing-masing pihak.
+AI digunakan sebagai alat bantu untuk:
+- Memetakan stakeholder serta membedakan position dan interest.
+- Mengevaluasi perubahan state sebelum dan setelah negosiasi.
 - Membandingkan alternatif penyelesaian beserta trade-off-nya.
-- Mengevaluasi apakah solusi yang diterapkan sudah menjawab penyebab masalah.
-- Merapikan analisis agar hubungan antara masalah, kesepakatan, dan hasilnya lebih jelas.
+- Merapikan analisis agar kesimpulan tetap sesuai dengan kejadian.
 
-AI tidak digunakan untuk menentukan pihak yang harus dihubungi atau membuat keputusan dalam koordinasi. Kronologi, respons kadiv acara, dan hasil penerapan solusi tetap berasal dari pengalaman yang terjadi. Hasil analisis AI juga diperiksa kembali agar tidak menambahkan asumsi yang tidak sesuai.
+AI tidak digunakan untuk menentukan pihak yang harus dihubungi atau mengambil keputusan dalam koordinasi. Kronologi, respons kadiv acara, dan hasil penerapan solusi tetap berasal dari pengalaman yang terjadi. Hasil analisis AI juga diperiksa kembali agar tidak menambahkan asumsi yang tidak sesuai.
 
 ## Self-assessment
 
 | Dimensi | Skor | Alasan |
 |---|---:|---|
-| Person & Character | 4 | Memetakan pihak yang terlibat, memahami kepentingannya, dan mempertimbangkan hubungan serta kewenangan masing-masing. |
-| Objective & State | 4 | Memahami kebutuhan divisi dokumentasi dan mengarahkan penyelesaian pada perbaikan koordinasi antardivisi. |
-| Repertoire, Language & AI | 3 | Menggunakan komunikasi langsung dengan bahasa yang sesuai serta AI sebatas alat bantu analisis dan evaluasi. |
-| Response & Adaptation | 4 | Menyesuaikan pembicaraan dari permintaan merapikan rundown menjadi pembahasan mekanisme pemberitahuan perubahan. |
-| Agreement, Action & Relationship | 4 | Mencapai solusi yang diterapkan bersama, plotting kembali berjalan tepat waktu, dan hubungan antarkadiv tetap baik. |
+| Person & Character | 4 | Memetakan stakeholder, memahami position dan interest, serta mempertimbangkan hubungan dan kewenangan masing-masing pihak |
+| Objective & State | 4 | Menjelaskan tujuan negosiasi dan memetakan state stakeholder sebelum serta setelah proses koordinasi berdasarkan informasi yang tersedia |
+| Repertoire, Language & AI | 3 | Menggunakan komunikasi langsung dengan bahasa sesuai hubungan antarkadiv serta AI sebagai alat bantu analisis |
+| Response & Adaptation | 4 | Mengembangkan pembicaraan dari permintaan awal menjadi perbaikan alur koordinasi dan melakukan tindak lanjut |
+| Agreement, Action & Relationship | 4 | Solusi diterapkan, plotting kembali berjalan tepat waktu, dan hubungan antarkadiv tetap terjaga |
 
 **Total: 19/20 — Lanjut.**
