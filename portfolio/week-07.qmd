@@ -104,7 +104,7 @@ Screenshot rundown dan folder Drive tidak ditampilkan karena rundown dirahasiaka
 | Person & character | Kadiv acara peduli pada miskomunikasi antar divisi. Ia sendiri yang menyebut bahwa rundown di dua tempat "nyusahin" dan perlu dijadikan satu "supaya nggak ada miskom". |
 | Objective & state | State berpindah dari **Attention** (Minggu 6) menjadi **Interest**: ia menyebut solusi dan manfaatnya sendiri. Percakapan lanjutan menunjukkan solusinya sudah dijalankan (satu Drive, kabar lewat grup koordinasi ring). |
 | Repertoire & language | Pitch awal memakai gaya santai sesuai hubungan sebaya, tetapi tanpa angka evidence. Di percakapan lanjutan, aku menyebut dampak konkret (plotting molor dua hari). Karena isi rundown rahasia, mekanismenya ditunjukkan lewat diagram alur. |
-| Response & adaptation | Respons awalnya positif dan ia menghubungkan masalah dengan penyebabnya. Aku mengarahkan percakapan dari sekadar mencari rundown ke perubahan alur, yaitu satu dokumen dan satu jalur kabar. Tidak ada concern atau keberatan yang muncul, sehingga tidak ada hidden concern yang ditemukan. |
+| Response & adaptation | Respons awalnya positif dan ia menghubungkan masalah dengan penyebabnya. Aku mengarahkan percakapan dari sekadar mencari rundown ke perubahan alur, yaitu satu dokumen dan satu jalur kabar. Concern tentang beban kerja tim acara sudah muncul pada percakapan awal (lihat [Minggu 11](week-11.qmd)). Pada pitch ini tidak ada keberatan baru yang muncul. |
 | Agreement/action | Agreement awal adalah komitmen lisan untuk mengubah cara kerja timnya dalam mengurus dokumen. Di percakapan lanjutan, komitmen itu terbukti dijalankan: rundown ada di satu Drive dan perubahan dikabarkan di grup koordinasi ring. |
 | Relationship outcome | Hubungan tetap baik. Masalah dibingkai sebagai kesulitan akses informasi, bukan kesalahan divisi acara. |
 
@@ -131,7 +131,7 @@ Screenshot rundown dan folder Drive tidak ditampilkan karena rundown dirahasiaka
 | Person & Character | 3 | Value target dikenali: ia peduli pada miskom antar divisi |
 | Objective & State | 3 | Attention dibedakan dari Interest, state target dinilai sebelum dan sesudah |
 | Repertoire, Language & AI | 3 | Gaya santai sesuai hubungan sebaya; mekanisme ditunjukkan lewat diagram alur, dan dampak konkret (molor dua hari) disebut di percakapan lanjutan |
-| Response & Adaptation | 3 | Respons target dibaca dan percakapan diarahkan ke perubahan alur; tidak ada concern yang perlu diatasi |
+| Response & Adaptation | 3 | Respons target dibaca dan percakapan diarahkan ke perubahan alur; tidak ada concern baru pada pitch ini |
 | Agreement, Action & Relationship | 4 | Komitmen terbukti dijalankan: rundown di satu Drive, perubahan dikabarkan di grup koordinasi ring, plotting minggu itu tidak molor; hubungan tetap baik |
 
 **Total:** 16 / 20
