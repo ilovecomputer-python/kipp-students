@@ -1,8 +1,8 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "19/20"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
@@ -24,4 +24,125 @@ Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay.
 [Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** Praktik langsung di dalam kelas bersama teman sekelas, dalam bentuk roleplay tentang perbedaan pendapat dalam pembagian tugas kelompok. Tanggal pastinya tidak kucatat.
+
+**Persons dan relationship:** Aku, seorang teman sekelas yang berperan sebagai anggota kelompok berpendapat berbeda, dan seorang teman sekelas lain sebagai observer. Hubungannya sebaya.
+
+**Objective dan initial state:** Objective-nya adalah menyampaikan pendapat dan mencapai kesepakatan tanpa membuat lawan bicara merasa diabaikan. Initial state lawan bicara: terbuka untuk berdiskusi, tetapi menginginkan pembagian sama rata agar terasa adil.
+
+**Batas bukti:** Praktik tidak direkam dan tidak ada dokumentasi suara atau video. Laporan ini disusun dari ingatanku dan masukan observer.
+
+## Evidence
+
+### Person, character, dan state map
+
+| Person | Character dan state | Dasar |
+|---|---|---|
+| Aku | Mengutamakan efektivitas pekerjaan, cenderung cepat mempertahankan pendapat sendiri | Refleksiku |
+| Lawan bicara | Terbuka berdiskusi, ingin pendapatnya didengar, prioritasnya pembagian yang adil dan merata | Peran dalam simulasi |
+| Observer | Mengamati percakapan dan memberi evaluasi setelah praktik | Peran dalam simulasi |
+
+### Skrip dan rekonstruksi percakapan
+
+Praktik **secara umum mengikuti skrip yang kusiapkan sebelumnya**. Skrip berikut menjadi dasar percakapan. Ucapan persisnya saat praktik tidak tercatat, sehingga ini adalah rekonstruksi, bukan transkrip.
+
+| Tahap | Isi percakapan (menurut skrip) |
+|---|---|
+| Pembukaan | **Aku:** "Kita perlu mulai membagi tugas buat proyek ini. Menurutku, lebih baik kita bagi berdasarkan kemampuan masing-masing supaya pengerjaannya lebih efektif. Gimana menurutmu?" |
+| Respons lawan bicara | **Teman:** "Kalau menurutku, lebih baik dibagi sama rata aja. Soalnya kalau berdasarkan kemampuan, nanti ada yang dapat tugas lebih banyak dan ada yang lebih sedikit." |
+| Memeriksa pemahaman | **Aku:** "Jadi kamu khawatir kalau pembagian berdasarkan kemampuan malah bikin beban kerja tiap orang nggak seimbang?" **Teman:** "Iya, aku takut ada anggota yang merasa dirugikan." |
+| Adaptasi | **Aku:** "Aku paham, penting supaya semua merasa adil. Tapi kalau dibagi sama rata tanpa mempertimbangkan kemampuan, ada tugas yang bisa jadi lebih sulit bagi anggota tertentu. Gimana kalau kita gabungkan: tugas dibagi berdasarkan kemampuan, tapi jumlah dan tingkat kesulitannya kita seimbangkan?" |
+| Kesepakatan | **Aku:** "Kita identifikasi dulu tugasnya, tiap anggota menyampaikan bagian yang paling sesuai, lalu kita evaluasi apakah bebannya seimbang." **Teman:** "Setuju. Kalau ada yang terlalu berat, kita atur ulang." |
+
+### Hasil
+
+- Kami menyepakati pembagian tugas yang mempertimbangkan **kemampuan masing-masing anggota dan pemerataan beban kerja**.
+- Hubungan dengan lawan bicara tetap baik. Tidak ada konflik atau ketegangan setelah percakapan, karena masing-masing pendapat dapat diterima.
+
+### Observer feedback
+
+Observer menyampaikan bahwa percakapan sudah berjalan dengan baik, tetapi masih bisa dikembangkan dari segi gaya bicara dan isi:
+
+- Aku perlu lebih memperhatikan cara menyampaikan pendapat agar tidak terkesan terlalu kaku.
+- Isi percakapan perlu dikembangkan agar diskusi terasa lebih alami dan tidak hanya terpaku pada skrip.
+
+Feedback ini disampaikan secara lisan dan kutulis dari ingatan.
+
+### Evidence yang tersedia
+
+| Evidence wajib | Status |
+|---|---|
+| Person/character/state map dan performance plan | Ada |
+| Rekaman atau transkrip | Tidak ada rekaman. Ada skrip dan rekonstruksi dari ingatan |
+| Observer feedback | Ada (lisan, ditulis dari ingatan) |
+| Decisive adaptation | Ada, tetapi mengikuti skrip, sehingga belum membuktikan adaptasi spontan |
+| Agreement/action | Ada: kesepakatan pembagian tugas. Tidak ada tindak lanjut tertulis |
+| Relationship outcome | Ada: hubungan tetap baik |
+| AI critique | Ada (lihat Penggunaan AI) |
+| Reflection | Ada (lihat Feedback dan tindak lanjut) |
+
+**Kontribusi individual:** aku menyusun skrip, memerankan anggota yang mengusulkan pembagian berdasarkan kemampuan, dan menyusun laporan ini.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Lawan bicara dibaca terbuka berdiskusi dan ingin pendapatnya dipertimbangkan. Aku memeriksa pemahamanku dengan merangkum kekhawatirannya ("takut beban tidak seimbang") sebelum menawarkan solusi. |
+| Objective & state | Objective: kesepakatan tanpa lawan bicara merasa diabaikan. State lawan bicara bergeser dari menginginkan sama rata menjadi setuju pada pendekatan gabungan. |
+| Repertoire & language | Mengajukan usulan dengan alasan, memeriksa pemahaman, mengakui keadilan sebagai hal penting, lalu menawarkan jalan tengah. Menurut observer, gayanya masih kaku dan terpaku pada skrip. |
+| Response & adaptation | Adaptasi dalam percakapan berupa pengakuan atas pentingnya pemerataan dan tawaran gabungan dua pendekatan. Karena mengikuti skrip, adaptasi ini belum menunjukkan pembacaan spontan. Adaptasi setelah praktik: mengembangkan gaya yang lebih luwes berdasarkan masukan observer. |
+| Agreement/action | Kesepakatan: pembagian tugas mempertimbangkan kemampuan dan keseimbangan beban, dengan evaluasi ulang bila ada yang terlalu berat. |
+| Relationship outcome | Hubungan tetap baik, tidak ada ketegangan setelah percakapan. |
+
+## Penggunaan AI
+
+- **Alat dan peran:** ChatGPT dipakai pada persiapan untuk menyusun kemungkinan situasi komunikasi dan mengeksplorasi alternatif penyelesaian perbedaan pendapat, serta memberi gambaran cara menyampaikan pendapat lebih terstruktur dan merespons kekhawatiran lawan bicara. Claude dipakai untuk menyusun halaman ini.
+- **Kritik terhadap AI:** AI tidak dapat sepenuhnya membaca ekspresi, intonasi, dan kondisi emosional dalam interaksi langsung. Masukan observer bahwa percakapan terlalu terpaku pada skrip menunjukkan risiko ketergantungan pada bahan persiapan.
+- **Yang kuputuskan sendiri:** respons yang kuberikan, dengan mempertimbangkan situasi percakapan dan reaksi lawan bicara.
+- **Privacy dan authority:** simulasi memakai situasi umum tanpa nama atau data pribadi.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** observer menilai percakapan sudah berjalan dengan baik, tetapi gaya bicara terkesan kaku dan isi percakapan terpaku pada skrip (lihat Observer feedback).
+
+**Makna feedback bagiku:** isi pesanku sudah jelas, tetapi cara menyampaikannya belum luwes. Skrip membantu urutan komunikasi, tetapi membuatku cenderung membacakan kalimat, bukan menanggapi apa yang benar-benar diucapkan lawan bicara. Karena itu adaptasi yang kutunjukkan di percakapan belum membuktikan pembacaan respons secara spontan.
+
+**Decisive adaptation:**
+
+- *Dalam percakapan (mengikuti skrip):* setelah lawan bicara menyampaikan kekhawatiran bahwa pembagian berdasarkan kemampuan membuat beban tidak seimbang, aku mengakui bahwa keadilan itu penting, lalu menawarkan penggabungan dua pendekatan. Dari situ kesepakatan tercapai.
+- *Setelah praktik (berdasarkan feedback):* aku memutuskan melepaskan susunan kalimat dari skrip dan mengembangkan tanggapan terhadap ucapan lawan bicara.
+
+**Adaptation/replay:** belum ada replay. Rencananya:
+
+1. mengulang percakapan dengan situasi yang sama tanpa membawa atau membacakan skrip;
+2. meminta lawan bicara tidak mengikuti jawaban yang sudah ditulis, sehingga aku harus menanggapi ucapannya langsung;
+3. meminta observer menilai apakah gaya bicaraku terdengar lebih alami dan apakah tanggapanku berkembang dari ucapan lawan bicara.
+
+**Indikator keberhasilan replay:** gaya bicara tidak terkesan kaku, tanggapanku menyambung ucapan lawan bicara, dan kesepakatan tetap tercapai tanpa ketegangan.
+
+**Refleksi:** komunikasi yang baik tidak hanya bergantung pada isi pesan, tetapi juga pada cara menyampaikannya. Aku belajar bahwa komunikasi interpersonal bukan hanya menyampaikan pendapat, tetapi juga memahami alasan di balik pendapat orang lain.
+
+**Next practice:** lebih sabar mendengarkan, tidak terburu-buru mempertahankan pendapat sendiri, dan menanggapi apa yang benar-benar diucapkan lawan bicara, bukan mengikuti susunan kalimat yang sudah disiapkan.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Kekhawatiran lawan bicara dirangkum dan dibaca sebelum menawarkan solusi; kepentingan dan state-nya dipetakan |
+| Objective & State | 4 | Tujuan jelas dan tercapai: kesepakatan terbentuk dan state lawan bicara bergeser dari sama rata ke pendekatan gabungan |
+| Repertoire, Language & AI | 4 | Urutan komunikasi lengkap (usul, periksa pemahaman, adaptasi, kesepakatan) dan kritik AI yang konkret; gaya masih kaku menurut observer |
+| Response & Adaptation | 3 | Adaptasi dalam percakapan mengikuti skrip; adaptasi setelah feedback sudah dirancang tetapi belum direplay |
+| Agreement, Action & Relationship | 4 | Kesepakatan jelas dengan mekanisme evaluasi ulang beban, dan hubungan tetap baik; tanpa rekaman dan tindak lanjut tertulis |
+
+**Total:** 19 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
