@@ -1,12 +1,34 @@
 ---
 title: "Multi-Person Negotiation Challenge"
 week: 11
-status: "Siap ditinjau"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "19/20"
 assessor_score: "—"
 description: "Stakeholder map, interests, options, trade-offs, dan agreement."
 categories: [Negotiation, Stakeholder]
 ---
+
+## Kompetensi target
+
+Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.
+
+## Evidence wajib
+
+- Stakeholder person map dan multi-state TAIDA.
+- Position–interest analysis, common ground, dan options.
+- Negotiation evidence, agreement/dissent, dan relationship review.
+
+::: {.callout-tip title="Lihat contoh pengisian"}
+[Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+:::
+
+## Konteks performance
+
+**Tanggal dan setting:** Awal dan pertengahan November 2026, melalui chat LINE, dalam kepanitiaan KSEP.
+
+**Persons dan relationship:** Aku sebagai kadiv dokumentasi dan kadiv acara adalah rekan sejajar. Pihak lain yang terkait: anggota divisi dokumentasi, kabid, dan ketua pelaksana. Identitas hanya disebut lewat peran.
+
+**Objective dan initial state:** Objective-nya adalah rundown disatukan dan perubahan informasi punya satu jalur. Initial state: rundown tersebar di dua Drive, sekitar tiga anggota divisiku kesulitan mencari informasi, dan plotting dokumentasi molor dua hari.
 
 ## Stakeholder dan multi-state map
 
@@ -40,8 +62,9 @@ Position merupakan hal yang disampaikan atau dilakukan oleh masing-masing pihak,
 
 Aku tidak mengasumsikan bahwa semua pihak memiliki tingkat kesadaran atau ketertarikan yang sama. Pemetaan ini digunakan untuk membedakan pihak yang mengalami masalah secara langsung, pihak yang menjadi tujuan negosiasi, dan pihak yang memiliki kewenangan lebih luas.
 
-## Negotiation evidence
+## Evidence
 
+::: {.evidence-block}
 Pada awal November 2026, aku menghubungi kadiv acara melalui LINE. Aku menjelaskan bahwa tim dokumentasi kesulitan mencari rundown karena tersebar di dua Drive dan meminta agar dokumen tersebut dijadikan satu.
 
 Kadiv acara merespons:
@@ -55,6 +78,7 @@ Saat membahasnya lebih lanjut, kadiv acara juga mengakui bahwa rundown di dua te
 Dari situ, aku melihat bahwa kepentingan kami sebenarnya sejalan. Aku membutuhkan rundown yang mudah diakses untuk tim dokumentasi, sedangkan kadiv acara juga ingin pengelolaan informasi lebih tertata.
 
 Aku kemudian mengarahkan pembicaraan pada perbaikan alur kerja, bukan hanya pemindahan dokumen. Solusi yang dibahas adalah menggunakan satu Drive sebagai tempat penyimpanan rundown dan satu jalur untuk mengabarkan perubahan.
+:::
 
 ## Options, agreement, dan dissent
 
@@ -86,11 +110,24 @@ Tidak ada dissent atau penolakan yang disampaikan secara eksplisit oleh kadiv ac
 
 Setelah solusi diterapkan, plotting tim dokumentasi pada minggu tersebut tidak molor lagi dan hubungan dengan kadiv acara tetap baik.
 
-## Relationship review dan AI
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Kadiv acara menyediakan rundown dan berwenang mengatur penyimpanannya, dengan posisi sejajar denganku. Lima pihak kupetakan dengan memisahkan position dan interest. |
+| Objective & state | Objective: rundown disatukan dan perubahan punya satu jalur. State sebelum dan sesudah dipetakan untuk setiap stakeholder. Tiga stakeholder tidak dapat dipastikan karena informasinya tidak cukup. |
+| Repertoire & language | Masalah disampaikan lewat dampaknya terhadap pekerjaan tim, bukan menyalahkan divisi acara. Komunikasi langsung lewat LINE dengan bahasa sesuai hubungan antarkadiv. |
+| Response & adaptation | Kadiv acara menerima permintaan dan mengakui bahwa rundown di dua tempat menyulitkan. Aku mengarahkan pembicaraan dari merapikan dokumen ke perbaikan alur penyampaian perubahan. |
+| Agreement/action | Satu Drive sebagai tempat rundown dan grup koordinasi ring sebagai jalur perubahan. Keduanya diterapkan. |
+| Relationship outcome | Plotting tim dokumentasi minggu itu tidak molor lagi dan hubungan dengan kadiv acara tetap baik. Tidak ada dissent eksplisit, dan itu tidak kuanggap berarti semua pihak pasti sependapat. |
+
+### Relationship review
 
 Menurutku, koordinasi berjalan baik karena aku menyampaikan masalah berdasarkan dampaknya terhadap pekerjaan tim, bukan menyalahkan divisi acara. Aku juga memilih pihak yang paling berkaitan dengan sumber masalah agar penyelesaiannya tidak perlu melibatkan lebih banyak orang.
 
 Dari pengalaman ini, aku belajar bahwa negosiasi bukan hanya tentang menyampaikan permintaan, tetapi juga memahami kepentingan pihak lain. Dengan mengetahui bahwa kedua divisi sama-sama membutuhkan informasi yang jelas, solusi dapat diarahkan pada kebutuhan bersama.
+
+## Penggunaan AI
 
 AI digunakan sebagai alat bantu untuk:
 - Memetakan stakeholder serta membedakan position dan interest.
@@ -99,6 +136,14 @@ AI digunakan sebagai alat bantu untuk:
 - Merapikan analisis agar kesimpulan tetap sesuai dengan kejadian.
 
 AI tidak digunakan untuk menentukan pihak yang harus dihubungi atau mengambil keputusan dalam koordinasi. Kronologi, respons kadiv acara, dan hasil penerapan solusi tetap berasal dari pengalaman yang terjadi. Hasil analisis AI juga diperiksa kembali agar tidak menambahkan asumsi yang tidak sesuai.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Kadiv acara merespons, "Oke aman aja, nanti aku rapikan. Maaf kemarin tim kami chaos juga." Ia juga mengakui bahwa rundown di dua tempat menyulitkan dan menjelaskan mekanisme setelah perubahan: satu Drive dan pemberitahuan lewat grup koordinasi ring.
+
+**Adaptation/replay:** Aku mengarahkan pembicaraan dari sekadar memindahkan dokumen menjadi perbaikan alur kerja, lalu menindaklanjuti pada pertengahan November untuk memeriksa penerapannya.
+
+**Next practice:** memahami kepentingan pihak lain sebelum menyampaikan permintaan, dan melibatkan lebih banyak pihak yang terdampak (kabid dan ketua pelaksana) bila masalahnya meluas lintas divisi.
 
 ## Self-assessment
 
@@ -110,4 +155,13 @@ AI tidak digunakan untuk menentukan pihak yang harus dihubungi atau mengambil ke
 | Response & Adaptation | 4 | Mengembangkan pembicaraan dari permintaan awal menjadi perbaikan alur koordinasi dan melakukan tindak lanjut |
 | Agreement, Action & Relationship | 4 | Solusi diterapkan, plotting kembali berjalan tepat waktu, dan hubungan antarkadiv tetap terjaga |
 
-**Total: 19/20 — Lanjut.**
+**Total:** 19 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
