@@ -1,8 +1,8 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "19/20"
 assessor_score: "—"
 description: "Framing, deliberation, sufficient agreement, dan collective action."
 categories: [Community, Deliberation]
@@ -22,4 +22,134 @@ Memfasilitasi community communication melintasi perbedaan dan power menuju actio
 [Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** Rapat langsung kepanitiaan Vanguard 2026 (KSEP) saat persiapan program kerja Finguard (*Financial with Vanguard*), yaitu edukasi literasi keuangan untuk siswa SMA. Aku tidak mengingat tanggal atau bulan pasti rapatnya, sehingga tidak kucantumkan.
+
+**Persons dan relationship:** Seluruh panitia dengan struktur BPH, Humas, Acara, Logistik, dan PDD. Aku ikut dalam perencanaan kegiatan dan berperan membantu memfasilitasi pembahasan. Aku juga bertanggung jawab atas penyusunan proposal dan komunikasi dengan pihak sekolah untuk perizinan ([Minggu 9](week-09.qmd) dan [Minggu 10](week-10.qmd)).
+
+**Objective dan initial state:** Objective-nya adalah panitia menyepakati satu format kegiatan yang tetap menyampaikan materi literasi keuangan dengan jelas, tetapi cukup menarik bagi siswa SMA. Initial state: panitia belum memiliki format yang disepakati.
+
+## Community person map
+
+| Bagian | Peran dalam keputusan |
+|---|---|
+| BPH / pengurus inti dan koordinator | Memiliki tanggung jawab lebih besar dalam mengarahkan kepanitiaan dan mengambil keputusan akhir |
+| Divisi Acara | Menyusun konsep dan jalannya kegiatan |
+| Divisi Humas | Berhubungan dengan pihak luar, termasuk sekolah |
+| Divisi Logistik | Menyiapkan perlengkapan dan kebutuhan teknis |
+| PDD | Dokumentasi dan publikasi kegiatan |
+| Aku | Ikut merencanakan, membantu memfasilitasi pembahasan, menyusun proposal, dan mengurus perizinan sekolah |
+
+## Fact, story, value, dan position
+
+Aku tidak mengingat siapa yang menyampaikan tiap pendapat maupun kalimat persisnya, sehingga tabel ini kutulis berdasarkan sudut pandang, bukan nama orang.
+
+| Sudut pandang | Fact | Story | Value | Position |
+|---|---|---|---|---|
+| Mengutamakan materi | Tujuan kegiatan adalah edukasi literasi keuangan | Informasi perlu diterima peserta dengan jelas | Ketepatan dan kejelasan materi | Penyampaian materi dibuat lebih terstruktur |
+| Mengutamakan pengalaman peserta | Pesertanya siswa SMA | Siswa mudah kehilangan perhatian jika hanya mendengarkan | Keterlibatan dan kesenangan peserta | Kegiatan dibuat lebih interaktif |
+| Posisiku | Keduanya mendukung tujuan yang sama | Edukasi tidak cukup hanya menyampaikan informasi | Materi yang dipahami dan dapat diterapkan | Mendukung kombinasi materi terstruktur dan aktivitas interaktif |
+
+Perbedaan ini muncul karena prioritas yang berbeda, bukan karena tujuannya bertentangan.
+
+## Frames
+
+Tiga cara memandang masalah format kegiatan. Frame ini kurumuskan untuk membaca diskusinya. Aku tidak memastikan semuanya diucapkan dengan istilah ini di rapat.
+
+1. **Frame edukasi:** kegiatan dinilai dari seberapa jelas materi literasi keuangan tersampaikan.
+2. **Frame pengalaman peserta:** kegiatan dinilai dari seberapa terlibat dan tertarik siswa SMA.
+3. **Frame kelayakan pelaksanaan:** kegiatan dinilai dari kesesuaian dengan waktu, sumber daya, dan jumlah panitia. Frame ini muncul dari tanggung jawab pelaksanaan masing-masing divisi.
+
+## Options
+
+Ada lima alternatif format yang dapat dibedakan. Aku **tidak dapat memastikan** bahwa kelimanya dibahas satu per satu di rapat.
+
+| Opsi | Keuntungan | Trade-off |
+|---|---|---|
+| Seminar formal | Materi terstruktur dan mudah dikendalikan | Siswa cenderung pasif dan cepat bosan |
+| Workshop | Peserta praktik langsung, misalnya menyusun anggaran sederhana | Butuh waktu, pendamping, dan perlengkapan lebih banyak |
+| Games edukatif | Menarik dan melibatkan peserta | Materi bisa kurang mendalam |
+| Roadshow edukatif | Panitia datang langsung ke sekolah dan menjangkau siswa | Butuh izin dan koordinasi dengan sekolah |
+| Edutainment Roadshow | Menggabungkan materi, hiburan, dan aktivitas interaktif di sekolah | Perlu perencanaan yang lebih matang |
+
+**Yang dipilih: Edutainment Roadshow.** Opsi ini paling sesuai dengan posisiku, yaitu menggabungkan materi yang terstruktur dengan aktivitas yang menarik. Dengan begitu, kepentingan edukasi dan pengalaman peserta sama-sama dipertimbangkan.
+
+## Evidence
+
+::: {.evidence-block}
+**1. Deliberation evidence**
+
+- Diskusi berlangsung dalam rapat koordinasi internal kepanitiaan, secara langsung.
+- Setiap bagian menyampaikan pertimbangan sesuai tanggung jawabnya. Koordinator atau pengurus inti mengarahkan pembahasan agar tetap pada tujuan kegiatan.
+- Keputusan akhir: konsep **Edutainment Roadshow**, bukan seminar formal. Konsep ini digunakan dalam proposal Finguard.
+- Tidak ada kutipan percakapan atau notulen yang kutampilkan, karena aku tidak mengingat kalimat persisnya.
+
+**2. Safeguard dan power**
+
+- Secara struktur, pengurus inti dan koordinator memiliki tanggung jawab lebih besar dalam mengarahkan keputusan.
+- Aku tidak mengamati ada anggota yang sengaja diam atau takut berpendapat karena jabatan, tetapi kemungkinan itu tetap perlu diwaspadai.
+- Mekanisme yang dipakai adalah diskusi langsung dan kesepakatan bersama. Tidak ada mekanisme formal seperti voting atau formulir aspirasi yang kuingat.
+
+**3. Action**
+
+- Proposal Finguard disusun dengan konsep Edutainment Roadshow.
+- Tanggung jawab dibagi ke divisi Acara, Humas, Logistik, dan PDD.
+- Target peserta pada rencana: sekitar 50 siswa kelas 10–11 SMA.
+- Perizinan diurus ke pihak sekolah ([Minggu 9](week-09.qmd)).
+- Realisasi: kegiatan terlaksana di sekolah di luar jam pelajaran dan diikuti sekitar 30 siswa dalam satu kelas ([Minggu 10](week-10.qmd)). Jumlah ini lebih kecil dari rencana awal, dan aku tidak mencatat penyebab perbedaannya.
+
+**4. Review plan dan hasil review**
+
+- Rencana: koordinasi antardivisi, pemeriksaan kesiapan perlengkapan dan materi, serta pengukuran pemahaman peserta setelah kegiatan.
+- Hasil: pemahaman peserta diukur dengan post-test dan sekitar 70% peserta lulus. Hasil per peserta tidak ditampilkan untuk menjaga privasi. Tidak ada pre-test sebagai pembanding.
+
+**Kontribusi individual:** ikut dalam perencanaan dan pembahasan format, mendukung kombinasi materi dan aktivitas interaktif, menyusun proposal, dan mengurus perizinan sekolah.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Perbedaan pandangan muncul dari prioritas yang berbeda: kejelasan materi, pengalaman peserta, dan kelayakan pelaksanaan. Aku membaca ketiganya sebagai kebutuhan yang sah, bukan pertentangan tujuan. |
+| Objective & state | Dari belum ada format yang disepakati menjadi satu keputusan: Edutainment Roadshow. |
+| Repertoire & language | Membingkai perbedaan sebagai perbedaan prioritas, lalu mengarahkan ke opsi yang menggabungkan keduanya. |
+| Response & adaptation | Bukti adaptasi di rapat terbatas, karena aku tidak mengingat respons dan kalimat spesifik tiap pihak. Adaptasi yang terdokumentasi muncul di tahap pelaksanaan: jadwal digeser ke luar jam pelajaran sesuai permintaan sekolah. |
+| Agreement/action | Kesepakatan: Edutainment Roadshow. Action: proposal, pembagian tugas, perizinan, dan kegiatan yang terlaksana. |
+| Relationship outcome | Keputusan diambil lewat kesepakatan bersama. Aku tidak memiliki bukti ada pihak yang keberatan atau tersisih, dan juga tidak memiliki bukti sebaliknya. |
+
+## Penggunaan AI
+
+- **Alat dan peran:** AI (Claude) dipakai untuk membantu menyusun struktur dokumen ini, merumuskan frame, dan mengevaluasi kelengkapan evidence terhadap rubrik.
+- **Yang tidak dibuat AI:** kejadian, keputusan, peranku, rencana, dan hasil berasal dari pengalamanku sendiri. Bagian yang tidak kuingat, yaitu tanggal rapat, siapa mengatakan apa, dan apakah semua opsi dibahas, ditandai tidak pasti dan tidak ditulis sebagai fakta.
+- **Pemeriksaan:** setiap bagian yang disusun AI kuperiksa dan kukoreksi sebelum dipakai. Skor self-assessment kutentukan sendiri.
+- **Privacy:** nama sekolah dan orang tidak disebut. Hasil post-test per peserta tidak ditampilkan.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Tidak ada feedback tertulis dari rapat yang bisa kutampilkan.
+
+**Adaptation/replay:** Di pelaksanaan, jadwal disesuaikan dengan permintaan sekolah ([Minggu 9](week-09.qmd)).
+
+**Next practice:** mencatat notulen singkat setiap rapat keputusan, termasuk siapa mengusulkan apa dan opsi apa yang dibahas, serta menyediakan cara yang memudahkan anggota junior menyampaikan pendapat, misalnya meminta masukan satu per satu.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Memetakan bagian kepanitiaan dan sudut pandang beserta kepentingannya, membaca perbedaan sebagai perbedaan prioritas, dan mempertimbangkan struktur kuasa |
+| Objective & State | 4 | Tujuan jelas (satu format yang disepakati) dan tercapai: Edutainment Roadshow dipakai di proposal dan terlaksana |
+| Repertoire, Language & AI | 4 | Tiga frame dan lima opsi dengan trade-off, serta posisi yang menggabungkan kepentingan edukasi dan pengalaman peserta; tidak semua opsi pasti dibahas satu per satu |
+| Response & Adaptation | 3 | Adaptasi terbukti di pelaksanaan (jadwal menyesuaikan sekolah); respons dan adaptasi di rapat tidak terdokumentasi spesifik |
+| Agreement, Action & Relationship | 4 | Keputusan, proposal, perizinan, dan pelaksanaan terbukti, dengan hasil post-test; mekanisme pengaman suara anggota tidak formal |
+
+**Total:** 19 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
