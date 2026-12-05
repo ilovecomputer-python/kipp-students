@@ -1,8 +1,8 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "17/20"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
@@ -22,4 +22,114 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 [Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** Penyusunan dan pengajuan proposal perizinan kegiatan Finguard kepada pihak sekolah. Perizinannya dibahas sekitar Maret 2026 ([Minggu 9](week-09.qmd)). Tanggal pasti revisi proposal bersama AI tidak kucatat.
+
+**Persons dan relationship:** Aku (kadiv yang mengurus perizinan), sekretarisku yang menyusun draf proposal, dan pihak sekolah yang memberi izin. Komunikasi perizinan melibatkan guru dan kepala sekolah SMA melalui perantara orang lain, sedangkan pembahasan langsung dengan guru BK dan pendamping ekskul saham tercatat di [Minggu 9](week-09.qmd). Identitas sekolah dan orang tidak disebut.
+
+**Objective dan initial state:** Objective-nya adalah memperoleh izin kegiatan edukasi literasi keuangan Finguard untuk siswa SMA, dengan proposal yang jelas tentang maksud, tujuan, dan teknis pelaksanaan.
+
+## Persons, character, objective, dan state
+
+| Elemen | Analisis |
+|---|---|
+| Person | Pihak sekolah (guru dan kepala sekolah) yang berwenang memberi izin |
+| Character | Menurut pengamatanku, cukup terbuka dan mudah diajak berdiskusi, bersedia mempertimbangkan kegiatan dan membicarakan teknisnya. Ini persepsiku dari interaksi, bukan asumsi tentang karakter pribadi mereka. |
+| Objective | Izin kegiatan diberikan, dengan teknis yang bisa diterima kedua pihak |
+| State awal | Terbuka untuk mempertimbangkan, belum memutuskan |
+
+## AI role
+
+AI (ChatGPT) hanya dipakai sebagai **alat bantu kebahasaan**: meninjau bahasa dan tata kalimat proposal yang sudah disusun sekretarisku. AI tidak dipakai untuk membuat proposal dari awal dan tidak dipakai untuk berkomunikasi dengan sekolah.
+
+## Prompt, output, dan human revision
+
+**Prompt yang kugunakan** (apa adanya):
+
+> "Ini proposal yang uda dibuat sekretarisku coba revisi dan berikan masukan untuk proposal ini dari segi bahasa dan tata kalimat."
+
+**Output AI dan keputusanku**
+
+| Output AI | Keputusanku |
+|---|---|
+| Saran perbaikan tata bahasa dan susunan kalimat | **Dipakai**, karena penjelasan kegiatan jadi lebih mudah dipahami |
+| Kalimat yang kurang sesuai konteks Finguard atau maksud awal sekretarisku | **Disesuaikan** |
+| Saran yang berpotensi mengubah maksud atau informasi proposal | **Dipertimbangkan kembali**, tidak diterapkan begitu saja |
+
+Aku tidak memiliki catatan sebelum dan sesudah revisi, sehingga tidak bisa menampilkan satu kalimat asli yang diubah menjadi kalimat baru. Contoh konkret revisi manusia terhadap output AI ada di bagian berikutnya.
+
+**Respons pihak sekolah:** terbuka. Perizinan tidak langsung diputuskan setelah proposal diterima. Ada pembahasan dan negosiasi tentang waktu dan teknis pelaksanaan. Sekolah meminta pemaparan dilakukan di luar jam pelajaran ([Minggu 9](week-09.qmd) dan [Minggu 10](week-10.qmd)), dan kegiatan terlaksana dengan sekitar 30 siswa. Aku tidak mengingat siapa yang mengusulkan setiap penyesuaian teknis lainnya.
+
+## Contoh kedua: revisi portfolio bersama AI (Claude)
+
+Contoh ini memberi bukti konkret revisi manusia yang tidak ada pada kasus proposal. Lawan komunikasinya penilai portfolio. Responsnya berupa hasil penilaian W6 ("belum dapat dinilai", karena template kosong ikut tertampil dan tautan tidak dapat diverifikasi) dan W7 (skor 14, perlu revisi).
+
+| Output AI | Revisi atau keputusan manusia | Alasan |
+|---|---|---|
+| Menulis pertemuan perizinan dengan "kepala sekolah" | Kukoreksi: yang ditemui guru BK dan pendamping ekskul saham | Sesuai kejadian |
+| Menandai persentase 72,5% tidak cocok dengan sekitar 30 peserta | Kuganti jadi "sekitar 70%" | Angka harus bisa dipertanggungjawabkan |
+| Menulis tanggal percakapan W6 | Kuubah jadi "sekitar awal November 2026" setelah ditunjukkan bentrok dengan riwayat file | Tanggal pasti tidak kuingat |
+| Menolak menulis "AI hanya untuk evaluasi dan refleksi" | Kuterima, bagian AI ditulis sesuai peran sebenarnya | Pernyataan itu tidak sesuai kenyataan |
+| Mengusulkan skor | Skor kutentukan sendiri | Self-assessment adalah penilaianku |
+
+Belum ada hasil penilaian ulang setelah revisi, sehingga aku tidak mengklaim bahwa revisi menaikkan nilai.
+
+## Privacy, authority, dan risk review
+
+| Aspek | Pemeriksaan dan langkah |
+|---|---|
+| Privacy | Ke ChatGPT hanya kumasukkan informasi umum tentang kegiatan dan proposal. Informasi pribadi atau rahasia milik sekolah dan anggota organisasi tidak dimasukkan. Di portfolio, nama orang dan sekolah tidak ditulis. |
+| Authority | Persetujuan kegiatan tetap hak pihak sekolah, dan keputusan pelaksanaan menjadi tanggung jawab panitia bersama pihak terkait. AI tidak mengambil keputusan apa pun. |
+| Risk: AI mengubah maksud proposal | Saran yang berpotensi mengubah informasi kupertimbangkan ulang dan disesuaikan dengan rencana Finguard. |
+| Risk: AI mengarang kejadian (portfolio) | AI menolak menambahkan isi yang tidak kuberikan. Bagian yang tidak kuingat ditulis tidak diingat. |
+| Risk: dokumen bagus tetapi hubungan lemah | Perizinan bergantung pada mendengarkan dan menyesuaikan kebutuhan sekolah, bukan hanya mutu proposal. |
+
+## Mengapa tidak menggunakan lebih banyak AI
+
+Hal yang tetap kupegang sendiri:
+
+- menentukan isi dan tujuan kegiatan yang sebenarnya;
+- memastikan informasi proposal sesuai rencana Finguard;
+- memilih cara dan pendekatan komunikasi ke sekolah;
+- mempertimbangkan respons sekolah dan bernegosiasi soal waktu serta teknis;
+- menentukan keputusan akhir berdasarkan kesepakatan dengan sekolah.
+
+AI dapat meningkatkan kualitas dokumen komunikasi, tetapi tidak dapat menggantikan pemahaman situasi interpersonal dan proses membangun kesepakatan.
+
+Pada revisi portfolio, AI mengerjakan porsi penyusunan teks yang besar. Karena itu, nilai manusianya ada pada fakta, koreksi, dan keputusan, bukan pada pengetikan.
+
+## Penggunaan AI
+
+- **Alat dan peran:** ChatGPT untuk tinjauan bahasa proposal, dan juga untuk menyiapkan draf awal jawabanku atas pertanyaan penyusunan portfolio Minggu 12 dan 14 sebelum jawaban itu kuberikan kepada Claude. Claude untuk menyusun struktur dan draf portfolio serta mengevaluasi kelengkapan evidence.
+- **Yang berasal dariku:** kejadian, keputusan, koreksi, dan skor. Pada draf jawaban yang disiapkan dengan ChatGPT, bagian yang tidak kuingat kutandai tidak diingat dan tidak kutulis sebagai fakta.
+- **Pemeriksaan:** setiap output AI kuperiksa sebelum dipakai.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** sekolah terbuka dan meminta penyesuaian waktu. Penilai memberi hasil W6 dan W7.
+
+**Adaptation/replay:** jadwal kegiatan disesuaikan dengan permintaan sekolah. Portfolio W6 dan W7 disusun ulang tanpa template kosong.
+
+**Next practice:** menyimpan versi proposal sebelum dan sesudah tinjauan AI, supaya revisi manusia bisa ditunjukkan dengan contoh kalimat.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Karakter sekolah dibaca dari interaksi dan dinyatakan sebagai persepsi, bukan asumsi |
+| Objective & State | 3 | Tujuan jelas dan izin diperoleh; state akhir dan detail kesepakatan tidak semua kuingat |
+| Repertoire, Language & AI | 4 | Peran AI dibatasi pada bahasa, prompt dicantumkan, dan ada contoh konkret revisi manusia |
+| Response & Adaptation | 3 | Menyesuaikan waktu dengan permintaan sekolah; tidak ada contoh sebelum dan sesudah pada proposal |
+| Agreement, Action & Relationship | 4 | Izin diberikan, kegiatan terlaksana, dan hubungan dengan sekolah baik |
+
+**Total:** 17 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
