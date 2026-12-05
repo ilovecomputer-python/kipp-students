@@ -7461,7 +7461,62 @@
     "href": "portfolio/week-13.html#konteks-performance",
     "title": "Public Contribution Challenge",
     "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "text": "Konteks performance\nTanggal dan setting: Pitch OptiSense dipresentasikan di depan kelas besar. Tanggal pastinya tidak kucatat.\nPersons dan relationship: Aku anggota Kelompok 3 (lima anggota) pada mata kuliah WI2001. Pitch deck OptiSense disusun bersama. Audiens langsungnya adalah peserta kelas besar, sedangkan publik yang dituju produk adalah pengguna gawai. Nama anggota lain tidak ditulis di sini.\nObjective dan initial state: Objective-nya adalah publik memahami bahwa melihat layar terlalu dekat dan terlalu lama berisiko bagi mata, dan bahwa OptiSense membantu memantau jarak dan waktu layar. Initial state: pengguna gawai belum memiliki cara yang mudah untuk mengetahui jarak pandang dan lama penggunaan layarnya.",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#public-character-target-dan-taida-map",
+    "href": "portfolio/week-13.html#public-character-target-dan-taida-map",
+    "title": "Public Contribution Challenge",
+    "section": "Public character, target, dan TAIDA map",
+    "text": "Public character, target, dan TAIDA map\n\n\n\n\n\n\n\nElemen\nIsi\n\n\n\n\nPublic character\nPengguna gawai, terutama remaja, dengan screen time tinggi. Deck menyebut rata-rata 7–8 jam per hari dan kebiasaan melihat layar dari jarak kurang dari 30 cm.\n\n\nTarget\nPengguna yang menatap layar dari dekat dan terlalu lama, serta pihak yang menilai solusinya\n\n\nObjective\nMemahami risiko, mengetahui solusinya, dan menerapkan kebiasaan layar yang lebih sehat\n\n\n\nTAIDA map pada deck:\n\n\n\n\n\n\n\nTahap\nCara deck membangunnya\n\n\n\n\nAttention\nSlide latar belakang: berita tentang screen time orang Indonesia 7,5 jam per hari dan artikel tentang risiko kerusakan mata akibat menonton terlalu dekat\n\n\nInterest\nSlide masalah dan solusi: risiko mata lelah dan miopia, lalu sistem yang mendeteksi jarak mata ke layar dan memantau screen time\n\n\nDesire\nSlide tujuan: mengurangi risiko gangguan mata dan meningkatkan kebiasaan sehat menggunakan gadget\n\n\nAction\nPrototipe dan pengujian: alat dan dashboard yang bisa dicoba, dengan peringatan “Terlalu Dekat! Mundur!” dan “Istirahatkan Mata Anda!”",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#public-artifact-dan-sumber-evidence",
+    "href": "portfolio/week-13.html#public-artifact-dan-sumber-evidence",
+    "title": "Public Contribution Challenge",
+    "section": "Public artifact dan sumber evidence",
+    "text": "Public artifact dan sumber evidence\nArtefak: pitch deck OptiSense (14 slide), “Sistem Monitoring Jarak Layar untuk Kesehatan Mata”, Kelompok 3. Deck mengikuti alur Empathize, Define, Ideate, Prototype, Test.\n\n\n\n\n\n\n\nBagian deck\nIsi\n\n\n\n\nLatar belakang\nDua artikel sebagai sumber, yaitu kumparanNEWS (17 Juni 2025) tentang screen time orang Indonesia dan ABC News (13 Maret 2018) tentang risiko menonton video terlalu dekat\n\n\nSolusi dan tujuan\nSistem pendeteksi jarak mata ke layar dengan peringatan, dan pemantau screen time dengan peringatan bila melewati batas waktu\n\n\nDaftar komponen\nSembilan komponen: Arduino Uno, sensor ultrasonik, LCD 16x2, kabel, breadboard, dan lainnya\n\n\nDesain dan rangkaian hardware\nSkema rangkaian dan foto rangkaian sebenarnya\n\n\nDesain software\nDashboard web berisi grafik screen time dan jarak mata ke layar, dengan saran seperti trik 20-20-20\n\n\nFlowchart\nSensor membaca jarak, layar menampilkan peringatan jika kurang dari 30 cm, lalu data dikirim ke website\n\n\nHasil pengujian\nFoto LCD yang menampilkan timer dan jarak, serta dashboard yang berjalan\n\n\nSaran pengembangan\nPenanganan “loophole”: toleransi 3 detik pada perhitungan waktu pengguna menjauh\n\n\nLogbook\nPembagian tugas anggota",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#context-collapse-dan-reputation-check",
+    "href": "portfolio/week-13.html#context-collapse-dan-reputation-check",
+    "title": "Public Contribution Challenge",
+    "section": "Context-collapse dan reputation check",
+    "text": "Context-collapse dan reputation check\nPemeriksaan ini kulakukan saat menyusun portfolio, dengan membaca ulang deck seolah-olah sebagai orang yang belum pernah mengikuti proyeknya.\n\n\n\n\n\n\n\nHal yang diperiksa\nTemuan\n\n\n\n\nSumber vs klaim\nSlide latar belakang mengutip berita tentang screen time orang Indonesia secara umum (7,5 jam per hari), sedangkan slide berikutnya menyebut rata-rata remaja 7–8 jam per hari. Sasaran klaimnya berbeda dari sumber yang ditampilkan. Klaim jarak pandang “kurang dari 30 cm” dan “miopia meningkat” tidak disertai sumber di slide.\n\n\nKonsistensi angka jarak\nFlowchart dan alat menandai bahaya pada jarak kurang dari 30 cm, sedangkan dashboard menyarankan jarak ideal sekitar 50–70 cm, dan ilustrasi di slide solusi memakai 35 cm dan 60 cm. Pembaca bisa bingung angka mana yang benar.\n\n\nKonsistensi biaya\nTotal harga komponen tertulis Rp215.500, tetapi jumlah harga pada baris-baris tabel tidak sama dengan itu. Jika semua baris dijumlah hasilnya Rp385.500, dan jika baris kabel data dan Arduino berbagi satu harga hasilnya Rp264.500.\n\n\nBatas klaim produk\nPengujian hanya menampilkan foto alat dan dashboard yang berjalan, tanpa data ketepatan sensor atau uji coba dengan pengguna. Deck tidak menyatakan bahwa alat terbukti mengurangi gangguan mata, dan klaim seperti itu memang tidak boleh dibuat.\n\n\nPrivasi dan reputasi\nSlide memuat nama dan NIM seluruh anggota, serta foto orang lain dari artikel dan stok. Data pengguna pada dashboard tampak berupa contoh atau hasil uji, bukan data pribadi.",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#response",
+    "href": "portfolio/week-13.html#response",
+    "title": "Public Contribution Challenge",
+    "section": "Response",
+    "text": "Response\nAudiens menilai OptiSense sebagai inovasi yang bagus, tetapi agak mahal untuk kebutuhan masalah yang dituju. Aku tidak mencatat kalimat persisnya.",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#correction",
+    "href": "portfolio/week-13.html#correction",
+    "title": "Public Contribution Challenge",
+    "section": "Correction",
+    "text": "Correction\nBerdasarkan pemeriksaan di atas, perbaikan yang diperlukan pada versi berikutnya:\n\nMenyelaraskan klaim dan sumber: sebutkan sumber untuk angka remaja 7–8 jam, atau ubah klaimnya menjadi sesuai artikel (orang Indonesia secara umum).\nMenyelaraskan angka jarak antara alat, dashboard, dan ilustrasi.\nMenghitung ulang total biaya atau menjelaskan komponen mana yang berbagi harga.\nMenambahkan batas klaim: prototipe ini memantau jarak dan waktu, belum terbukti mengurangi gangguan mata.\nMenimbang ulang pilihan komponen dan harga, karena audiens menilai solusi ini cukup mahal untuk masalah yang dituju.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -7472,7 +7527,7 @@
     "href": "portfolio/week-13.html#evidence",
     "title": "Public Contribution Challenge",
     "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "text": "Evidence\n\nArtefak: pitch deck OptiSense (PDF, 14 slide). File tidak disematkan di halaman ini.\nKontribusi individual (menurut logbook di deck):\n\nperancangan desain hardware;\nperancangan rangkaian hardware;\ntesting alat.\n\nBagian lain dikerjakan anggota lain, termasuk program Arduino, perancangan website, penyusunan PPT dan laporan, serta penjelasan daftar komponen dan solusi.\nBukti yang ada di deck: skema hardware, foto rangkaian, tangkapan layar dashboard, flowchart, serta foto pengujian LCD dan dashboard.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -7483,7 +7538,7 @@
     "href": "portfolio/week-13.html#analisis-komunikasi",
     "title": "Public Contribution Challenge",
     "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "text": "Analisis komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nPublik dibaca sebagai pengguna gawai dengan screen time tinggi, terutama remaja. Pitch memakai berita yang dikenal luas sebagai pembuka.\n\n\nObjective & state\nDari belum menyadari risiko jarak dan lama layar menjadi memahami risikonya dan mengetahui alat pemantaunya.\n\n\nRepertoire & language\nPesan utama dibuat sederhana: dekat dan lama = berisiko, ada alat yang mengingatkan. Alur Empathize sampai Test, grafik dashboard, flowchart, dan foto prototipe dipakai sebagai bukti visual.\n\n\nResponse & adaptation\nAudiens menilai OptiSense inovasi yang bagus, tetapi cukup mahal untuk kebutuhan masalahnya. Dari pemeriksaan ulang ditemukan juga klaim, angka jarak, dan angka biaya yang perlu diselaraskan.\n\n\nAgreement/action\nTidak ada kesepakatan yang tercatat. Tindak lanjut berupa koreksi dan saran pengembangan seperti penanganan toleransi 3 detik.\n\n\nRelationship outcome\nAku bekerja sama dengan empat anggota lain dengan pembagian tugas yang tercatat di logbook.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -7494,7 +7549,7 @@
     "href": "portfolio/week-13.html#penggunaan-ai",
     "title": "Public Contribution Challenge",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Penggunaan AI\n\nAlat dan peran: Claude dipakai untuk membaca deck, menyusun struktur portfolio ini, dan memeriksa konsistensi sumber, angka jarak, dan angka biaya.\nPemakaian AI pada proyek OptiSense: AI hanya dipakai untuk kode Arduino.\nYang berasal dariku: kontribusi pada hardware dan pengujian, serta keputusan apa yang ditulis di portfolio ini.\nPemeriksaan: temuan pada bagian pemeriksaan kukonfirmasi dengan membaca ulang slide.\nPrivacy: nama dan NIM anggota lain tidak ditulis di portfolio ini.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -7505,7 +7560,7 @@
     "href": "portfolio/week-13.html#feedback-dan-tindak-lanjut",
     "title": "Public Contribution Challenge",
     "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Audiens menilai OptiSense sebagai inovasi yang bagus, tetapi agak mahal untuk kebutuhan masalah yang dituju.\nAdaptation/replay: lima koreksi pada bagian Correction, termasuk menimbang ulang biaya.\nNext practice: memeriksa setiap klaim dan angka pada slide terhadap sumbernya sebelum pitch, menampilkan batas klaim prototipe secara eksplisit, dan menimbang kewajaran biaya solusi terhadap besar masalahnya sebelum pitch.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -7516,7 +7571,7 @@
     "href": "portfolio/week-13.html#self-assessment",
     "title": "Public Contribution Challenge",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n3\nPublik dan target dibaca dari data di deck; belum ada pengamatan langsung terhadap pengguna\n\n\nObjective & State\n3\nTujuan jelas dan alur TAIDA terlihat pada deck\n\n\nRepertoire, Language & AI\n4\nPesan sederhana, alur terstruktur, dan banyak bukti visual (skema, foto prototipe, dashboard, flowchart)\n\n\nResponse & Adaptation\n3\nRespons audiens tercatat (inovasi bagus, agak mahal) dan dijadikan koreksi; belum ada pitch ulang yang menunjukkan adaptasi\n\n\nAgreement, Action & Relationship\n3\nKerja sama tim dan pembagian tugas jelas; belum ada kesepakatan atau tindak lanjut dari audiens\n\n\n\nTotal: 16 / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
