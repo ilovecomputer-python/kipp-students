@@ -2,7 +2,7 @@
 title: "Multi-Person Negotiation Challenge"
 week: 11
 status: "Siap dinilai"
-self_score: "19/20"
+self_score: "18/20"
 assessor_score: "—"
 description: "Stakeholder map, interests, options, trade-offs, dan agreement."
 categories: [Negotiation, Stakeholder]
@@ -24,108 +24,115 @@ Memfasilitasi beberapa person dengan objective, constraint, authority, dan state
 
 ## Konteks performance
 
-**Tanggal dan setting:** Awal dan pertengahan November 2026, melalui chat LINE, dalam kepanitiaan KSEP.
+**Tanggal dan setting:** Awal November 2026 dan pertengahan November 2026, melalui chat di grup koordinasi ring (LINE), dalam kepanitiaan KSEP.
 
-**Persons dan relationship:** Aku sebagai kadiv dokumentasi dan kadiv acara adalah rekan sejajar. Pihak lain yang terkait: anggota divisi dokumentasi, kabid, dan ketua pelaksana. Identitas hanya disebut lewat peran.
+**Persons dan relationship:** Aku sebagai kadiv dokumentasi dan kadiv acara adalah rekan sejajar. Pihak lain yang terkait: anggota divisi dokumentasi, kabid, dan ketua pelaksana. Kabid dan ketua pelaksana tergabung dalam grup koordinasi ring, sehingga memiliki akses ke informasi yang dibagikan di sana. Identitas hanya disebut lewat peran.
 
-**Objective dan initial state:** Objective-nya adalah rundown disatukan dan perubahan informasi punya satu jalur. Initial state: rundown tersebar di dua Drive, sekitar tiga anggota divisiku kesulitan mencari informasi, dan plotting dokumentasi molor dua hari.
+**Objective dan initial state:** Objective-nya adalah rundown disatukan dan perubahan informasi punya satu jalur. Initial state: rundown tersebar di dua Google Drive, sekitar tiga anggota divisiku kesulitan mencari informasi, dan plotting dokumentasi molor dua hari.
 
 ## Stakeholder dan multi-state map
 
-Aku merupakan kadiv dokumentasi di kepanitiaan KSEP. Saat persiapan acara, timku membutuhkan rundown untuk melakukan plotting. Namun, rundown yang sama tersebar di dua Drive berbeda. Akibatnya, sekitar tiga anggota divisiku kesulitan mencari informasi dan plotting dokumentasi molor dua hari dari rencana.
-
-Ada beberapa pihak yang berkaitan dengan masalah ini, yaitu anggota divisi dokumentasi, aku sebagai kadiv dokumentasi, kabid, kadiv acara, dan ketua pelaksana.
-
-Aku memilih menghubungi kadiv acara secara langsung karena rundown berasal dari divisinya dan posisi kami sejajar. Menurutku, masalah ini masih bisa diselesaikan melalui koordinasi antarkadiv tanpa harus langsung melibatkan ketua pelaksana.
+Pihak yang berkaitan dengan masalah ini adalah anggota divisi dokumentasi, aku, kabid, kadiv acara, dan ketua pelaksana. Aku memilih menyampaikan masalah kepada kadiv acara, karena rundown berasal dari divisinya dan posisi kami sejajar. Menurutku, masalah ini masih bisa diselesaikan lewat koordinasi antarkadiv tanpa langsung membawanya ke ketua pelaksana.
 
 **Pemetaan stakeholder:**
 
 | Stakeholder | Position | Interest |
 |---|---|---|
-| Anggota dokumentasi | Membutuhkan rundown yang mudah ditemukan | Dapat melakukan plotting tanpa terhambat pencarian informasi |
-| Aku sebagai kadiv dokumentasi | Meminta rundown disatukan | Memastikan pekerjaan tim berjalan sesuai rencana |
-| Kabid | Terdampak miskomunikasi | Mendapatkan informasi yang konsisten untuk koordinasi |
-| Kadiv acara | Bersedia merapikan rundown | Mengelola dokumen dengan lebih teratur dan mengurangi miskomunikasi |
-| Ketua pelaksana | Memiliki kewenangan atas aturan lintas divisi | Memastikan koordinasi kepanitiaan berjalan dengan baik |
+| Anggota dokumentasi | Membutuhkan satu rundown yang jelas | Dapat melakukan plotting tanpa terhambat pencarian informasi |
+| Aku (kadiv dokumentasi) | Meminta rundown disatukan | Pekerjaan tim berjalan sesuai rencana |
+| Kadiv acara | Awalnya keberatan, kemudian bersedia merapikan rundown | Mengelola beban kerja timnya yang sedang sibuk, dan mengurangi miskomunikasi |
+| Kabid | Tergabung di grup koordinasi ring; respons terhadap perubahan tidak diketahui | Informasi yang konsisten untuk koordinasi |
+| Ketua pelaksana | Tergabung di grup koordinasi ring; respons terhadap perubahan tidak diketahui | Koordinasi kepanitiaan berjalan baik |
 
-Position merupakan hal yang disampaikan atau dilakukan oleh masing-masing pihak, sedangkan interest menjelaskan kebutuhan atau alasan di baliknya. Dengan memisahkan keduanya, aku bisa melihat bahwa kebutuhan kedua divisi sebenarnya sejalan, yaitu memperoleh informasi yang jelas dan menghindari miskomunikasi.
+Penolakan awal kadiv acara berkaitan dengan beban kerja timnya, bukan karena kebutuhan dokumentasi tidak penting. Kebutuhan kedua divisi sebenarnya sejalan: sama-sama membutuhkan informasi yang jelas dan terpusat.
 
-**Multi-state map sebelum negosiasi:**
+**Multi-state map:**
 
-| Stakeholder | State | Dasar penilaian |
-|---|---|---|
-| Aku | Attention | Menyadari masalah dan dampaknya terhadap pekerjaan tim |
-| Anggota dokumentasi | Attention | Mengalami langsung kesulitan mencari rundown |
-| Kabid | Belum dapat dipastikan | Diketahui sempat terdampak miskomunikasi, tetapi kondisi sebelum negosiasi tidak dijelaskan lebih lanjut |
-| Kadiv acara | Belum dapat dipastikan | Belum ada informasi yang cukup mengenai kesadarannya terhadap dampak masalah sebelum dihubungi |
-| Ketua pelaksana | Belum dapat dipastikan | Tidak terlibat langsung dalam koordinasi penyelesaian |
-
-Aku tidak mengasumsikan bahwa semua pihak memiliki tingkat kesadaran atau ketertarikan yang sama. Pemetaan ini digunakan untuk membedakan pihak yang mengalami masalah secara langsung, pihak yang menjadi tujuan negosiasi, dan pihak yang memiliki kewenangan lebih luas.
+| Stakeholder | Sebelum | Setelah | Indikator |
+|---|---|---|---|
+| Aku | Attention | Action | Menindaklanjuti dan memeriksa penerapan solusi |
+| Kadiv acara | Fokus pada beban timnya, keberatan terhadap permintaan | Action | Mengakui rundown di dua Drive menyulitkan, merapikan rundown, dan mengonfirmasi satu Drive |
+| Anggota dokumentasi | Attention | Kondisi kerja membaik | Plotting minggu itu tidak molor |
+| Kabid | Belum dapat dipastikan | Belum dapat dipastikan | Ada di grup, tetapi tidak ada respons yang bisa kupastikan |
+| Ketua pelaksana | Belum dapat dipastikan | Belum dapat dipastikan | Ada di grup, tetapi tidak ada respons yang bisa kupastikan |
 
 ## Evidence
 
 ::: {.evidence-block}
-Pada awal November 2026, aku menghubungi kadiv acara melalui LINE. Aku menjelaskan bahwa tim dokumentasi kesulitan mencari rundown karena tersebar di dua Drive dan meminta agar dokumen tersebut dijadikan satu.
+**Negosiasi** (rekonstruksi dari ingatan, bukan salinan chat asli)
 
-Kadiv acara merespons:
+**Awal November 2026 — grup koordinasi ring**
 
-> "Oke aman aja, nanti aku rapikan. Maaf kemarin tim kami chaos juga."
+| Giliran | Pembicara | Isi pokok |
+|---|---|---|
+| 1 | Aku | Menyampaikan bahwa tim dokumentasi kesulitan mencari rundown karena tersebar di dua Google Drive, sehingga sekitar tiga anggota kesulitan memperoleh informasi dan plotting terlambat dua hari. Aku mengusulkan rundown disatukan ke satu Drive. |
+| 2 | Kadiv acara | Menyampaikan keberatan karena tim acara sedang sangat sibuk. Merapikan dan memindahkan dokumen dianggap pekerjaan tambahan yang belum bisa langsung dilakukan. |
+| 3 | Aku | Menjelaskan bahwa tujuanku bukan menambah beban tim acara, melainkan agar kedua divisi memakai sumber informasi yang sama dan tidak memakai rundown yang berbeda. |
+| 4 | Kadiv acara | Mengakui bahwa rundown di dua Drive memang dapat menyulitkan koordinasi. Setelah pembahasan, ia bersedia merapikan dan menyatukan dokumen. Salah satu ucapannya yang kuingat: "Oke aman aja, nanti aku rapikan. Maaf kemarin tim kami chaos juga." |
+| 5 | Aku | Mengusulkan agar perubahan rundown berikutnya juga disampaikan lewat satu jalur pemberitahuan, supaya anggota dokumentasi tidak tertinggal informasi. |
 
-Respons tersebut menunjukkan bahwa kadiv acara menerima penyampaian masalah dan bersedia melakukan perbaikan.
+**Pertengahan November 2026 — grup koordinasi ring**
 
-Saat membahasnya lebih lanjut, kadiv acara juga mengakui bahwa rundown di dua tempat memang menyulitkan dan sebaiknya dijadikan satu agar tidak terjadi miskomunikasi.
+| Giliran | Pembicara | Isi pokok |
+|---|---|---|
+| 1 | Aku | Menanyakan tindak lanjut penyatuan rundown. |
+| 2 | Kadiv acara | Mengonfirmasi rundown sudah ada di satu Drive, dan perubahan selanjutnya akan diinformasikan lewat grup koordinasi ring. |
 
-Dari situ, aku melihat bahwa kepentingan kami sebenarnya sejalan. Aku membutuhkan rundown yang mudah diakses untuk tim dokumentasi, sedangkan kadiv acara juga ingin pengelolaan informasi lebih tertata.
+**Momen adaptasi:** pada awalnya aku berfokus pada kebutuhan tim dokumentasi. Setelah kadiv acara menyampaikan bahwa timnya sangat sibuk, aku mengubah pendekatan dengan menegaskan bahwa tujuanku bukan menambah beban mereka, lalu mengarahkan pembicaraan ke perbaikan alur pemberitahuan, bukan hanya pemindahan dokumen.
 
-Aku kemudian mengarahkan pembicaraan pada perbaikan alur kerja, bukan hanya pemindahan dokumen. Solusi yang dibahas adalah menggunakan satu Drive sebagai tempat penyimpanan rundown dan satu jalur untuk mengabarkan perubahan.
+Karena percakapan terjadi di grup koordinasi ring, kabid dan ketua pelaksana memiliki akses ke pembicaraan tersebut. Aku tidak dapat memastikan apakah mereka membacanya atau menanggapinya.
 :::
 
-## Options, agreement, dan dissent
+## Frames, options, dan trade-off
 
-Ada beberapa alternatif penyelesaian yang dapat dipertimbangkan:
+**Tiga frame:**
+
+1. **Masalah penyimpanan dokumen:** rundown di dua Drive membuat anggota sulit menentukan versi yang dipakai. Solusinya satu tempat penyimpanan.
+2. **Masalah alur komunikasi:** menyatukan dokumen belum cukup jika perubahan tidak disampaikan kepada divisi yang membutuhkan. Diperlukan satu jalur pemberitahuan.
+3. **Masalah beban kerja:** kadiv acara keberatan karena timnya sibuk, sehingga penyelesaian perlu mempertimbangkan beban pihak lain, bukan hanya kebutuhan dokumentasi.
+
+**Opsi:**
 
 | Opsi | Keuntungan | Trade-off |
 |---|---|---|
 | Tetap menggunakan dua Drive | Tidak perlu memindahkan dokumen | Risiko kebingungan dan miskomunikasi tetap ada |
-| Menyatukan rundown dalam satu Drive | Semua pihak mengakses sumber informasi yang sama | Dokumen perlu dijaga agar tetap diperbarui |
-| Menyatukan rundown dan menetapkan jalur pemberitahuan perubahan | Informasi utama terpusat dan perubahan lebih mudah diketahui | Membutuhkan konsistensi dalam menyampaikan pembaruan |
+| Menyatukan rundown dalam satu Drive | Semua pihak mengakses sumber yang sama | Dokumen perlu dijaga agar tetap diperbarui |
+| Satu Drive dan satu jalur pemberitahuan perubahan | Informasi terpusat dan perubahan lebih mudah diketahui | Membutuhkan konsistensi dalam memberi pembaruan |
 
-Solusi yang diterapkan menggabungkan opsi kedua dan ketiga. Rundown disimpan dalam satu Drive, sedangkan perubahan informasi disampaikan melalui grup koordinasi ring.
+Solusi yang diterapkan menggabungkan opsi kedua dan ketiga: satu Drive sebagai tempat rundown dan grup koordinasi ring sebagai jalur pemberitahuan perubahan.
 
-Sekitar pertengahan November 2026, aku kembali menghubungi kadiv acara melalui LINE untuk menanyakan apakah rundown sudah dijadikan satu. Aku juga menyampaikan bahwa plotting tim dokumentasi sempat molor dua hari.
+## Agreement, dissent, safeguard, dan review
 
-Kadiv acara menjawab bahwa rundown sekarang sudah berada di satu Drive dan setiap perubahan akan dikabarkan melalui grup koordinasi ring.
+**Agreement:** rundown disatukan dalam satu Drive sebagai sumber informasi utama, dan perubahan berikutnya diinformasikan lewat grup koordinasi ring.
 
-**Perubahan state setelah negosiasi:**
+**Dissent:** penolakan awal datang dari kadiv acara karena timnya sedang sangat sibuk. Setelah kebutuhan dokumentasi dijelaskan dan kondisi tim acara dipertimbangkan, ia bersedia. Aku tidak dapat memastikan adanya penolakan lanjutan setelah kesepakatan, dan tidak dapat memastikan sikap kabid dan ketua pelaksana.
 
-| Stakeholder | Sebelum | Setelah | Indikator |
-|---|---|---|---|
-| Aku | Attention | Action | Melakukan tindak lanjut dan menerima mekanisme koordinasi yang diterapkan |
-| Kadiv acara | Belum dapat dipastikan | Action | Merapikan rundown dan menyampaikan jalur pemberitahuan perubahan |
-| Anggota dokumentasi | Attention | Kondisi kerja membaik | Plotting pada minggu tersebut tidak mengalami keterlambatan |
-| Kabid | Belum dapat dipastikan | Belum dapat dipastikan | Tidak ada informasi lanjutan yang cukup |
-| Ketua pelaksana | Belum dapat dipastikan | Belum dapat dipastikan | Tidak terlibat langsung dalam penyelesaian |
+**Safeguard:**
 
-Tidak ada dissent atau penolakan yang disampaikan secara eksplisit oleh kadiv acara. Namun, aku tidak menganggap hal tersebut berarti semua pihak pasti memiliki pandangan yang sama. Kesepakatan yang dapat dipastikan adalah penerapan satu Drive dan satu jalur pemberitahuan perubahan.
+- menentukan satu dokumen sebagai sumber informasi utama;
+- menyampaikan setiap perubahan rundown lewat jalur yang disepakati;
+- memastikan divisi yang membutuhkan informasi mengetahui perubahannya;
+- mempertimbangkan beban kerja divisi lain saat meminta bantuan;
+- menghubungi pihak yang bertanggung jawab langsung lebih dulu sebelum membawa masalah ke tingkat koordinasi yang lebih tinggi.
 
-Setelah solusi diterapkan, plotting tim dokumentasi pada minggu tersebut tidak molor lagi dan hubungan dengan kadiv acara tetap baik.
+**Hasil:** plotting tim dokumentasi pada minggu itu tidak molor lagi, dan hubungan dengan kadiv acara tetap baik meskipun awalnya ada keberatan.
+
+**Review plan:** memastikan perubahan dokumen tidak hanya dilakukan, tetapi juga dikomunikasikan kepada semua pihak yang membutuhkan. Bila masalah serupa muncul lagi, aku menyampaikan kendala lebih awal dan memastikan semua pihak terkait memperoleh informasi yang sama.
 
 ## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
 |---|---|
-| Person & character | Kadiv acara menyediakan rundown dan berwenang mengatur penyimpanannya, dengan posisi sejajar denganku. Lima pihak kupetakan dengan memisahkan position dan interest. |
-| Objective & state | Objective: rundown disatukan dan perubahan punya satu jalur. State sebelum dan sesudah dipetakan untuk setiap stakeholder. Tiga stakeholder tidak dapat dipastikan karena informasinya tidak cukup. |
-| Repertoire & language | Masalah disampaikan lewat dampaknya terhadap pekerjaan tim, bukan menyalahkan divisi acara. Komunikasi langsung lewat LINE dengan bahasa sesuai hubungan antarkadiv. |
-| Response & adaptation | Kadiv acara menerima permintaan dan mengakui bahwa rundown di dua tempat menyulitkan. Aku mengarahkan pembicaraan dari merapikan dokumen ke perbaikan alur penyampaian perubahan. |
-| Agreement/action | Satu Drive sebagai tempat rundown dan grup koordinasi ring sebagai jalur perubahan. Keduanya diterapkan. |
-| Relationship outcome | Plotting tim dokumentasi minggu itu tidak molor lagi dan hubungan dengan kadiv acara tetap baik. Tidak ada dissent eksplisit, dan itu tidak kuanggap berarti semua pihak pasti sependapat. |
+| Person & character | Kepentingan anggota dokumentasi, beban kerja tim acara, dan posisi kabid serta ketua pelaksana dipetakan. Keberatan kadiv acara dibaca sebagai soal beban kerja, bukan soal pentingnya kebutuhan dokumentasi. |
+| Objective & state | Objective: satu sumber rundown yang jelas dan satu jalur pemberitahuan. State kadiv acara bergeser dari fokus pada beban timnya menjadi bersedia merapikan dan mengonfirmasi penerapannya. |
+| Repertoire & language | Masalah disampaikan lewat dampaknya terhadap pekerjaan tim, dengan penegasan bahwa tujuannya bukan menambah beban tim acara. |
+| Response & adaptation | Saat kadiv acara keberatan, aku tidak memaksakan permintaan, menjelaskan kembali tujuanku, lalu menambahkan perbaikan alur pemberitahuan. |
+| Agreement/action | Satu Drive dan grup koordinasi ring sebagai jalur perubahan, dan keduanya diterapkan. |
+| Relationship outcome | Hubungan dengan kadiv acara tetap baik. Respons kabid dan ketua pelaksana tidak dapat dipastikan. |
 
 ### Relationship review
 
-Menurutku, koordinasi berjalan baik karena aku menyampaikan masalah berdasarkan dampaknya terhadap pekerjaan tim, bukan menyalahkan divisi acara. Aku juga memilih pihak yang paling berkaitan dengan sumber masalah agar penyelesaiannya tidak perlu melibatkan lebih banyak orang.
-
-Dari pengalaman ini, aku belajar bahwa negosiasi bukan hanya tentang menyampaikan permintaan, tetapi juga memahami kepentingan pihak lain. Dengan mengetahui bahwa kedua divisi sama-sama membutuhkan informasi yang jelas, solusi dapat diarahkan pada kebutuhan bersama.
+Menurutku, koordinasi berjalan baik karena aku menyampaikan masalah berdasarkan dampaknya terhadap pekerjaan tim, bukan menyalahkan divisi acara, dan tidak memaksakan permintaan ketika mereka sedang sibuk. Dari pengalaman ini aku belajar bahwa negosiasi bukan hanya menyampaikan permintaan, tetapi juga memahami kepentingan dan kondisi pihak lain.
 
 ## Penggunaan AI
 
@@ -139,23 +146,35 @@ AI tidak digunakan untuk menentukan pihak yang harus dihubungi atau mengambil ke
 
 ## Feedback dan tindak lanjut
 
-**Feedback yang diterima:** Kadiv acara merespons, "Oke aman aja, nanti aku rapikan. Maaf kemarin tim kami chaos juga." Ia juga mengakui bahwa rundown di dua tempat menyulitkan dan menjelaskan mekanisme setelah perubahan: satu Drive dan pemberitahuan lewat grup koordinasi ring.
+**Feedback yang diterima:** kadiv acara awalnya keberatan karena timnya sangat sibuk. Setelah aku menjelaskan tujuanku, ia bersedia merapikan rundown dan menjelaskan mekanisme setelahnya: satu Drive dan pemberitahuan lewat grup koordinasi ring.
 
-**Adaptation/replay:** Aku mengarahkan pembicaraan dari sekadar memindahkan dokumen menjadi perbaikan alur kerja, lalu menindaklanjuti pada pertengahan November untuk memeriksa penerapannya.
+**Keterbatasan:** kabid dan ketua pelaksana tergabung di grup koordinasi ring, tetapi aku tidak dapat memastikan apakah mereka membaca atau menyetujui perubahan itu. Hasil yang bisa kupastikan terbatas pada koordinasi antara kadiv dokumentasi dan kadiv acara.
 
-**Next practice:** memahami kepentingan pihak lain sebelum menyampaikan permintaan, dan melibatkan lebih banyak pihak yang terdampak (kabid dan ketua pelaksana) bila masalahnya meluas lintas divisi.
+**Adaptation/replay:** setelah keberatan awal, aku menegaskan tujuanku dan menindaklanjuti pada pertengahan November untuk memeriksa penerapannya.
+
+**Next practice:** memastikan pihak yang terdampak mendapat informasi dan kesempatan menanggapi. Bila masalah berikutnya melibatkan lebih banyak pihak, aku memberikan rangkuman hasil koordinasi kepada kabid dan ketua pelaksana.
+
+## Replay: bagaimana jika ada penolakan?
+
+*Bagian ini adalah latihan untuk situasi serupa di masa depan, bukan kejadian yang telah berlangsung.*
+
+**Skenario 1 — kadiv acara tetap menolak.** Aku menawarkan penyelesaian yang lebih ringan, misalnya meminta satu orang yang bertanggung jawab atas dokumen utama atau menyepakati waktu tertentu untuk merapikan rundown. Aku menjelaskan kembali dampak dua dokumen terhadap pekerjaan dokumentasi tanpa menyalahkan divisi acara.
+
+**Skenario 2 — ketua pelaksana keberatan karena tidak dilibatkan langsung.** Aku menjelaskan bahwa komunikasi awal dilakukan dengan kadiv acara karena masalahnya operasional dan melibatkan dua divisi. Aku menyampaikan rangkuman masalah, alasan memilih solusi, dan hasil kesepakatan secara terbuka, lalu memberi kesempatan kepada ketua pelaksana untuk menyampaikan masukan.
+
+**Skenario 3 — ada pihak yang menolak satu Drive atau grup koordinasi ring.** Aku mengajak pihak terkait membahas alternatif yang tetap menjamin seluruh divisi memperoleh informasi yang sama. Tujuannya bukan mempertahankan keputusanku, melainkan memastikan penyelesaian dapat diterima pihak yang terdampak.
 
 ## Self-assessment
 
-| Dimensi | Skor | Alasan |
+| Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Person & Character | 4 | Memetakan stakeholder, memahami position dan interest, serta mempertimbangkan hubungan dan kewenangan masing-masing pihak |
-| Objective & State | 4 | Menjelaskan tujuan negosiasi dan memetakan state stakeholder sebelum serta setelah proses koordinasi berdasarkan informasi yang tersedia |
-| Repertoire, Language & AI | 3 | Menggunakan komunikasi langsung dengan bahasa sesuai hubungan antarkadiv serta AI sebagai alat bantu analisis |
-| Response & Adaptation | 4 | Mengembangkan pembicaraan dari permintaan awal menjadi perbaikan alur koordinasi dan melakukan tindak lanjut |
-| Agreement, Action & Relationship | 4 | Solusi diterapkan, plotting kembali berjalan tepat waktu, dan hubungan antarkadiv tetap terjaga |
+| Person & Character | 4 | Position dan interest dipetakan per pihak, dengan pertimbangan kewenangan dan beban kerja |
+| Objective & State | 4 | Tujuan jelas, state sebelum dan sesudah dipetakan, dan ketidakpastian state kabid serta ketua diakui |
+| Repertoire, Language & AI | 4 | Bahasa menyesuaikan hubungan antarkadiv dan AI dibatasi sebagai alat analisis |
+| Response & Adaptation | 3 | Keberatan awal dijawab dengan penyesuaian pendekatan dan tindak lanjut |
+| Agreement, Action & Relationship | 3 | Kesepakatan dan hasil terlihat, tetapi respons kabid dan ketua tidak dapat diverifikasi |
 
-**Total:** 19 / 20
+**Total:** 18 / 20
 
 ::: {.assessor-only}
 ### Assessment dosen
