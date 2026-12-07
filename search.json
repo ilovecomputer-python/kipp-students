@@ -2191,11 +2191,64 @@
     "text": "Bobot dan nilai akhir UTS\n\n\n\nKomponen\nBobot\nNilai komponen\n\n\n\n\nMakalah pra-UTS (paper.qmd)\n10%\nNilai dosen pada skala 0–100\n\n\nSesi 1\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 2a\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 2b\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 3a\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 3b\n18%\nJumlah enam skor / 24 × 100\n\n\nTotal\n100%\n\n\n\n\nNilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b), dengan seluruh nilai komponen pada skala 0–100. Bobot ini berlaku di dalam nilai UTS.\nNilai sesi hanya dihitung jika keenam skor sah tersedia. BT berarti belum dapat ditetapkan, bukan nol; komponen yang belum tersedia atau belum dapat dinilai tidak dianggap nol dan bobotnya tidak dinormalisasi ulang. Nilai akhir ditulis Belum dihitung sampai nilai makalah dan kelima sesi tersedia.\nRata-rata sesi 2a/2b dan 3a/3b boleh ditampilkan sebagai ringkasan Kasus 2 dan 3. Kontribusi Kasus 1 adalah 18%, Kasus 2 adalah 36%, dan Kasus 3 adalah 36%; ringkasan kasus tidak dihitung lagi sebagai komponen tambahan.\nRubrik makalah belum ditetapkan dalam dokumen ini. Gunakan nilai makalah dari dosen atau rubrik makalah resmi bila tersedia; jangan menerapkan rubrik performance enam dimensi pada makalah atau mengarang skor. Semua usulan skor AI memerlukan moderasi dosen."
   },
   {
+    "objectID": "portfolio/UAS/slides.html#section",
+    "href": "portfolio/UAS/slides.html#section",
+    "title": "Portfolio KIPP-2",
+    "section": "",
+    "text": "Laporan UAS · Pendekatan TAIDA\n\n\nData bersih\nsebelum kesimpulan\n\n\nArtefak S-C01: notebook analisis dan verifikasi data akademik\n\n\nMaximillian Jose Andreas A (18225023) · Tim 07 · Tema 04 AI for Coding & Data Analysis\n\n\n98/142pembersihan naif\n142/142notebook S-C01\n6/6assert lulus\n\n\nTargetJalankan, jelaskan, tulis dua assertAttentionKode tanpa error membuang 44 mahasiswaInterestMasalah sama di data formulir kitaDesire142/142 terjaga, 6/6 assert lulusActionCoba notebook dalam 20 menit"
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#kode-jalan-data-hilang",
+    "href": "portfolio/UAS/slides.html#kode-jalan-data-hilang",
+    "title": "Portfolio KIPP-2",
+    "section": "Kode jalan, data hilang",
+    "text": "Kode jalan, data hilang\nAttention + Target\nKode AI yang rapi ternyata diam-diam membuang data mahasiswa\n\n\nYang terjadi\n44 dari 142mahasiswa valid terbuang0 errorpesan peringatan muncul\n\nKode AI tanpa error membuang 44 dari 142 mahasiswa\n\n\n\nNilai mustahil lolos\nIPK 4,78di atas skala 4,00122%kehadiran melebihi 100%\n\nIPK 4,78 dan kehadiran 122% tetap lolos\nTarget: jalankan, jelaskan, dan tulis assert sendiri\n\n\n\nCelah yang ditutup\n\n\n\n\n\n\n%%{init: {\"htmlLabels\": false, \"flowchart\": {\"htmlLabels\": false}, \"themeVariables\": {\"fontSize\": \"20px\", \"primaryColor\": \"#ffffff\", \"primaryBorderColor\": \"#3b82e8\", \"primaryTextColor\": \"#0f1b3d\", \"lineColor\": \"#3b82e8\", \"edgeLabelBackground\": \"#ffffff\"}}}%%\nflowchart TD\n  A[\"Kini: kode AI tanpa cek\"] --&gt; B[\"Celah: 44 mhs hilang\"]\n  B --&gt; C[\"Target: data terverifikasi\"]\n\n\n\n\n\n\n\n\n\nTarget 20 menit Jalankan notebook, jelaskan lima langkah, tulis dua assert.\n\n\n[Attention + Target] Bayangkan kalian meminta AI menulis kode untuk membersihkan data survei kelas. Kodenya berjalan mulus, tabelnya rapi, grafiknya langsung jadi, dan tidak ada satu pun pesan error. Pada dataset Tema 04 yang kami pakai, kode seperti itu ternyata diam-diam membuang empat puluh empat dari seratus empat puluh dua mahasiswa. Lebih parah lagi, nilai yang mustahil seperti IPK 4,78 dan kehadiran 122 persen tetap ikut dihitung. Inilah dilema yang ingin saya angkat: kode yang jalan belum tentu benar. Target presentasi ini sederhana dan terukur. Dalam sekitar dua puluh menit setelah ini, kalian bisa menjalankan notebook S-C01 dari awal sampai akhir, menjelaskan lima langkah pembersihan beserta alasannya, dan menulis minimal dua aturan assert untuk data kalian sendiri. Mari kita lihat dulu dari mana masalah ini sebenarnya muncul."
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#akar-masalah-ai-tanpa-aturan-domain",
+    "href": "portfolio/UAS/slides.html#akar-masalah-ai-tanpa-aturan-domain",
+    "title": "Portfolio KIPP-2",
+    "section": "Akar masalah: AI tanpa aturan domain",
+    "text": "Akar masalah: AI tanpa aturan domain\nInterest\nMasalah yang sama ada di data formulir dan spreadsheet kita\n\n\nEmpat masalah data\n21desimal koma8duplikat NIM26sel kosong8nilai mustahil\n\nDesimal koma, duplikat, sel kosong, nilai mustahil\n\n\n\nKenapa tidak terlihat\n\nto_numeric lalu dropna tidak pernah error\nMasalah sama ada di data formulir kita\n\ndf[\"IPK\"] = pd.to_numeric(df[\"IPK\"], errors=\"coerce\")  # \"3,07\" → NaN, tanpa peringatandf = df.dropna()  # 47 baris ikut terhapusassert df[\"IPK\"].between(0, 4).all()  # pengaman yang hilang\n\n\nDua jalur\n\n\n\n\n\n\n%%{init: {\"htmlLabels\": false, \"flowchart\": {\"htmlLabels\": false}, \"themeVariables\": {\"fontSize\": \"20px\", \"primaryColor\": \"#ffffff\", \"primaryBorderColor\": \"#3b82e8\", \"primaryTextColor\": \"#0f1b3d\", \"lineColor\": \"#3b82e8\", \"edgeLabelBackground\": \"#ffffff\"}}}%%\nflowchart TD\n  D[\"Data survei kotor\"] --&gt; E[\"AI sembarangan\"]\n  E --&gt; F[\"Sampel bias\"]\n  D --&gt; G[\"Triune: II + CI + AI\"]\n  G --&gt; H[\"Data terverifikasi\"]\n\n\n\n\n\n\n\n\n\nDilema Bagaimana memakai AI tanpa kehilangan kebenaran data?\n\n\n[Interest] Kenapa ini relevan untuk kita? Data yang kita olah untuk praktikum, kepanitiaan, atau tugas akhir biasanya berasal dari formulir daring dan spreadsheet. Data seperti itu sering memakai koma sebagai pemisah desimal, ada responden yang mengisi dua kali, ada sel kosong, dan kadang ada nilai yang tidak masuk akal. Kode generik yang sering disarankan AI, yaitu to_numeric lalu dropna, tidak pernah gagal. Fungsi itu mengubah “3,07” menjadi kosong tanpa peringatan, lalu barisnya ikut terhapus. Jadi masalahnya bukan pada AI semata, tetapi pada pemakaian AI tanpa aturan domain dari manusia. Di sebelah kanan terlihat dua jalur. Jalur AI sembarangan berakhir pada sampel bias. Jalur Triune menggabungkan penilaian individu, review kolektif, dan bantuan AI sehingga berakhir pada data yang terverifikasi. Artefak saya dibuat supaya jalur kedua ini mudah diikuti siapa pun."
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#artefak-s-c01-notebook-lima-langkah",
+    "href": "portfolio/UAS/slides.html#artefak-s-c01-notebook-lima-langkah",
+    "title": "Portfolio KIPP-2",
+    "section": "Artefak S-C01: notebook lima langkah",
+    "text": "Artefak S-C01: notebook lima langkah\nDesire · mekanisme\nPanduan keterampilan dan Jupyter Notebook yang bisa dijalankan ulang\n\n\nPipeline Putaran 2\n21Koma → titik8Dedup NIM8Karantina34Imputasi median6/6Assert\n\nKoma ke titik, dedup NIM, karantina, imputasi median\nEnam assert menghentikan analisis bila aturan dilanggar\nAlur Tema 04: K-C01 → S-C01 → P-C01 → C-C01\n\nIIaturan domain dari manusiaCIreview Tim 08, dijalankan ulang\n\n\nPembagian peran\n\n\n\n\n\n\n%%{init: {\"htmlLabels\": false, \"flowchart\": {\"htmlLabels\": false}, \"themeVariables\": {\"fontSize\": \"20px\", \"primaryColor\": \"#ffffff\", \"primaryBorderColor\": \"#3b82e8\", \"primaryTextColor\": \"#0f1b3d\", \"lineColor\": \"#3b82e8\", \"edgeLabelBackground\": \"#ffffff\"}}}%%\nflowchart TD\n  M[\"Mahasiswa: tetapkan aturan domain\"] --&gt; A[\"AI: tulis draf kode\"]\n  A --&gt; N[\"Notebook S-C01: 6 assert\"]\n  N --&gt;|lulus| R[\"Rekan: jalankan ulang, review\"]\n  N --&gt;|gagal| M\n\n\n\n\n\n\n\n\n\nArtefak S-C01 AI menulis draf, manusia memegang aturan domain.\n\n\n[Desire: mekanisme] Inilah artefak yang saya kontribusikan, S-C01 dengan kode 04.02.01. Isinya halaman panduan keterampilan dan sebuah Jupyter Notebook. Notebook ini menjalankan dua putaran. Putaran pertama meniru kode naif supaya kita bisa melihat kesalahannya sendiri. Putaran kedua menerapkan lima langkah berurutan: ganti koma menjadi titik sebelum konversi angka, hapus duplikat berdasarkan NIM, karantina nilai di luar rentang, isi sel kosong dengan median, lalu kunci semuanya dengan enam assert. Kalau ada aturan yang dilanggar, notebook berhenti dan tidak membiarkan analisis berlanjut. Diagram di kanan menunjukkan pembagian perannya. AI membantu membuat draf kode, mahasiswa menetapkan aturan domain, notebook memeriksa, dan rekan menjalankan ulang serta memberi review. S-C01 menyambung konsep di K-C01 dan prompt di P-C01. Jadi kalian tidak harus mulai dari nol, cukup ikuti urutan sel di notebook."
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#bukti-dan-batasan",
+    "href": "portfolio/UAS/slides.html#bukti-dan-batasan",
+    "title": "Portfolio KIPP-2",
+    "section": "Bukti dan batasan",
+    "text": "Bukti dan batasan\nDesire · bukti\nSemua angka berasal dari output notebook yang dijalankan ulang\n\n\nHasil pada 150 baris\n98/142naif · 8 anomali lolos142/142S-C01 · 0 anomali0,573 → 0,374simpangan baku IPK\n\nNaif: 98 dari 142 mahasiswa, 8 anomali lolos\nS-C01: 142 dari 142, 0 anomali, 6/6 lulus\n\n\n\nDistribusi IPK\nKiri: Putaran 1 meloloskan IPK di luar skala. Kanan: Putaran 2 terverifikasi, mean 3,17.\n\nBatas: data sintetis, korelasi bukan sebab-akibat\n\n\n\nAlur data\n\n\n\n\n\n\n%%{init: {\"htmlLabels\": false, \"flowchart\": {\"htmlLabels\": false}, \"themeVariables\": {\"fontSize\": \"20px\", \"primaryColor\": \"#ffffff\", \"primaryBorderColor\": \"#3b82e8\", \"primaryTextColor\": \"#0f1b3d\", \"lineColor\": \"#3b82e8\", \"edgeLabelBackground\": \"#ffffff\"}}}%%\nflowchart TD\n  S[\"Dataset sintetis 150 baris\"] --&gt; P1[\"Naif: 98 mhs, 8 anomali\"]\n  S --&gt; P2[\"S-C01: 142 mhs, 0 anomali\"]\n  P2 --&gt; K[\"Jam belajar vs IPK: r 0,727\"]\n\n\n\n\n\n\n\n\n\nHasil terverifikasi 142 dari 142 mahasiswa terjaga, nol anomali.\n\n\n[Desire: bukti] Apakah cara ini benar-benar bekerja? Semua angka di slide ini berasal dari output notebook yang dijalankan ulang. Pembersihan naif hanya menyisakan sembilan puluh delapan dari seratus empat puluh dua mahasiswa dan tetap meloloskan delapan nilai mustahil. Pipeline S-C01 mempertahankan seluruh seratus empat puluh dua mahasiswa, tidak menyisakan anomali, dan keenam assert lulus. Simpangan baku IPK turun dari 0,573 menjadi 0,374 karena nilai tidak logis sudah disingkirkan. Setelah data bersih, jam belajar berkorelasi paling kuat dengan IPK, dengan r sama dengan 0,727. Saya juga perlu jujur soal batasannya. Datanya sintetis, jadi angka ini menggambarkan metode, bukan mahasiswa nyata. Korelasi juga bukan sebab-akibat. Uji oleh pengguna di luar tim masih perlu dicatat. Karena itu, masukan dari kalian sangat berarti untuk tahap berikutnya."
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#mulai-dalam-20-menit",
+    "href": "portfolio/UAS/slides.html#mulai-dalam-20-menit",
+    "title": "Portfolio KIPP-2",
+    "section": "Mulai dalam 20 menit",
+    "text": "Mulai dalam 20 menit\nAction\nEmpat langkah untuk mencoba S-C01 pada data Anda sendiri\n\n\nLangkah\n01Buka notebook02Restart & Run All03Cek 6 assert04Kirim temuan\n\nBuka notebook S-C01 di repo tim\nRestart & Run All, cek enam assert lulus\nCoba data Anda, kirim temuan lewat Issue\n\nTargetjelaskan lima langkahLatihantulis dua assert sendiri\n\n\nPeta mulai\n\n\n\n\n\n\n%%{init: {\"htmlLabels\": false, \"flowchart\": {\"htmlLabels\": false}, \"themeVariables\": {\"fontSize\": \"20px\", \"primaryColor\": \"#ffffff\", \"primaryBorderColor\": \"#3b82e8\", \"primaryTextColor\": \"#0f1b3d\", \"lineColor\": \"#3b82e8\", \"edgeLabelBackground\": \"#ffffff\"}}}%%\nflowchart TD\n  A[\"Buka notebook\"] --&gt; B[\"Coba: Run All\"]\n  B --&gt; C[\"Verifikasi: 6 assert\"]\n  C --&gt; D[\"Umpan balik: Issue/PR\"]\n\n\n\n\n\n\n\n\n\nMulai sekarang Buka notebook S-C01 di repo tim →\n\n\n[Action] Sekarang giliran kalian. Pertama, buka notebook S-C01 di repositori tim melalui tautan di slide ini. Bisa dijalankan secara lokal, di VS Code, atau di Google Colab. Kedua, pilih Restart and Run All, lalu pastikan tercetak seratus empat puluh dua mahasiswa unik dan pesan PASS untuk keenam assert. Ketiga, bandingkan tabel Putaran 1 dan Putaran 2, lalu catat satu kesalahan yang tidak memunculkan error sama sekali. Setelah itu, coba ganti dataset dengan CSV sintetis atau anonim milik kalian sendiri dan sesuaikan aturan rentangnya. Terakhir, tuliskan temuan atau kendala kalian di Issue atau forum Tema 04. Kalau menemukan perbaikan, ajukan saja lewat pull request. Dengan begitu, notebook ini terus diperiksa bersama dan makin berguna untuk semua. Terima kasih, dan selamat mencoba bersama tim kalian."
+  },
+  {
     "objectID": "portfolio/UAS/index.html",
     "href": "portfolio/UAS/index.html",
     "title": "Portfolio UAS — KIPP Triune Academic Commons",
     "section": "",
     "text": "Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.\nTim, anggota/NIM, tema, repo resmi, periode dan status: [Isi].",
+    "crumbs": [
+      "Beranda",
+      "Portfolio UAS — KIPP Triune Academic Commons"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/index.html#laporan-artefak-taida",
+    "href": "portfolio/UAS/index.html#laporan-artefak-taida",
+    "title": "Portfolio UAS — KIPP Triune Academic Commons",
+    "section": "Laporan artefak (TAIDA)",
+    "text": "Laporan artefak (TAIDA)\nArtefak yang saya kontribusikan: S-C01 (04.02.01) — notebook analisis dan verifikasi data akademik, Tema 04 AI for Coding & Data Analysis, Tim 07.\n\nPaper TAIDA: Data Bersih Sebelum Kesimpulan\nSlide 5 menit: Data Bersih Sebelum Kesimpulan",
     "crumbs": [
       "Beranda",
       "Portfolio UAS — KIPP Triune Academic Commons"
@@ -6271,6 +6324,69 @@
     "title": "Refleksi Individual",
     "section": "[Nama — NIM]",
     "text": "[Nama — NIM]\n\nKontribusi: [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].\nKomunikasi dan kolaborasi: [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].\nIntegritas AI: [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].\nPembelajaran: [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa]."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html",
+    "href": "portfolio/UAS/paper.html",
+    "title": "Data Bersih Sebelum Kesimpulan: Notebook S-C01 untuk Analisis Data Akademik Berbantuan AI yang Terverifikasi",
+    "section": "",
+    "text": "Indeks UAS · Slide 5 menit · Unduh PDF dua kolom\nKATA KUNCI — Analisis Data, Validasi Domain, Jupyter Notebook, AI Generatif, TAIDA"
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#i.-pendahuluan",
+    "href": "portfolio/UAS/paper.html#i.-pendahuluan",
+    "title": "Data Bersih Sebelum Kesimpulan: Notebook S-C01 untuk Analisis Data Akademik Berbantuan AI yang Terverifikasi",
+    "section": "I. PENDAHULUAN",
+    "text": "I. PENDAHULUAN\n\nA. LATAR BELAKANG [Attention]\nBayangkan Anda meminta AI menuliskan kode untuk membersihkan data survei kelas. Kodenya berjalan mulus, tabelnya rapi, dan grafiknya langsung jadi. Pada dataset Tema 04, kode seperti itu ternyata diam-diam membuang 44 dari 142 mahasiswa dan tetap memuat IPK 4,78 serta kehadiran 122%. Tidak ada satu pun pesan error.\n\n\nB. TUJUAN [Target]\nSetelah sekitar 20 menit memakai artefak S-C01, pembaca diharapkan mampu:\n\nmenjalankan notebook dari awal sampai akhir dan memastikan semua assert lulus;\nmenjelaskan lima langkah pembersihan beserta alasannya;\nmenulis minimal dua aturan assert untuk data mereka sendiri.\n\n\n\nC. MANFAAT\nMahasiswa memperoleh urutan langkah pembersihan yang dapat ditiru dan diperiksa rekan. Asisten praktikum memperoleh contoh kasus bahwa kode tanpa error belum tentu benar. Pengguna AI memperoleh kebiasaan menetapkan aturan domain sebelum menerima kode yang disarankan AI."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#ii.-konteks-masalah-interest",
+    "href": "portfolio/UAS/paper.html#ii.-konteks-masalah-interest",
+    "title": "Data Bersih Sebelum Kesimpulan: Notebook S-C01 untuk Analisis Data Akademik Berbantuan AI yang Terverifikasi",
+    "section": "II. KONTEKS MASALAH [Interest]",
+    "text": "II. KONTEKS MASALAH [Interest]\nData yang diolah mahasiswa jarang bersih. Data dari formulir daring dan spreadsheet lokal sering memakai koma sebagai pemisah desimal (“3,07”), berisi pengisian ganda, memiliki sel kosong, dan kadang memuat nilai yang mustahil secara domain. Rahm dan Do [2] mengelompokkan masalah ini sebagai nilai kosong, format tidak konsisten, duplikasi entitas, dan pelanggaran aturan domain.\nMasalahnya, kode pembersihan generik yang sering disarankan AI, seperti pd.to_numeric(errors=\"coerce\") lalu dropna(), tidak pernah gagal. Fungsi itu mengubah “3,07” menjadi NaN tanpa peringatan [4], lalu barisnya ikut terhapus. Akibatnya sampel menyusut, statistik bergeser, dan kesimpulan untuk tugas, laporan organisasi, atau tugas akhir bisa keliru tanpa disadari."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#iii.-artefak-dan-hasil-pengujian-desire",
+    "href": "portfolio/UAS/paper.html#iii.-artefak-dan-hasil-pengujian-desire",
+    "title": "Data Bersih Sebelum Kesimpulan: Notebook S-C01 untuk Analisis Data Akademik Berbantuan AI yang Terverifikasi",
+    "section": "III. ARTEFAK DAN HASIL PENGUJIAN [Desire]",
+    "text": "III. ARTEFAK DAN HASIL PENGUJIAN [Desire]\n\nA. RANCANGAN ARTEFAK\nS-C01 (04.02.01) terdiri atas halaman panduan keterampilan dan notebook 04_02_01_analisis_verifikasi_akademik.ipynb [6]. Artefak ini berada di tengah alur Tema 04: konsep (K-C01) → notebook (S-C01) → prompt terkendali (P-C01) → studi kasus (C-C01). Pembagian perannya mengikuti prinsip Triune:\n\nKecerdasan individu (II): pengguna menetapkan aturan domain, misalnya IPK 0,00–4,00 dan kehadiran 0–100%.\nKecerdasan kolektif (CI): rekan menjalankan ulang notebook dan memberi review. Review Tim 08 sudah ditindaklanjuti.\nAI: membantu menulis draf kode, tetapi hasilnya hanya diterima setelah lolos assert.\n\nNotebook menjalankan dua putaran. Putaran 1 meniru kode naif. Putaran 2 menerapkan lima langkah berurutan:\n\nganti koma menjadi titik sebelum konversi angka;\nhapus duplikat berdasarkan NIM;\nkarantina nilai di luar rentang menjadi NaN;\nisi sel kosong dengan median;\nkunci hasilnya dengan enam assert [5].\n\nPrinsip struktur tabel rapi mengikuti Wickham [1] dan praktik pandas [3].\n\n\nB. HASIL PENGUJIAN\nTABEL I membandingkan kedua putaran pada dataset yang sama. Gambar 1 memperlihatkan distribusi IPK sebelum dan sesudah validasi.\n\nTABEL I. Hasil pembersihan naif dan tervalidasi\n\n\nMetrik (dataset 150 baris)\nPutaran 1 (naif)\nPutaran 2 (S-C01)\n\n\n\n\nMahasiswa unik tersisa\n98 dari 142\n142 dari 142\n\n\nNilai mustahil yang lolos\n8\n0\n\n\nSimpangan baku IPK\n0,573\n0,374\n\n\nRentang IPK\n−0,45 sampai 4,78\n2,09 sampai 3,98\n\n\nPemeriksaan assert\ntidak ada\n6 dari 6 lulus\n\n\n\n\n\n\n\n\n\nGambar 1: Distribusi IPK pada Putaran 1 dan Putaran 2 (output notebook S-C01).\n\n\n\nPada data yang sudah diverifikasi, jam belajar per minggu berkorelasi paling kuat dengan IPK (r = 0,727). Angka ini sengaja dilaporkan sebagai asosiasi, bukan sebab-akibat.\n\n\nC. BATASAN DAN ETIKA\nData bersifat sintetis (seed 42), sehingga angkanya menggambarkan metode, bukan kondisi mahasiswa nyata. Imputasi median menyempitkan variasi data. Uji pengguna oleh mahasiswa di luar Tim 07–08 belum tercatat: [ISI SETELAH UJI NYATA]. Notebook tidak memakai data pribadi apa pun."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#iv.-panduan-memulai-action",
+    "href": "portfolio/UAS/paper.html#iv.-panduan-memulai-action",
+    "title": "Data Bersih Sebelum Kesimpulan: Notebook S-C01 untuk Analisis Data Akademik Berbantuan AI yang Terverifikasi",
+    "section": "IV. PANDUAN MEMULAI [Action]",
+    "text": "IV. PANDUAN MEMULAI [Action]\n\nBuka notebook S-C01 di branch kerja tim, lalu jalankan secara lokal, di VS Code, atau di Google Colab.\nPilih Restart & Run All dan pastikan tercetak 142 mahasiswa unik serta pesan [PASS] untuk keenam assert.\nBandingkan tabel Putaran 1 dan Putaran 2. Catat satu kesalahan yang tidak memunculkan error.\nGanti dataset dengan CSV sintetis atau anonim milik Anda, sesuaikan aturan rentang, lalu jalankan ulang.\nTulis temuan atau kendala Anda di Issue atau forum Tema 04. Usulan perbaikan lewat pull request sangat diterima."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#v.-kesimpulan-dan-refleksi-integritas-ai",
+    "href": "portfolio/UAS/paper.html#v.-kesimpulan-dan-refleksi-integritas-ai",
+    "title": "Data Bersih Sebelum Kesimpulan: Notebook S-C01 untuk Analisis Data Akademik Berbantuan AI yang Terverifikasi",
+    "section": "V. KESIMPULAN DAN REFLEKSI INTEGRITAS AI",
+    "text": "V. KESIMPULAN DAN REFLEKSI INTEGRITAS AI\nS-C01 menunjukkan bahwa pembersihan naif berbantuan AI dapat membuang 31% mahasiswa unik tanpa error, sedangkan lima langkah tervalidasi dengan enam assert menjaga 142 dari 142 mahasiswa tanpa anomali. Artefak ini tidak membuat AI menjadi lebih pintar. Artefak ini membuat penggunanya lebih teliti.\nReview Tim 08 mengingatkan saya pada hal yang mudah terlewat: notebook awal mencetak path absolut yang memuat nama folder laptop pribadi, dan belum memuat kesimpulan maupun referensi. Kedua hal itu sudah diperbaiki (commit b795ae0). Pelajarannya sama dengan isi artefak ini: hasil yang tampak jalan tetap perlu diperiksa oleh orang lain."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#pemetaan-taida",
+    "href": "portfolio/UAS/paper.html#pemetaan-taida",
+    "title": "Data Bersih Sebelum Kesimpulan: Notebook S-C01 untuk Analisis Data Akademik Berbantuan AI yang Terverifikasi",
+    "section": "PEMETAAN TAIDA",
+    "text": "PEMETAAN TAIDA\n\nTABEL II. Pemetaan pesan TAIDA\n\n\n\n\n\n\nTahap\nIsi dalam paper ini\n\n\n\n\nTarget\nPembaca mampu menjalankan notebook, menjelaskan lima langkah, dan menulis dua assert sendiri (I.B).\n\n\nAttention\nKode tanpa error membuang 44 mahasiswa dan meloloskan IPK 4,78 (I.A).\n\n\nInterest\nMasalah yang sama muncul pada data formulir dan spreadsheet yang dipakai mahasiswa (II).\n\n\nDesire\n142/142 mahasiswa terjaga, 0 anomali, 6/6 assert lulus, beserta batasannya (III).\n\n\nAction\nLima langkah mencoba dalam 20 menit, lalu berbagi temuan lewat Issue atau PR (IV)."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#catatan-atribusi-ai",
+    "href": "portfolio/UAS/paper.html#catatan-atribusi-ai",
+    "title": "Data Bersih Sebelum Kesimpulan: Notebook S-C01 untuk Analisis Data Akademik Berbantuan AI yang Terverifikasi",
+    "section": "CATATAN ATRIBUSI AI",
+    "text": "CATATAN ATRIBUSI AI\nDraf paper ini disusun dengan bantuan asisten AI generatif berdasarkan isi artefak S-C01 dan output notebook. Semua angka dicocokkan ulang dengan output notebook yang dijalankan ulang. Struktur, isi, dan kesimpulan diperiksa dan disetujui oleh penulis."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#referensi",
+    "href": "portfolio/UAS/paper.html#referensi",
+    "title": "Data Bersih Sebelum Kesimpulan: Notebook S-C01 untuk Analisis Data Akademik Berbantuan AI yang Terverifikasi",
+    "section": "REFERENSI",
+    "text": "REFERENSI\n[1] H. Wickham, “Tidy Data,” Journal of Statistical Software, vol. 59, no. 10, hlm. 1–23, 2014, doi: 10.18637/jss.v059.i10.\n[2] E. Rahm dan H. H. Do, “Data Cleaning: Problems and Current Approaches,” IEEE Data Engineering Bulletin, vol. 23, no. 4, hlm. 3–13, 2000.\n[3] W. McKinney, Python for Data Analysis: Data Wrangling with pandas, NumPy, and Jupyter, ed. ke-3. Sebastopol, CA: O’Reilly Media, 2022.\n[4] pandas development team, “Working with missing data,” dokumentasi pandas. [Online]. Tersedia: https://pandas.pydata.org/docs/user_guide/missing_data.html\n[5] Python Software Foundation, “The assert statement,” The Python Language Reference. [Online]. Tersedia: https://docs.python.org/3/reference/simple_stmts.html#the-assert-statement\n[6] Tim 07, “S-C01 (04.02.01) — Eksplorasi dan analisis data di Python/Notebook” dan notebook 04_02_01_analisis_verifikasi_akademik.ipynb, KIPP Triune Academic Commons, 2026. [Online]. Tersedia: https://github.com/Fkkhrri/uas-kipp-triune-academic-commons/tree/07/04-02-01-skill"
   },
   {
     "objectID": "portfolio/UTS/hasil_1_18225023.html",

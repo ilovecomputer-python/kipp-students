@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="id" xml:lang="id"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Maximillian Jose Andreas A (18225023)">
+<meta name="keywords" content="Analisis Data, Validasi Domain, Jupyter Notebook, AI Generatif, TAIDA">
+
+<title>Data Bersih Sebelum Kesimpulan: Notebook S-C01 untuk Analisis Data Akademik Berbantuan AI yang Terverifikasi – Portfolio KIPP-2</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../assets/logo.png" rel="icon" type="image/png">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-8417ab08df2eb038244ed910aa160236.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Tidak ada hasil",
+    "search-matching-documents-text": "dokumen cocok",
+    "search-copy-link-title": "Salin tautan untuk mencari",
+    "search-hide-matches-text": "Sembunyikan kecocokan lainnya",
+    "search-more-match-text": "kecocokan lainnya di dokumen ini",
+    "search-more-matches-text": "kecocokan lainnya di dokumen ini",
+    "search-clear-button-title": "Hapus",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Batal",
+    "search-submit-button-title": "Kirim",
+    "search-label": "Mencari"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+</head>
+
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Situs web">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../../assets/logo.png" alt="" class="navbar-logo light-content">
+    <img src="../../assets/logo.png" alt="" class="navbar-logo dark-content">
+    </a>
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Portfolio KIPP-2</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Alihkan navigasi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text">Beranda</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../course/index.html"> 
+<span class="menu-text">Perkuliahan</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="../../portfolio/index.html" aria-current="page"> 
+<span class="menu-text">Portfolio</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../examples/index.html"> 
+<span class="menu-text">Contoh</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../lk/index.html"> 
+<span class="menu-text">Lembar Kerja</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../slides.html"> 
+<span class="menu-text">Slide</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../slides-pdf/index.html"> 
+<span class="menu-text">Slide PDF</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../assessment/index.html"> 
+<span class="menu-text">Assessment</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
+<span class="menu-text">Profil</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Mencari"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav" aria-label="Bilah alat">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alihkan bilah sisi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Jalur"><ol class="breadcrumb"><li class="breadcrumb-item">Data Bersih Sebelum Kesimpulan: Notebook S-C01 untuk Analisis Data Akademik Berbantuan AI yang Terverifikasi</li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Seksi">
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Indeks Portfolio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/week-01.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Character Map</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/week-02.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Intra-Self Communication Journal</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/week-03.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Relationship Conversation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/week-04.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Intra-Self Communication Journal</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/week-05.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Intra-Self Communication Journal</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/week-06.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Target–Attention Challenge</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/week-07.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Problem–Solution Interest Pitch</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/week-08.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Portfolio Minggu 8 — UTS KIPP</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/week-09.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Desire-State Communication</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/week-10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Action &amp; Agreement Challenge</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/week-11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Multi-Person Negotiation Challenge</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/week-12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Community Communication Challenge</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/week-13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Public Contribution Challenge</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/week-14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">AI-Mediated Communication Design</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/week-15.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Capstone Performance Portfolio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/UAS/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Portfolio UAS — KIPP Triune Academic Commons</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Di halaman ini</h2>
+   
+  <ul>
+  <li><a href="#i.-pendahuluan" id="toc-i.-pendahuluan" class="nav-link active" data-scroll-target="#i.-pendahuluan">I. PENDAHULUAN</a>
+  <ul class="collapse">
+  <li><a href="#a.-latar-belakang-attention" id="toc-a.-latar-belakang-attention" class="nav-link" data-scroll-target="#a.-latar-belakang-attention">A. LATAR BELAKANG [Attention]</a></li>
+  <li><a href="#b.-tujuan-target" id="toc-b.-tujuan-target" class="nav-link" data-scroll-target="#b.-tujuan-target">B. TUJUAN [Target]</a></li>
+  <li><a href="#c.-manfaat" id="toc-c.-manfaat" class="nav-link" data-scroll-target="#c.-manfaat">C. MANFAAT</a></li>
+  </ul></li>
+  <li><a href="#ii.-konteks-masalah-interest" id="toc-ii.-konteks-masalah-interest" class="nav-link" data-scroll-target="#ii.-konteks-masalah-interest">II. KONTEKS MASALAH [Interest]</a></li>
+  <li><a href="#iii.-artefak-dan-hasil-pengujian-desire" id="toc-iii.-artefak-dan-hasil-pengujian-desire" class="nav-link" data-scroll-target="#iii.-artefak-dan-hasil-pengujian-desire">III. ARTEFAK DAN HASIL PENGUJIAN [Desire]</a>
+  <ul class="collapse">
+  <li><a href="#a.-rancangan-artefak" id="toc-a.-rancangan-artefak" class="nav-link" data-scroll-target="#a.-rancangan-artefak">A. RANCANGAN ARTEFAK</a></li>
+  <li><a href="#b.-hasil-pengujian" id="toc-b.-hasil-pengujian" class="nav-link" data-scroll-target="#b.-hasil-pengujian">B. HASIL PENGUJIAN</a></li>
+  <li><a href="#c.-batasan-dan-etika" id="toc-c.-batasan-dan-etika" class="nav-link" data-scroll-target="#c.-batasan-dan-etika">C. BATASAN DAN ETIKA</a></li>
+  </ul></li>
+  <li><a href="#iv.-panduan-memulai-action" id="toc-iv.-panduan-memulai-action" class="nav-link" data-scroll-target="#iv.-panduan-memulai-action">IV. PANDUAN MEMULAI [Action]</a></li>
+  <li><a href="#v.-kesimpulan-dan-refleksi-integritas-ai" id="toc-v.-kesimpulan-dan-refleksi-integritas-ai" class="nav-link" data-scroll-target="#v.-kesimpulan-dan-refleksi-integritas-ai">V. KESIMPULAN DAN REFLEKSI INTEGRITAS AI</a></li>
+  <li><a href="#pemetaan-taida" id="toc-pemetaan-taida" class="nav-link" data-scroll-target="#pemetaan-taida">PEMETAAN TAIDA</a></li>
+  <li><a href="#catatan-atribusi-ai" id="toc-catatan-atribusi-ai" class="nav-link" data-scroll-target="#catatan-atribusi-ai">CATATAN ATRIBUSI AI</a></li>
+  <li><a href="#referensi" id="toc-referensi" class="nav-link" data-scroll-target="#referensi">REFERENSI</a></li>
+  </ul>
+<div class="quarto-alternate-formats"><h2>Format Lain</h2><ul><li><a href="paper.pdf"><i class="bi bi-file-pdf"></i>Typst</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Data Bersih Sebelum Kesimpulan: Notebook S-C01 untuk Analisis Data Akademik Berbantuan AI yang Terverifikasi</h1>
+</div>
+
+
+<div class="quarto-title-meta-author">
+  <div class="quarto-title-meta-heading">Penulis</div>
+  <div class="quarto-title-meta-heading">Afiliasi</div>
+  
+    <div class="quarto-title-meta-contents">
+    <p class="author">Maximillian Jose Andreas A (18225023) </p>
+  </div>
+  <div class="quarto-title-meta-contents">
+        <p class="affiliation">
+            Tim 07 · Tema 04 AI for Coding &amp; Data Analysis · KIPP Triune Academic Commons · Sekolah Teknik Elektro dan Informatika, Institut Teknologi Bandung
+          </p>
+      </div>
+  </div>
+
+<div class="quarto-title-meta">
+
+      
+    <div>
+    <div class="quarto-title-meta-heading">Diterbitkan</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">7 Desember 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+<div>
+  <div class="abstract">
+    <div class="block-title">INTISARI</div>
+    Asisten kecerdasan artifisial (AI) generatif memungkinkan mahasiswa menulis kode analisis data dalam hitungan menit, tetapi kode yang berjalan tanpa <em>error</em> belum tentu menghasilkan data yang benar. Paper ini memperkenalkan artefak S-C01 (04.02.01), yaitu panduan keterampilan dan Jupyter Notebook yang membandingkan pembersihan data naif dengan pembersihan tervalidasi pada dataset survei akademik sintetis berisi 150 baris. Pembersihan naif hanya menyisakan 98 dari 142 mahasiswa unik dan tetap meloloskan 8 nilai mustahil. Pipeline lima langkah pada S-C01 mempertahankan seluruh 142 mahasiswa, menghapus semua anomali, dan dikunci oleh enam pernyataan <code>assert</code>. Paper ini disusun dengan pendekatan TAIDA (<em>Target, Attention, Interest, Desire, Action</em>) untuk menjelaskan apa yang dibuat dan mengajak pembaca mencobanya pada data mereka sendiri dalam sekitar 20 menit.
+  </div>
+</div>
+
+<div>
+  <div class="keywords">
+    <div class="block-title">Kata kunci</div>
+    <p>Analisis Data, Validasi Domain, Jupyter Notebook, AI Generatif, TAIDA</p>
+  </div>
+</div>
+
+</header>
+
+
+<p><a href="../../portfolio/UAS/index.html">Indeks UAS</a> · <a href="../../portfolio/UAS/slides.html">Slide 5 menit</a> · <a href="paper.pdf">Unduh PDF dua kolom</a></p>
+<p><strong>KATA KUNCI</strong> — <em>Analisis Data, Validasi Domain, Jupyter Notebook, AI Generatif, TAIDA</em></p>
+<section id="i.-pendahuluan" class="level2">
+<h2 class="anchored" data-anchor-id="i.-pendahuluan">I. PENDAHULUAN</h2>
+<section id="a.-latar-belakang-attention" class="level3">
+<h3 class="anchored" data-anchor-id="a.-latar-belakang-attention">A. LATAR BELAKANG [Attention]</h3>
+<p>Bayangkan Anda meminta AI menuliskan kode untuk membersihkan data survei kelas. Kodenya berjalan mulus, tabelnya rapi, dan grafiknya langsung jadi. Pada dataset Tema 04, kode seperti itu ternyata diam-diam membuang <strong>44 dari 142 mahasiswa</strong> dan tetap memuat IPK 4,78 serta kehadiran 122%. Tidak ada satu pun pesan <em>error</em>.</p>
+</section>
+<section id="b.-tujuan-target" class="level3">
+<h3 class="anchored" data-anchor-id="b.-tujuan-target">B. TUJUAN [Target]</h3>
+<p>Setelah sekitar 20 menit memakai artefak S-C01, pembaca diharapkan mampu:</p>
+<ol type="1">
+<li>menjalankan notebook dari awal sampai akhir dan memastikan semua <code>assert</code> lulus;</li>
+<li>menjelaskan lima langkah pembersihan beserta alasannya;</li>
+<li>menulis minimal dua aturan <code>assert</code> untuk data mereka sendiri.</li>
+</ol>
+</section>
+<section id="c.-manfaat" class="level3">
+<h3 class="anchored" data-anchor-id="c.-manfaat">C. MANFAAT</h3>
+<p>Mahasiswa memperoleh urutan langkah pembersihan yang dapat ditiru dan diperiksa rekan. Asisten praktikum memperoleh contoh kasus bahwa kode tanpa <em>error</em> belum tentu benar. Pengguna AI memperoleh kebiasaan menetapkan aturan domain sebelum menerima kode yang disarankan AI.</p>
+</section>
+</section>
+<section id="ii.-konteks-masalah-interest" class="level2">
+<h2 class="anchored" data-anchor-id="ii.-konteks-masalah-interest">II. KONTEKS MASALAH [Interest]</h2>
+<p>Data yang diolah mahasiswa jarang bersih. Data dari formulir daring dan <em>spreadsheet</em> lokal sering memakai koma sebagai pemisah desimal (“3,07”), berisi pengisian ganda, memiliki sel kosong, dan kadang memuat nilai yang mustahil secara domain. Rahm dan Do [2] mengelompokkan masalah ini sebagai nilai kosong, format tidak konsisten, duplikasi entitas, dan pelanggaran aturan domain.</p>
+<p>Masalahnya, kode pembersihan generik yang sering disarankan AI, seperti <code>pd.to_numeric(errors="coerce")</code> lalu <code>dropna()</code>, tidak pernah gagal. Fungsi itu mengubah “3,07” menjadi <code>NaN</code> tanpa peringatan [4], lalu barisnya ikut terhapus. Akibatnya sampel menyusut, statistik bergeser, dan kesimpulan untuk tugas, laporan organisasi, atau tugas akhir bisa keliru tanpa disadari.</p>
+</section>
+<section id="iii.-artefak-dan-hasil-pengujian-desire" class="level2">
+<h2 class="anchored" data-anchor-id="iii.-artefak-dan-hasil-pengujian-desire">III. ARTEFAK DAN HASIL PENGUJIAN [Desire]</h2>
+<section id="a.-rancangan-artefak" class="level3">
+<h3 class="anchored" data-anchor-id="a.-rancangan-artefak">A. RANCANGAN ARTEFAK</h3>
+<p>S-C01 (04.02.01) terdiri atas halaman panduan keterampilan dan notebook <code>04_02_01_analisis_verifikasi_akademik.ipynb</code> [6]. Artefak ini berada di tengah alur Tema 04: konsep (K-C01) → <strong>notebook (S-C01)</strong> → prompt terkendali (P-C01) → studi kasus (C-C01). Pembagian perannya mengikuti prinsip Triune:</p>
+<ul>
+<li><strong>Kecerdasan individu (II):</strong> pengguna menetapkan aturan domain, misalnya IPK 0,00–4,00 dan kehadiran 0–100%.</li>
+<li><strong>Kecerdasan kolektif (CI):</strong> rekan menjalankan ulang notebook dan memberi review. Review Tim 08 sudah ditindaklanjuti.</li>
+<li><strong>AI:</strong> membantu menulis draf kode, tetapi hasilnya hanya diterima setelah lolos <code>assert</code>.</li>
+</ul>
+<p>Notebook menjalankan dua putaran. Putaran 1 meniru kode naif. Putaran 2 menerapkan lima langkah berurutan:</p>
+<ol type="1">
+<li>ganti koma menjadi titik sebelum konversi angka;</li>
+<li>hapus duplikat berdasarkan NIM;</li>
+<li>karantina nilai di luar rentang menjadi <code>NaN</code>;</li>
+<li>isi sel kosong dengan median;</li>
+<li>kunci hasilnya dengan enam <code>assert</code> [5].</li>
+</ol>
+<p>Prinsip struktur tabel rapi mengikuti Wickham [1] dan praktik pandas [3].</p>
+</section>
+<section id="b.-hasil-pengujian" class="level3">
+<h3 class="anchored" data-anchor-id="b.-hasil-pengujian">B. HASIL PENGUJIAN</h3>
+<p>TABEL I membandingkan kedua putaran pada dataset yang sama. <a href="#fig-ipk" class="quarto-xref">Gambar&nbsp;1</a> memperlihatkan distribusi IPK sebelum dan sesudah validasi.</p>
+<table class="caption-top table">
+<caption>TABEL I. Hasil pembersihan naif dan tervalidasi</caption>
+<thead>
+<tr class="header">
+<th>Metrik (dataset 150 baris)</th>
+<th style="text-align: right;">Putaran 1 (naif)</th>
+<th style="text-align: right;">Putaran 2 (S-C01)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mahasiswa unik tersisa</td>
+<td style="text-align: right;">98 dari 142</td>
+<td style="text-align: right;">142 dari 142</td>
+</tr>
+<tr class="even">
+<td>Nilai mustahil yang lolos</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td>Simpangan baku IPK</td>
+<td style="text-align: right;">0,573</td>
+<td style="text-align: right;">0,374</td>
+</tr>
+<tr class="even">
+<td>Rentang IPK</td>
+<td style="text-align: right;">−0,45 sampai 4,78</td>
+<td style="text-align: right;">2,09 sampai 3,98</td>
+</tr>
+<tr class="odd">
+<td>Pemeriksaan <code>assert</code></td>
+<td style="text-align: right;">tidak ada</td>
+<td style="text-align: right;">6 dari 6 lulus</td>
+</tr>
+</tbody>
+</table>
+<div id="fig-ipk" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ipk-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="bukti/04_02_01_validasi_ipk.png" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ipk-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Gambar&nbsp;1: Distribusi IPK pada Putaran 1 dan Putaran 2 (output notebook S-C01).
+</figcaption>
+</figure>
+</div>
+<p>Pada data yang sudah diverifikasi, jam belajar per minggu berkorelasi paling kuat dengan IPK (r = 0,727). Angka ini sengaja dilaporkan sebagai asosiasi, bukan sebab-akibat.</p>
+</section>
+<section id="c.-batasan-dan-etika" class="level3">
+<h3 class="anchored" data-anchor-id="c.-batasan-dan-etika">C. BATASAN DAN ETIKA</h3>
+<p>Data bersifat sintetis (<em>seed</em> 42), sehingga angkanya menggambarkan metode, bukan kondisi mahasiswa nyata. Imputasi median menyempitkan variasi data. Uji pengguna oleh mahasiswa di luar Tim 07–08 belum tercatat: [ISI SETELAH UJI NYATA]. Notebook tidak memakai data pribadi apa pun.</p>
+</section>
+</section>
+<section id="iv.-panduan-memulai-action" class="level2">
+<h2 class="anchored" data-anchor-id="iv.-panduan-memulai-action">IV. PANDUAN MEMULAI [Action]</h2>
+<ol type="1">
+<li>Buka notebook S-C01 di <a href="https://github.com/Fkkhrri/uas-kipp-triune-academic-commons/tree/07/04-02-01-skill/notebooks">branch kerja tim</a>, lalu jalankan secara lokal, di VS Code, atau di Google Colab.</li>
+<li>Pilih <strong>Restart &amp; Run All</strong> dan pastikan tercetak 142 mahasiswa unik serta pesan <code>[PASS]</code> untuk keenam <code>assert</code>.</li>
+<li>Bandingkan tabel Putaran 1 dan Putaran 2. Catat satu kesalahan yang tidak memunculkan <em>error</em>.</li>
+<li>Ganti dataset dengan CSV sintetis atau anonim milik Anda, sesuaikan aturan rentang, lalu jalankan ulang.</li>
+<li>Tulis temuan atau kendala Anda di Issue atau forum Tema 04. Usulan perbaikan lewat <em>pull request</em> sangat diterima.</li>
+</ol>
+</section>
+<section id="v.-kesimpulan-dan-refleksi-integritas-ai" class="level2">
+<h2 class="anchored" data-anchor-id="v.-kesimpulan-dan-refleksi-integritas-ai">V. KESIMPULAN DAN REFLEKSI INTEGRITAS AI</h2>
+<p>S-C01 menunjukkan bahwa pembersihan naif berbantuan AI dapat membuang 31% mahasiswa unik tanpa <em>error</em>, sedangkan lima langkah tervalidasi dengan enam <code>assert</code> menjaga 142 dari 142 mahasiswa tanpa anomali. Artefak ini tidak membuat AI menjadi lebih pintar. Artefak ini membuat penggunanya lebih teliti.</p>
+<p>Review Tim 08 mengingatkan saya pada hal yang mudah terlewat: notebook awal mencetak path absolut yang memuat nama folder laptop pribadi, dan belum memuat kesimpulan maupun referensi. Kedua hal itu sudah diperbaiki (<a href="https://github.com/Fkkhrri/uas-kipp-triune-academic-commons/commit/b795ae0">commit b795ae0</a>). Pelajarannya sama dengan isi artefak ini: hasil yang tampak jalan tetap perlu diperiksa oleh orang lain.</p>
+</section>
+<section id="pemetaan-taida" class="level2">
+<h2 class="anchored" data-anchor-id="pemetaan-taida">PEMETAAN TAIDA</h2>
+<table class="caption-top table">
+<caption>TABEL II. Pemetaan pesan TAIDA</caption>
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Tahap</th>
+<th>Isi dalam paper ini</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Target</td>
+<td>Pembaca mampu menjalankan notebook, menjelaskan lima langkah, dan menulis dua <code>assert</code> sendiri (I.B).</td>
+</tr>
+<tr class="even">
+<td>Attention</td>
+<td>Kode tanpa <em>error</em> membuang 44 mahasiswa dan meloloskan IPK 4,78 (I.A).</td>
+</tr>
+<tr class="odd">
+<td>Interest</td>
+<td>Masalah yang sama muncul pada data formulir dan <em>spreadsheet</em> yang dipakai mahasiswa (II).</td>
+</tr>
+<tr class="even">
+<td>Desire</td>
+<td>142/142 mahasiswa terjaga, 0 anomali, 6/6 <code>assert</code> lulus, beserta batasannya (III).</td>
+</tr>
+<tr class="odd">
+<td>Action</td>
+<td>Lima langkah mencoba dalam 20 menit, lalu berbagi temuan lewat Issue atau PR (IV).</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="catatan-atribusi-ai" class="level2">
+<h2 class="anchored" data-anchor-id="catatan-atribusi-ai">CATATAN ATRIBUSI AI</h2>
+<p>Draf paper ini disusun dengan bantuan asisten AI generatif berdasarkan isi artefak S-C01 dan output notebook. Semua angka dicocokkan ulang dengan output notebook yang dijalankan ulang. Struktur, isi, dan kesimpulan diperiksa dan disetujui oleh penulis.</p>
+</section>
+<section id="referensi" class="level2">
+<h2 class="anchored" data-anchor-id="referensi">REFERENSI</h2>
+<p>[1] H. Wickham, “Tidy Data,” <em>Journal of Statistical Software</em>, vol.&nbsp;59, no. 10, hlm. 1–23, 2014, doi: <a href="https://doi.org/10.18637/jss.v059.i10">10.18637/jss.v059.i10</a>.</p>
+<p>[2] E. Rahm dan H. H. Do, “Data Cleaning: Problems and Current Approaches,” <em>IEEE Data Engineering Bulletin</em>, vol.&nbsp;23, no. 4, hlm. 3–13, 2000.</p>
+<p>[3] W. McKinney, <em>Python for Data Analysis: Data Wrangling with pandas, NumPy, and Jupyter</em>, ed.&nbsp;ke-3. Sebastopol, CA: O’Reilly Media, 2022.</p>
+<p>[4] pandas development team, “Working with missing data,” dokumentasi pandas. [Online]. Tersedia: <a href="https://pandas.pydata.org/docs/user_guide/missing_data.html" class="uri">https://pandas.pydata.org/docs/user_guide/missing_data.html</a></p>
+<p>[5] Python Software Foundation, “The assert statement,” <em>The Python Language Reference</em>. [Online]. Tersedia: <a href="https://docs.python.org/3/reference/simple_stmts.html#the-assert-statement" class="uri">https://docs.python.org/3/reference/simple_stmts.html#the-assert-statement</a></p>
+<p>[6] Tim 07, “S-C01 (04.02.01) — Eksplorasi dan analisis data di Python/Notebook” dan notebook <code>04_02_01_analisis_verifikasi_akademik.ipynb</code>, KIPP Triune Academic Commons, 2026. [Online]. Tersedia: <a href="https://github.com/Fkkhrri/uas-kipp-triune-academic-commons/tree/07/04-02-01-skill" class="uri">https://github.com/Fkkhrri/uas-kipp-triune-academic-commons/tree/07/04-02-01-skill</a></p>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Disalin!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Disalin!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/ilovecomputer-python\.github\.io\/kipp-students\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Kode yang dapat digulir","output":"Keluaran yang dapat digulir"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Portfolio KIPP-2 · Maximillian Jose Andreas Aditjandra</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Dibangun dengan Quarto</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>
