@@ -13,6 +13,13 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 - [Showcase dan Hasil](03-showcase.qmd)
 - [Refleksi Individual](04-refleksi-individual.qmd)
 
+## Laporan artefak (TAIDA)
+
+Artefak yang saya kontribusikan: **S-C01 (04.02.01) — notebook analisis dan verifikasi data akademik**, Tema 04 AI for Coding & Data Analysis, Tim 07.
+
+- [Paper TAIDA: Data Bersih Sebelum Kesimpulan](paper.qmd)
+- [Slide 5 menit: Data Bersih Sebelum Kesimpulan](slides.qmd)
+
 ## Pemeriksaan submisi
 
 - [ ] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.

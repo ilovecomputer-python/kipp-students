@@ -1,0 +1,288 @@
+---
+pagetitle: "Data Bersih Sebelum Kesimpulan — Slide 5 menit"
+author: "Maximillian Jose Andreas A (18225023) — Tim 07"
+lang: id
+execute:
+  eval: true
+format:
+  revealjs:
+    theme: [default, slides-uas.scss]
+    width: 1600
+    height: 900
+    margin: 0.05
+    slide-number: c/t
+    show-slide-number: all
+    controls: true
+    progress: true
+    hash: true
+    transition: fade
+    center: false
+    navigation-mode: linear
+    footer: "S-C01 · Tim 07 · [Paper](paper.qmd) · [Indeks UAS](index.qmd)"
+---
+
+## {.cover}
+
+::: {.cover-kicker}
+Laporan UAS · Pendekatan TAIDA
+:::
+
+::: {.cover-title}
+Data bersih
+
+[sebelum kesimpulan]{.hl}
+:::
+
+::: {.cover-sub}
+Artefak S-C01: notebook analisis dan verifikasi data akademik
+:::
+
+::: {.cover-meta}
+Maximillian Jose Andreas A (18225023) · Tim 07 · Tema 04 AI for Coding & Data Analysis
+:::
+
+```{=html}
+<div class="cover-dash">
+<div class="tile"><img src="bukti/ikon_warn.png" alt=""><div><span class="big red">98/142</span><span class="lbl">pembersihan naif</span></div></div>
+<div class="tile"><img src="bukti/ikon_check.png" alt=""><div><span class="big blue">142/142</span><span class="lbl">notebook S-C01</span></div></div>
+<div class="tile"><img src="bukti/ikon_shield.png" alt=""><div><span class="big ">6/6</span><span class="lbl">assert lulus</span></div></div>
+<img class="fig" src="bukti/04_02_01_validasi_ipk.png" alt="Distribusi IPK Putaran 1 dan 2">
+</div>
+```
+
+```{=html}
+<div class="taida-row"><div class="chip"><b>Target</b><span>Jalankan, jelaskan, tulis dua assert</span></div><div class="chip"><b>Attention</b><span>Kode tanpa error membuang 44 mahasiswa</span></div><div class="chip"><b>Interest</b><span>Masalah sama di data formulir kita</span></div><div class="chip"><b>Desire</b><span>142/142 terjaga, 6/6 assert lulus</span></div><div class="chip"><b>Action</b><span>Coba notebook dalam 20 menit</span></div></div>
+```
+
+## Kode jalan, [data hilang]{.hl}
+
+[Attention + Target]{.kicker}
+
+[Kode AI yang rapi ternyata diam-diam membuang data mahasiswa]{.lede}
+
+::: {.grid3}
+::: {.card}
+[Yang terjadi]{.tab}
+
+```{=html}
+<div class="tile"><img src="bukti/ikon_people.png" alt=""><div><span class="big red">44 dari 142</span><span class="lbl">mahasiswa valid terbuang</span></div></div><div class="tile"><img src="bukti/ikon_code.png" alt=""><div><span class="big ">0 error</span><span class="lbl">pesan peringatan muncul</span></div></div>
+```
+
+- Kode AI tanpa error membuang 44 dari 142 mahasiswa
+:::
+::: {.card}
+[Nilai mustahil lolos]{.tab}
+
+```{=html}
+<div class="tile"><img src="bukti/ikon_edu.png" alt=""><div><span class="big red">IPK 4,78</span><span class="lbl">di atas skala 4,00</span></div></div><div class="tile"><img src="bukti/ikon_clock.png" alt=""><div><span class="big red">122%</span><span class="lbl">kehadiran melebihi 100%</span></div></div>
+```
+
+- IPK 4,78 dan kehadiran 122% tetap lolos
+- Target: jalankan, jelaskan, dan tulis `assert` sendiri
+:::
+::: {.card}
+[Celah yang ditutup]{.tab}
+
+```{mermaid}
+%%| fig-width: 6
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}, "themeVariables": {"fontSize": "20px", "primaryColor": "#ffffff", "primaryBorderColor": "#3b82e8", "primaryTextColor": "#0f1b3d", "lineColor": "#3b82e8", "edgeLabelBackground": "#ffffff"}}}%%
+flowchart TD
+  A["Kini: kode AI tanpa cek"] --> B["Celah: 44 mhs hilang"]
+  B --> C["Target: data terverifikasi"]
+```
+:::
+:::
+
+::: {.banner}
+Target 20 menit [Jalankan notebook, jelaskan lima langkah, tulis dua assert.]{.q}
+:::
+
+::: {.notes}
+[Attention + Target] Bayangkan kalian meminta AI menulis kode untuk membersihkan data survei kelas. Kodenya berjalan mulus, tabelnya rapi, grafiknya langsung jadi, dan tidak ada satu pun pesan error. Pada dataset Tema 04 yang kami pakai, kode seperti itu ternyata diam-diam membuang empat puluh empat dari seratus empat puluh dua mahasiswa. Lebih parah lagi, nilai yang mustahil seperti IPK 4,78 dan kehadiran 122 persen tetap ikut dihitung. Inilah dilema yang ingin saya angkat: kode yang jalan belum tentu benar. Target presentasi ini sederhana dan terukur. Dalam sekitar dua puluh menit setelah ini, kalian bisa menjalankan notebook S-C01 dari awal sampai akhir, menjelaskan lima langkah pembersihan beserta alasannya, dan menulis minimal dua aturan assert untuk data kalian sendiri. Mari kita lihat dulu dari mana masalah ini sebenarnya muncul.
+:::
+
+## Akar masalah: AI tanpa [aturan domain]{.hl}
+
+[Interest]{.kicker}
+
+[Masalah yang sama ada di data formulir dan spreadsheet kita]{.lede}
+
+::: {.grid3}
+::: {.card}
+[Empat masalah data]{.tab}
+
+```{=html}
+<div class="tiles2"><div class="tile"><img src="bukti/ikon_filter.png" alt=""><div><span class="big ">21</span><span class="lbl">desimal koma</span></div></div><div class="tile"><img src="bukti/ikon_people.png" alt=""><div><span class="big ">8</span><span class="lbl">duplikat NIM</span></div></div><div class="tile"><img src="bukti/ikon_table.png" alt=""><div><span class="big ">26</span><span class="lbl">sel kosong</span></div></div><div class="tile"><img src="bukti/ikon_warn.png" alt=""><div><span class="big red">8</span><span class="lbl">nilai mustahil</span></div></div></div>
+```
+
+- Desimal koma, duplikat, sel kosong, nilai mustahil
+:::
+::: {.card}
+[Kenapa tidak terlihat]{.tab}
+
+- `to_numeric` lalu `dropna` tidak pernah error
+- Masalah sama ada di data formulir kita
+
+```{=html}
+<div class="snip"><span class="bad">df["IPK"] = pd.to_numeric(df["IPK"], errors="coerce")</span><br>&nbsp;&nbsp;# "3,07" → NaN, tanpa peringatan<br><span class="bad">df = df.dropna()</span><br>&nbsp;&nbsp;# 47 baris ikut terhapus<br><span class="ok">assert df["IPK"].between(0, 4).all()</span><br>&nbsp;&nbsp;# pengaman yang hilang</div>
+```
+:::
+::: {.card}
+[Dua jalur]{.tab}
+
+```{mermaid}
+%%| fig-width: 6
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}, "themeVariables": {"fontSize": "20px", "primaryColor": "#ffffff", "primaryBorderColor": "#3b82e8", "primaryTextColor": "#0f1b3d", "lineColor": "#3b82e8", "edgeLabelBackground": "#ffffff"}}}%%
+flowchart TD
+  D["Data survei kotor"] --> E["AI sembarangan"]
+  E --> F["Sampel bias"]
+  D --> G["Triune: II + CI + AI"]
+  G --> H["Data terverifikasi"]
+```
+:::
+:::
+
+::: {.banner}
+Dilema [Bagaimana memakai AI tanpa kehilangan kebenaran data?]{.q}
+:::
+
+::: {.notes}
+[Interest] Kenapa ini relevan untuk kita? Data yang kita olah untuk praktikum, kepanitiaan, atau tugas akhir biasanya berasal dari formulir daring dan spreadsheet. Data seperti itu sering memakai koma sebagai pemisah desimal, ada responden yang mengisi dua kali, ada sel kosong, dan kadang ada nilai yang tidak masuk akal. Kode generik yang sering disarankan AI, yaitu to_numeric lalu dropna, tidak pernah gagal. Fungsi itu mengubah "3,07" menjadi kosong tanpa peringatan, lalu barisnya ikut terhapus. Jadi masalahnya bukan pada AI semata, tetapi pada pemakaian AI tanpa aturan domain dari manusia. Di sebelah kanan terlihat dua jalur. Jalur AI sembarangan berakhir pada sampel bias. Jalur Triune menggabungkan penilaian individu, review kolektif, dan bantuan AI sehingga berakhir pada data yang terverifikasi. Artefak saya dibuat supaya jalur kedua ini mudah diikuti siapa pun.
+:::
+
+## Artefak S-C01: [notebook lima langkah]{.hl}
+
+[Desire · mekanisme]{.kicker}
+
+[Panduan keterampilan dan Jupyter Notebook yang bisa dijalankan ulang]{.lede}
+
+::: {.grid3 .two-one}
+::: {.card}
+[Pipeline Putaran 2]{.tab}
+
+```{=html}
+<div class="pipe"><div class="step"><img src="bukti/ikon_repair.png" alt=""><span class="big">21</span><span class="lbl">Koma → titik</span></div><div class="step"><img src="bukti/ikon_filter.png" alt=""><span class="big">8</span><span class="lbl">Dedup NIM</span></div><div class="step"><img src="bukti/ikon_shield.png" alt=""><span class="big">8</span><span class="lbl">Karantina</span></div><div class="step"><img src="bukti/ikon_calc.png" alt=""><span class="big">34</span><span class="lbl">Imputasi median</span></div><div class="step"><img src="bukti/ikon_check.png" alt=""><span class="big">6/6</span><span class="lbl">Assert</span></div></div>
+```
+
+- Koma ke titik, dedup NIM, karantina, imputasi median
+- Enam `assert` menghentikan analisis bila aturan dilanggar
+- Alur Tema 04: K-C01 → S-C01 → P-C01 → C-C01
+
+```{=html}
+<div class="tiles2"><div class="tile"><img src="bukti/ikon_bulb.png" alt=""><div><span class="big ">II</span><span class="lbl">aturan domain dari manusia</span></div></div><div class="tile"><img src="bukti/ikon_sync.png" alt=""><div><span class="big ">CI</span><span class="lbl">review Tim 08, dijalankan ulang</span></div></div></div>
+```
+:::
+::: {.card}
+[Pembagian peran]{.tab}
+
+```{mermaid}
+%%| fig-width: 6
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}, "themeVariables": {"fontSize": "20px", "primaryColor": "#ffffff", "primaryBorderColor": "#3b82e8", "primaryTextColor": "#0f1b3d", "lineColor": "#3b82e8", "edgeLabelBackground": "#ffffff"}}}%%
+flowchart TD
+  M["Mahasiswa: tetapkan aturan domain"] --> A["AI: tulis draf kode"]
+  A --> N["Notebook S-C01: 6 assert"]
+  N -->|lulus| R["Rekan: jalankan ulang, review"]
+  N -->|gagal| M
+```
+:::
+:::
+
+::: {.banner}
+Artefak S-C01 [AI menulis draf, manusia memegang aturan domain.]{.q}
+:::
+
+::: {.notes}
+[Desire: mekanisme] Inilah artefak yang saya kontribusikan, S-C01 dengan kode 04.02.01. Isinya halaman panduan keterampilan dan sebuah Jupyter Notebook. Notebook ini menjalankan dua putaran. Putaran pertama meniru kode naif supaya kita bisa melihat kesalahannya sendiri. Putaran kedua menerapkan lima langkah berurutan: ganti koma menjadi titik sebelum konversi angka, hapus duplikat berdasarkan NIM, karantina nilai di luar rentang, isi sel kosong dengan median, lalu kunci semuanya dengan enam assert. Kalau ada aturan yang dilanggar, notebook berhenti dan tidak membiarkan analisis berlanjut. Diagram di kanan menunjukkan pembagian perannya. AI membantu membuat draf kode, mahasiswa menetapkan aturan domain, notebook memeriksa, dan rekan menjalankan ulang serta memberi review. S-C01 menyambung konsep di K-C01 dan prompt di P-C01. Jadi kalian tidak harus mulai dari nol, cukup ikuti urutan sel di notebook.
+:::
+
+## Bukti dan [batasan]{.hl}
+
+[Desire · bukti]{.kicker}
+
+[Semua angka berasal dari output notebook yang dijalankan ulang]{.lede}
+
+::: {.grid3 .wide-mid}
+::: {.card}
+[Hasil pada 150 baris]{.tab}
+
+```{=html}
+<div class="tile"><img src="bukti/ikon_warn.png" alt=""><div><span class="big red">98/142</span><span class="lbl">naif · 8 anomali lolos</span></div></div><div class="tile"><img src="bukti/ikon_check.png" alt=""><div><span class="big blue">142/142</span><span class="lbl">S-C01 · 0 anomali</span></div></div><div class="tile"><img src="bukti/ikon_chart.png" alt=""><div><span class="big ">0,573 → 0,374</span><span class="lbl">simpangan baku IPK</span></div></div>
+```
+
+- Naif: 98 dari 142 mahasiswa, 8 anomali lolos
+- S-C01: 142 dari 142, 0 anomali, 6/6 lulus
+:::
+::: {.card}
+[Distribusi IPK]{.tab}
+
+```{=html}
+<img class="fig" src="bukti/04_02_01_validasi_ipk.png" alt="Distribusi IPK Putaran 1 dan 2"><div class="figcap">Kiri: Putaran 1 meloloskan IPK di luar skala. Kanan: Putaran 2 terverifikasi, mean 3,17.</div>
+```
+
+- Batas: data sintetis, korelasi bukan sebab-akibat
+:::
+::: {.card}
+[Alur data]{.tab}
+
+```{mermaid}
+%%| fig-width: 6
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}, "themeVariables": {"fontSize": "20px", "primaryColor": "#ffffff", "primaryBorderColor": "#3b82e8", "primaryTextColor": "#0f1b3d", "lineColor": "#3b82e8", "edgeLabelBackground": "#ffffff"}}}%%
+flowchart TD
+  S["Dataset sintetis 150 baris"] --> P1["Naif: 98 mhs, 8 anomali"]
+  S --> P2["S-C01: 142 mhs, 0 anomali"]
+  P2 --> K["Jam belajar vs IPK: r 0,727"]
+```
+:::
+:::
+
+::: {.banner}
+Hasil terverifikasi [142 dari 142 mahasiswa terjaga, nol anomali.]{.q}
+:::
+
+::: {.notes}
+[Desire: bukti] Apakah cara ini benar-benar bekerja? Semua angka di slide ini berasal dari output notebook yang dijalankan ulang. Pembersihan naif hanya menyisakan sembilan puluh delapan dari seratus empat puluh dua mahasiswa dan tetap meloloskan delapan nilai mustahil. Pipeline S-C01 mempertahankan seluruh seratus empat puluh dua mahasiswa, tidak menyisakan anomali, dan keenam assert lulus. Simpangan baku IPK turun dari 0,573 menjadi 0,374 karena nilai tidak logis sudah disingkirkan. Setelah data bersih, jam belajar berkorelasi paling kuat dengan IPK, dengan r sama dengan 0,727. Saya juga perlu jujur soal batasannya. Datanya sintetis, jadi angka ini menggambarkan metode, bukan mahasiswa nyata. Korelasi juga bukan sebab-akibat. Uji oleh pengguna di luar tim masih perlu dicatat. Karena itu, masukan dari kalian sangat berarti untuk tahap berikutnya.
+:::
+
+## Mulai dalam [20 menit]{.hl}
+
+[Action]{.kicker}
+
+[Empat langkah untuk mencoba S-C01 pada data Anda sendiri]{.lede}
+
+::: {.grid3 .two-one}
+::: {.card}
+[Langkah]{.tab}
+
+```{=html}
+<div class="pipe" style="grid-template-columns: repeat(4, 1fr);"><div class="step"><img src="bukti/ikon_search.png" alt=""><span class="big">01</span><span class="lbl">Buka notebook</span></div><div class="step"><img src="bukti/ikon_sync.png" alt=""><span class="big">02</span><span class="lbl">Restart &amp; Run All</span></div><div class="step"><img src="bukti/ikon_check.png" alt=""><span class="big">03</span><span class="lbl">Cek 6 assert</span></div><div class="step"><img src="bukti/ikon_flag.png" alt=""><span class="big">04</span><span class="lbl">Kirim temuan</span></div></div>
+```
+
+- Buka notebook S-C01 di repo tim
+- Restart & Run All, cek enam `assert` lulus
+- Coba data Anda, kirim temuan lewat Issue
+
+```{=html}
+<div class="tiles2"><div class="tile"><img src="bukti/ikon_edu.png" alt=""><div><span class="big ">Target</span><span class="lbl">jelaskan lima langkah</span></div></div><div class="tile"><img src="bukti/ikon_code.png" alt=""><div><span class="big ">Latihan</span><span class="lbl">tulis dua assert sendiri</span></div></div></div>
+```
+:::
+::: {.card}
+[Peta mulai]{.tab}
+
+```{mermaid}
+%%| fig-width: 6
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}, "themeVariables": {"fontSize": "20px", "primaryColor": "#ffffff", "primaryBorderColor": "#3b82e8", "primaryTextColor": "#0f1b3d", "lineColor": "#3b82e8", "edgeLabelBackground": "#ffffff"}}}%%
+flowchart TD
+  A["Buka notebook"] --> B["Coba: Run All"]
+  B --> C["Verifikasi: 6 assert"]
+  C --> D["Umpan balik: Issue/PR"]
+```
+:::
+:::
+
+::: {.banner}
+Mulai sekarang [[Buka notebook S-C01 di repo tim →](https://github.com/Fkkhrri/uas-kipp-triune-academic-commons/tree/07/04-02-01-skill/notebooks)]{.q}
+:::
+
+::: {.notes}
+[Action] Sekarang giliran kalian. Pertama, buka notebook S-C01 di repositori tim melalui tautan di slide ini. Bisa dijalankan secara lokal, di VS Code, atau di Google Colab. Kedua, pilih Restart and Run All, lalu pastikan tercetak seratus empat puluh dua mahasiswa unik dan pesan PASS untuk keenam assert. Ketiga, bandingkan tabel Putaran 1 dan Putaran 2, lalu catat satu kesalahan yang tidak memunculkan error sama sekali. Setelah itu, coba ganti dataset dengan CSV sintetis atau anonim milik kalian sendiri dan sesuaikan aturan rentangnya. Terakhir, tuliskan temuan atau kendala kalian di Issue atau forum Tema 04. Kalau menemukan perbaikan, ajukan saja lewat pull request. Dengan begitu, notebook ini terus diperiksa bersama dan makin berguna untuk semua. Terima kasih, dan selamat mencoba bersama tim kalian.
+:::

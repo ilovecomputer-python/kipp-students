@@ -1,0 +1,154 @@
+---
+title: "Data Bersih Sebelum Kesimpulan: Notebook S-C01 untuk Analisis Data Akademik Berbantuan AI yang Terverifikasi"
+author:
+  - name: "Maximillian Jose Andreas A (18225023)"
+    affiliation: "Tim 07 · Tema 04 AI for Coding & Data Analysis · KIPP Triune Academic Commons · Sekolah Teknik Elektro dan Informatika, Institut Teknologi Bandung"
+date: 2026-12-07
+lang: id
+abstract-title: "INTISARI"
+abstract: "Asisten kecerdasan artifisial (AI) generatif memungkinkan mahasiswa menulis kode analisis data dalam hitungan menit, tetapi kode yang berjalan tanpa *error* belum tentu menghasilkan data yang benar. Paper ini memperkenalkan artefak S-C01 (04.02.01), yaitu panduan keterampilan dan Jupyter Notebook yang membandingkan pembersihan data naif dengan pembersihan tervalidasi pada dataset survei akademik sintetis berisi 150 baris. Pembersihan naif hanya menyisakan 98 dari 142 mahasiswa unik dan tetap meloloskan 8 nilai mustahil. Pipeline lima langkah pada S-C01 mempertahankan seluruh 142 mahasiswa, menghapus semua anomali, dan dikunci oleh enam pernyataan `assert`. Paper ini disusun dengan pendekatan TAIDA (*Target, Attention, Interest, Desire, Action*) untuk menjelaskan apa yang dibuat dan mengajak pembaca mencobanya pada data mereka sendiri dalam sekitar 20 menit."
+keywords: ["Analisis Data", "Validasi Domain", "Jupyter Notebook", "AI Generatif", "TAIDA"]
+crossref:
+  fig-title: "Gambar"
+format:
+  html: default
+  typst:
+    papersize: a4
+    columns: 2
+    margin:
+      x: 1.6cm
+      y: 2.1cm
+    fontsize: 10pt
+    mainfont: "Times New Roman"
+    template-partials:
+      - typst-template.typ
+---
+
+::: {.content-visible when-format="html"}
+[Indeks UAS](index.qmd) · [Slide 5 menit](slides.qmd) · [Unduh PDF dua kolom](paper.pdf)
+
+**KATA KUNCI** — *Analisis Data, Validasi Domain, Jupyter Notebook, AI Generatif, TAIDA*
+:::
+
+
+## I. PENDAHULUAN
+
+### A. LATAR BELAKANG [Attention]
+
+Bayangkan Anda meminta AI menuliskan kode untuk membersihkan data survei kelas. Kodenya berjalan mulus, tabelnya rapi, dan grafiknya langsung jadi. Pada dataset Tema 04, kode seperti itu ternyata diam-diam membuang **44 dari 142 mahasiswa** dan tetap memuat IPK 4,78 serta kehadiran 122%. Tidak ada satu pun pesan *error*.
+
+### B. TUJUAN [Target]
+
+Setelah sekitar 20 menit memakai artefak S-C01, pembaca diharapkan mampu:
+
+1. menjalankan notebook dari awal sampai akhir dan memastikan semua `assert` lulus;
+2. menjelaskan lima langkah pembersihan beserta alasannya;
+3. menulis minimal dua aturan `assert` untuk data mereka sendiri.
+
+### C. MANFAAT
+
+Mahasiswa memperoleh urutan langkah pembersihan yang dapat ditiru dan diperiksa rekan. Asisten praktikum memperoleh contoh kasus bahwa kode tanpa *error* belum tentu benar. Pengguna AI memperoleh kebiasaan menetapkan aturan domain sebelum menerima kode yang disarankan AI.
+
+## II. KONTEKS MASALAH [Interest]
+
+Data yang diolah mahasiswa jarang bersih. Data dari formulir daring dan *spreadsheet* lokal sering memakai koma sebagai pemisah desimal ("3,07"), berisi pengisian ganda, memiliki sel kosong, dan kadang memuat nilai yang mustahil secara domain. Rahm dan Do [2] mengelompokkan masalah ini sebagai nilai kosong, format tidak konsisten, duplikasi entitas, dan pelanggaran aturan domain.
+
+Masalahnya, kode pembersihan generik yang sering disarankan AI, seperti `pd.to_numeric(errors="coerce")` lalu `dropna()`, tidak pernah gagal. Fungsi itu mengubah "3,07" menjadi `NaN` tanpa peringatan [4], lalu barisnya ikut terhapus. Akibatnya sampel menyusut, statistik bergeser, dan kesimpulan untuk tugas, laporan organisasi, atau tugas akhir bisa keliru tanpa disadari.
+
+## III. ARTEFAK DAN HASIL PENGUJIAN [Desire]
+
+### A. RANCANGAN ARTEFAK
+
+S-C01 (04.02.01) terdiri atas halaman panduan keterampilan dan notebook `04_02_01_analisis_verifikasi_akademik.ipynb` [6]. Artefak ini berada di tengah alur Tema 04: konsep (K-C01) → **notebook (S-C01)** → prompt terkendali (P-C01) → studi kasus (C-C01). Pembagian perannya mengikuti prinsip Triune:
+
+- **Kecerdasan individu (II):** pengguna menetapkan aturan domain, misalnya IPK 0,00–4,00 dan kehadiran 0–100%.
+- **Kecerdasan kolektif (CI):** rekan menjalankan ulang notebook dan memberi review. Review Tim 08 sudah ditindaklanjuti.
+- **AI:** membantu menulis draf kode, tetapi hasilnya hanya diterima setelah lolos `assert`.
+
+Notebook menjalankan dua putaran. Putaran 1 meniru kode naif. Putaran 2 menerapkan lima langkah berurutan:
+
+1. ganti koma menjadi titik sebelum konversi angka;
+2. hapus duplikat berdasarkan NIM;
+3. karantina nilai di luar rentang menjadi `NaN`;
+4. isi sel kosong dengan median;
+5. kunci hasilnya dengan enam `assert` [5].
+
+Prinsip struktur tabel rapi mengikuti Wickham [1] dan praktik pandas [3].
+
+### B. HASIL PENGUJIAN
+
+TABEL I membandingkan kedua putaran pada dataset yang sama. @fig-ipk memperlihatkan distribusi IPK sebelum dan sesudah validasi.
+
+```{=typst}
+#align(center, text(font: ("Arial",), size: 7.5pt)[TABEL I. HASIL PEMBERSIHAN NAIF DAN TERVALIDASI])
+```
+
+| Metrik (dataset 150 baris) | Putaran 1 (naif) | Putaran 2 (S-C01) |
+|---|---:|---:|
+| Mahasiswa unik tersisa | 98 dari 142 | 142 dari 142 |
+| Nilai mustahil yang lolos | 8 | 0 |
+| Simpangan baku IPK | 0,573 | 0,374 |
+| Rentang IPK | −0,45 sampai 4,78 | 2,09 sampai 3,98 |
+| Pemeriksaan `assert` | tidak ada | 6 dari 6 lulus |
+
+: TABEL I. Hasil pembersihan naif dan tervalidasi
+
+![Distribusi IPK pada Putaran 1 dan Putaran 2 (output notebook S-C01).](bukti/04_02_01_validasi_ipk.png){#fig-ipk width=100%}
+
+Pada data yang sudah diverifikasi, jam belajar per minggu berkorelasi paling kuat dengan IPK (r = 0,727). Angka ini sengaja dilaporkan sebagai asosiasi, bukan sebab-akibat.
+
+### C. BATASAN DAN ETIKA
+
+Data bersifat sintetis (*seed* 42), sehingga angkanya menggambarkan metode, bukan kondisi mahasiswa nyata. Imputasi median menyempitkan variasi data. Uji pengguna oleh mahasiswa di luar Tim 07–08 belum tercatat: [ISI SETELAH UJI NYATA]. Notebook tidak memakai data pribadi apa pun.
+
+## IV. PANDUAN MEMULAI [Action]
+
+1. Buka notebook S-C01 di [branch kerja tim](https://github.com/Fkkhrri/uas-kipp-triune-academic-commons/tree/07/04-02-01-skill/notebooks), lalu jalankan secara lokal, di VS Code, atau di Google Colab.
+2. Pilih **Restart & Run All** dan pastikan tercetak 142 mahasiswa unik serta pesan `[PASS]` untuk keenam `assert`.
+3. Bandingkan tabel Putaran 1 dan Putaran 2. Catat satu kesalahan yang tidak memunculkan *error*.
+4. Ganti dataset dengan CSV sintetis atau anonim milik Anda, sesuaikan aturan rentang, lalu jalankan ulang.
+5. Tulis temuan atau kendala Anda di Issue atau forum Tema 04. Usulan perbaikan lewat *pull request* sangat diterima.
+
+## V. KESIMPULAN DAN REFLEKSI INTEGRITAS AI
+
+S-C01 menunjukkan bahwa pembersihan naif berbantuan AI dapat membuang 31% mahasiswa unik tanpa *error*, sedangkan lima langkah tervalidasi dengan enam `assert` menjaga 142 dari 142 mahasiswa tanpa anomali. Artefak ini tidak membuat AI menjadi lebih pintar. Artefak ini membuat penggunanya lebih teliti.
+
+Review Tim 08 mengingatkan saya pada hal yang mudah terlewat: notebook awal mencetak path absolut yang memuat nama folder laptop pribadi, dan belum memuat kesimpulan maupun referensi. Kedua hal itu sudah diperbaiki ([commit b795ae0](https://github.com/Fkkhrri/uas-kipp-triune-academic-commons/commit/b795ae0)). Pelajarannya sama dengan isi artefak ini: hasil yang tampak jalan tetap perlu diperiksa oleh orang lain.
+
+## PEMETAAN TAIDA
+
+```{=typst}
+#align(center, text(font: ("Arial",), size: 7.5pt)[TABEL II. PEMETAAN PESAN TAIDA])
+```
+
+| Tahap | Isi dalam paper ini |
+|---|---|
+| Target | Pembaca mampu menjalankan notebook, menjelaskan lima langkah, dan menulis dua `assert` sendiri (I.B). |
+| Attention | Kode tanpa *error* membuang 44 mahasiswa dan meloloskan IPK 4,78 (I.A). |
+| Interest | Masalah yang sama muncul pada data formulir dan *spreadsheet* yang dipakai mahasiswa (II). |
+| Desire | 142/142 mahasiswa terjaga, 0 anomali, 6/6 `assert` lulus, beserta batasannya (III). |
+| Action | Lima langkah mencoba dalam 20 menit, lalu berbagi temuan lewat Issue atau PR (IV). |
+
+: TABEL II. Pemetaan pesan TAIDA
+
+## CATATAN ATRIBUSI AI
+
+Draf paper ini disusun dengan bantuan asisten AI generatif berdasarkan isi artefak S-C01 dan output notebook. Semua angka dicocokkan ulang dengan output notebook yang dijalankan ulang. Struktur, isi, dan kesimpulan diperiksa dan disetujui oleh penulis.
+
+## REFERENSI
+
+```{=typst}
+#set par(first-line-indent: 0em, hanging-indent: 1.4em)
+```
+
+[1] H. Wickham, "Tidy Data," *Journal of Statistical Software*, vol. 59, no. 10, hlm. 1–23, 2014, doi: [10.18637/jss.v059.i10](https://doi.org/10.18637/jss.v059.i10).
+
+[2] E. Rahm dan H. H. Do, "Data Cleaning: Problems and Current Approaches," *IEEE Data Engineering Bulletin*, vol. 23, no. 4, hlm. 3–13, 2000.
+
+[3] W. McKinney, *Python for Data Analysis: Data Wrangling with pandas, NumPy, and Jupyter*, ed. ke-3. Sebastopol, CA: O'Reilly Media, 2022.
+
+[4] pandas development team, "Working with missing data," dokumentasi pandas. [Online]. Tersedia: <https://pandas.pydata.org/docs/user_guide/missing_data.html>
+
+[5] Python Software Foundation, "The assert statement," *The Python Language Reference*. [Online]. Tersedia: <https://docs.python.org/3/reference/simple_stmts.html#the-assert-statement>
+
+[6] Tim 07, "S-C01 (04.02.01) — Eksplorasi dan analisis data di Python/Notebook" dan notebook `04_02_01_analisis_verifikasi_akademik.ipynb`, KIPP Triune Academic Commons, 2026. [Online]. Tersedia: <https://github.com/Fkkhrri/uas-kipp-triune-academic-commons/tree/07/04-02-01-skill>
