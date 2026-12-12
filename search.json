@@ -1868,11 +1868,11 @@
     ]
   },
   {
-    "objectID": "portfolio/index.html#template-uts",
-    "href": "portfolio/index.html#template-uts",
+    "objectID": "portfolio/index.html#laporan-uts",
+    "href": "portfolio/index.html#laporan-uts",
     "title": "Indeks Portfolio",
-    "section": "Template UTS",
-    "text": "Template UTS\nBuka portfolio Minggu 8 untuk mengisi makalah pra-UTS dan lima laporan sesi 1, 2a, 2b, 3a, 3b. Template di portfolio/UTS belum berisi jawaban; nama laporan akhir mengikuti PENUGASAN.md dalam ZIP masing-masing.",
+    "section": "Laporan UTS",
+    "text": "Laporan UTS\nBuka portfolio Minggu 8 untuk ringkasan UTS. Makalah dan kelima laporan sudah terisi:\n\nMakalah pra-UTS\nSesi 1 · Sesi 2a · Sesi 2b · Sesi 3a · Sesi 3b",
     "crumbs": [
       "Beranda",
       "Indeks Portfolio"
@@ -1976,217 +1976,217 @@
   {
     "objectID": "portfolio/UTS/hasil_3a_18225023.html",
     "href": "portfolio/UTS/hasil_3a_18225023.html",
-    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "title": "Laporan UTS KIPP - Sesi 3a",
     "section": "",
     "text": "Elemen\nKeterangan\n\n\n\n\nNama mahasiswa\nMaximillian Jose Andreas A\n\n\nNIM\n18225023\n\n\nKelas dan tanggal\nKelas K1; 15 Oktober 2026\n\n\nNomor/judul kasus\nSesi 3a; Kasus 3 (Menawarkan Solusi TI dan AI)\n\n\nNama dan ID target\nElsa (K3-05)\n\n\nVersi bank/aturan penugasan\nVersi bank 2.0; versi paket individual 2.0; penugasan dalam PENUGASAN.md\n\n\nModalitas\nTeks\n\n\nKasus nyata/fiktif\nFiktif (Simulasi berbasis bank profil KIPP)\n\n\nKelengkapan transkrip\nLengkap (Sejak identifikasi, perencanaan, simulasi awal, evaluasi sementara, uji ulang, refleksi akhir, hingga konfirmasi)"
   },
   {
     "objectID": "portfolio/UTS/hasil_3a_18225023.html#kasus-dan-tujuan-tindakan",
     "href": "portfolio/UTS/hasil_3a_18225023.html#kasus-dan-tujuan-tindakan",
-    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "title": "Laporan UTS KIPP - Sesi 3a",
     "section": "Kasus dan tujuan tindakan",
     "text": "Kasus dan tujuan tindakan\n\nBrief kasus: Elsa (K3-05), seorang pengelola usaha, kewalahan menangani pertanyaan pelanggan berulang dan pesanan yang tercecer saat jam sibuk akibat keterbatasan tenaga kerja. Namun, ia belum yakin memerlukan solusi TI/AI dan sangat khawatir pelayanan otomatis akan terasa dingin, kaku, serta menghilangkan sentuhan personal.\nTujuan tindakan mahasiswa: Menggali kebutuhan operasional Elsa, memahami kekhawatirannya, dan mencapai kesepakatan uji coba solusi TI/AI secara bertahap tanpa menghilangkan sentuhan personal dalam pelayanan.\nIndikator keberhasilan: Kesepakatan uji coba konkret dengan ruang lingkup, durasi uji coba (1 tahun) dan pendampingan (1 bulan), jalur eskalasi ke staf manusia, ketersediaan sistem lama sebagai cadangan, serta 5 indikator keberhasilan terukur (kecepatan respons ≥80%, pengalihan mulus ≥95%, kepuasan pelanggan ≥85%, kesiapan tim ≥90%, efisiensi kerja ≥20%)."
   },
   {
     "objectID": "portfolio/UTS/hasil_3a_18225023.html#profil-awal-komunikator",
     "href": "portfolio/UTS/hasil_3a_18225023.html#profil-awal-komunikator",
-    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "title": "Laporan UTS KIPP - Sesi 3a",
     "section": "Profil awal komunikator",
     "text": "Profil awal komunikator\n\n\n\n\n\n\n\n\n\nUnsur\nLaporan/dugaan awal\nBukti\nTingkat kepastian\n\n\n\n\nSWOT subjektif\nPeluang: AI/helpdesk agent dapat menangani pertanyaan rutin dan mempercepat respons; Ancaman: kekhawatiran Elsa terhadap hilangnya sentuhan personal dan ketidaksiapan staf; Mampu: menyusun perencanaan uji coba bertahap dan skema pelatihan/eskalasi; Belum mampu: belum menguji coba sistem secara teknis langsung di lapangan.\nU001, U005\nSementara\n\n\nAttitude\nPeduli pada keberlanjutan layanan dan kepuasan pelanggan Elsa, bertekad memberikan pendampingan tanpa memaksakan teknologi.\nU001, U005\nTinggi\n\n\nKnowledge\nMemahami konsep integrasi helpdesk agent/AI, alur eskalasi ke staf manusia, indikator keberhasilan operasional, dan manajemen risiko transisi.\nU003, U005\nTinggi\n\n\nSkill\nMampu mendengarkan kekhawatiran komunikan, memvalidasi empati, menyusun indikator kuantitatif, dan merancang mitigasi risiko operasional.\nU002, U005, U007\nTerbukti saat interaksi\n\n\nPreferensi/MBTI jika dilaporkan\nTidak dilaporkan/tidak didiagnosis mandiri secara formal.\n—\nHipotesis kerja\n\n\nKarakter, peran, kultur/ko-kultur\nPeran sebagai penyedia solusi TI/AI yang berorientasi kemitraan, suportif, dan menghargai peran serta kendali staf manusia.\nU001, U003\nTinggi"
   },
   {
     "objectID": "portfolio/UTS/hasil_3a_18225023.html#dugaan-awal-profil-target-dan-rencana",
     "href": "portfolio/UTS/hasil_3a_18225023.html#dugaan-awal-profil-target-dan-rencana",
-    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "title": "Laporan UTS KIPP - Sesi 3a",
     "section": "Dugaan awal profil target dan rencana",
     "text": "Dugaan awal profil target dan rencana\n\n\n\n\n\n\n\n\n\n\nTAIDA\nStatus awal/target\nEdukasi A/K/S\nRepertoar yang direncanakan\nBukti yang diharapkan\n\n\n\n\nTarget\nKesepakatan uji coba terbatas dengan ruang lingkup, durasi, dukungan, dan indikator keberhasilan yang jelas.\nEdukasi A (menurunkan kecemasan akan perubahan)\nMembuka percakapan ramah tanpa langsung menawarkan teknologi tertentu.\nElsa mengakui masalah operasional dan bersedia berdiskusi.\n\n\nAttention\nElsa sadar akan masalah penumpukan pesan dan pesanan tercecer namun takut kehilangan sentuhan personal.\nEdukasi K (relevansi masalah vs peran AI)\nMenggali bagian pelayanan yang menyita waktu dan memvalidasi kekhawatiran Elsa.\nRespons Elsa mengenai jam sibuk dan kekhawatiran respons kaku.\n\n\nInterest\nSkeptis bahwa sistem otomatis dapat menggantikan interaksi ramah manusia.\nEdukasi K & A (konsep AI pendamping & eskalasi manusia)\nMenawarkan konsep AI untuk pertanyaan berulang dan eskalasi mulus ke staf manusia.\nElsa menanyakan alur teknis eskalasi ke staf manusia.\n\n\nDesire\nKhawatir tim bingung dan sistem baru mengganggu operasional.\nEdukasi S & A (rasa aman, pelatihan, & sistem cadangan)\nMenjelaskan skema pelatihan, pendampingan bertahap, dan ketersediaan sistem lama.\nElsa merasa lebih tenang dan menyetujui skema uji coba.\n\n\nAction\nButuh kepastian indikator dan mitigasi sebelum berkomitmen.\nEdukasi S (langkah pertama terukur)\nMenetapkan durasi pendampingan 1 bulan, uji coba 1 tahun, dan 5 indikator keberhasilan.\nElsa menyetujui uji coba tahap pertama sesuai jadwal dan skema."
   },
   {
     "objectID": "portfolio/UTS/hasil_3a_18225023.html#hasil-tujuan-dan-perubahan-swotask",
     "href": "portfolio/UTS/hasil_3a_18225023.html#hasil-tujuan-dan-perubahan-swotask",
-    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "title": "Laporan UTS KIPP - Sesi 3a",
     "section": "Hasil tujuan dan perubahan SWOT/ASK",
     "text": "Hasil tujuan dan perubahan SWOT/ASK\nTujuan percakapan tercapai: Kesepakatan uji coba solusi bertahap dengan jalur pengalihan ke staf manusia, skema pelatihan tim, serta jaminan ketersediaan sistem lama selama transisi disetujui oleh Elsa.\n\n\n\n\n\n\n\n\n\n\nUnsur\nAwal\nAkhir\nBukti giliran\nJenis bukti dan batas\n\n\n\n\nKesimpulan SWOT\nMerasa belum mampu, takut layanan kaku dan staf bingung.\nMelihat peluang AI pendamping, merasa aman dengan alur eskalasi manusia dan sistem cadangan.\nAI002 vs AI005, AI007\nPerubahan status simulasi tokoh Elsa berdasarkan komitmen uji coba bertahap.\n\n\nAttitude\nRagu dan takut layanan kehilangan sentuhan personal.\nTenang, merasa didengar, dan percaya bahwa kendali penuh tetap pada manusia.\nAI003, AI005, AI007\nPernyataan eksplisit Elsa (“bikin saya jauh lebih tenang”, “solusi ini sangat menenangkan”).\n\n\nKnowledge\nMemahami masalah operasionalnya tetapi belum mengerti teknis eskalasi ke staf manusia.\nMemahami alur pengalihan pesan otomatis dan batas kemampuan sistem AI.\nAI003, AI004, AI005\nPemahaman operasional terkonfirmasi lewat persetujuan skema dan indikator.\n\n\nSkill\nTerbiasa dengan rutinitas operasional manual; butuh pelatihan terstruktur.\nKesiapan mengarahkan staf senior mengikuti simulasi dan uji coba bertahap.\nAI005, AI007\nKesiapan simulasi tokoh; keterampilan teknis nyata staf di luar sesi menunggu pelaksanaan uji coba."
   },
   {
     "objectID": "portfolio/UTS/hasil_3a_18225023.html#evaluasi-stimulusrespons-dan-diagnosis-profil",
     "href": "portfolio/UTS/hasil_3a_18225023.html#evaluasi-stimulusrespons-dan-diagnosis-profil",
-    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "title": "Laporan UTS KIPP - Sesi 3a",
     "section": "Evaluasi stimulus–respons dan diagnosis profil",
     "text": "Evaluasi stimulus–respons dan diagnosis profil\n\n\n\n\n\n\n\n\n\n\n\nEpisode/ID\nEstimasi status dan bukti\nStimulus mahasiswa\nRespons\nPerubahan ASK/SWOT\nAdaptasi\n\n\n\n\nE1 (U001–AI001)\nElsa cemas layanan jadi kaku dan pekerjanya kesulitan (Attitude/Knowledge).\nMembuka percakapan ramah dan menggali bagian pelayanan yang menyita waktu.\nMengungkapkan penumpukan pesan saat jam sibuk dan kekhawatiran layanan terasa dingin.\nAttitude mulai terbuka; Knowledge terpetakan.\nMahasiswa memvalidasi kekhawatirannya dan mengusulkan transisi bertahap.\n\n\nE2 (U002–AI002)\nElsa ingin kepastian penanganan personal (Knowledge/Attitude).\nMenjelaskan penggunaan AI untuk pertanyaan rutin dan opsi eskalasi langsung ke staf manusia.\nMerasa jauh lebih tenang dan menanyakan detail teknis alur pengalihan.\nAttitude membaik (merasa tenang); Knowledge meningkat.\nMahasiswa menjelaskan manfaat berimbang bagi staf dan pelanggan.\n\n\nE3 (U005–AI005)\nElsa butuh kepastian pelatihan dan durasi uji coba (Skill/Action).\nMenyebutkan pendampingan 1 bulan, uji coba 1 tahun, serta 5 indikator kuantitatif.\nSangat terkesan, merasa ditentramkan, dan menyetujui uji coba tahap pertama.\nAction tercapai; Attitude aman; Knowledge terkonfirmasi.\nMahasiswa melanjutkan ke tahap evaluasi sementara.\n\n\nE4 / Uji Ulang (U007–AI007)\nKendala baru: staf senior panik takut bingung baca dashboard (Skill/Attitude).\nMenjanji simulasi/pelatihan awal dan jaminan penggunaan sistem lama saat jam sibuk.\nSangat tenang; makin yakin menjalankan uji coba bersama mahasiswa.\nS/kesiapan terkonfirmasi; kecemasan staf senior termitigasi.\nAdaptasi sangat efektif dengan memberikan jaminan rasa aman bagi staf."
   },
   {
     "objectID": "portfolio/UTS/hasil_3a_18225023.html#pengaruh-pesan-personal-dan-kualitas-relasi",
     "href": "portfolio/UTS/hasil_3a_18225023.html#pengaruh-pesan-personal-dan-kualitas-relasi",
-    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "title": "Laporan UTS KIPP - Sesi 3a",
     "section": "Pengaruh pesan personal dan kualitas relasi",
     "text": "Pengaruh pesan personal dan kualitas relasi\n\n\n\n\n\n\n\n\n\n\nEpisode/ID\nPesan personal/kepedulian\nRespons yang teramati\nRasa aman, kepercayaan, keterbukaan\nDampak ASK/SWOT dan batas inferensi\n\n\n\n\nU002\n“Aku paham kekhawatiranmu, Elsa… perubahan sebaiknya dilakukan secara bertahap…”\n“Makasih ya, lega rasanya kalau perubahannya dilakukan bertahap…”\nAwal: Sedang → Akhir: Tinggi\nPenegasan transisi bertahap memberikan rasa aman dan menurunkan defensivitas.\n\n\nU003\n“…teknologi ini bukan untuk menggantikan interaksi manusia, melainkan membantu timmu…”\n“Penjelasan kamu tentang pengalihan ke staf manusia itu bikin saya jauh lebih tenang.”\nKepercayaan: Tinggi, Keterbukaan: Tinggi\nMenunjukkan kepedulian tulus terhadap hubungan pelanggan dan keberlanjutan tim Elsa.\n\n\nU007\n“…kita tetap mempertahankan sistem lama sebagai cadangan, terutama saat rush hour.”\n“Solusi ini sangat menenangkan, Max… Saya makin yakin untuk menjalankan uji coba ini…”\nKepercayaan: Sangat Tinggi\nMenunjukkan fleksibilitas, empati terhadap kecemasan staf, dan kepedulian nyata."
   },
   {
     "objectID": "portfolio/UTS/hasil_3a_18225023.html#uji-ulang-dan-pembelajaran",
     "href": "portfolio/UTS/hasil_3a_18225023.html#uji-ulang-dan-pembelajaran",
-    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "title": "Laporan UTS KIPP - Sesi 3a",
     "section": "Uji ulang dan pembelajaran",
     "text": "Uji ulang dan pembelajaran\nPada tahap uji ulang, dihadirkan kendala baru yaitu staf senior yang cemas dan takut bingung membaca dashboard saat jam sibuk. Mahasiswa merespons dengan: 1. Memvalidasi kekhawatiran staf senior secara empatik (empathy first). 2. Memberikan skema pelatihan dan simulasi pengalihan pesan sebelum uji coba dimulai (skill building). 3. Mempertahankan sistem lama sebagai cadangan utama yang bisa langsung digunakan jika tim mengalami kesulitan (safety net).\nUji ulang menunjukkan adaptasi komunikasi yang sangat baik dengan mengutamakan jaminan rasa aman (psychological safety) dan fleksibilitas operasional bagi tim Elsa."
   },
   {
     "objectID": "portfolio/UTS/hasil_3a_18225023.html#penilaian-enam-dimensi",
     "href": "portfolio/UTS/hasil_3a_18225023.html#penilaian-enam-dimensi",
-    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "title": "Laporan UTS KIPP - Sesi 3a",
     "section": "Penilaian enam dimensi",
     "text": "Penilaian enam dimensi\n\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4/BT\nID dan kutipan bukti\nAlasan\n\n\n\n\nTujuan dan konteks\n4\nU005, AI005\nMahasiswa berhasil merumuskan tujuan yang jelas dan mencapai kesepakatan uji coba dengan 5 indikator terukur yang disetujui komunikan.\n\n\nPersepsi dan validasi profil/status\n4\nU002, U003, AI002\nMahasiswa secara akurat mengidentifikasi hambatan Elsa (A: takut kaku, K: teknis eskalasi, S: butuh pelatihan) dan meresponsnya secara tepat.\n\n\nPemilihan dan urutan repertoar\n4\nU001–U005\nUrutan komunikasi sangat sistematis: empati & validasi → penawaran solusi bertahap → penjelasan manfaat → skema pendampingan & indikator kuantitatif.\n\n\nEksekusi jelas, peduli dan konsisten\n4\nU002, U007\nKomunikasi disampaikan dengan santun, ramah, jujur tentang batas teknologi, serta sangat memprioritaskan rasa aman dan kenyamanan tim Elsa.\n\n\nEvaluasi dan adaptasi\n4\nU006, U007, AI007\nMahasiswa mampu melakukan evaluasi sementara dengan tepat dan beradaptasi secara tanggap saat muncul kendala kecemasan staf senior pada uji ulang.\n\n\nRefleksi dan lesson learned\n4\nU008\nRefleksi akhir disusun komprehensif, mencakup analisis ASK/SWOT, evaluasi relasional, stimulus efektif, serta tindak lanjut yang realistis.\n\n\n\nNilai Usulan AI = (24 / 24) × 100 = 100 (Memerlukan moderasi dosen; hasil tujuan terpisah dari nilai proses)."
   },
   {
     "objectID": "portfolio/UTS/hasil_3a_18225023.html#refleksi-dan-lesson-learned-mahasiswa",
     "href": "portfolio/UTS/hasil_3a_18225023.html#refleksi-dan-lesson-learned-mahasiswa",
-    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "title": "Laporan UTS KIPP - Sesi 3a",
     "section": "Refleksi dan lesson learned mahasiswa",
     "text": "Refleksi dan lesson learned mahasiswa\n\nKoreksi Dugaan & Persepsi: Penawaran solusi TI/AI tidak boleh berfokus pada kecanggihan teknologi semata. Elsa lebih memprioritaskan kepastian bahwa pelanggan dapat dengan mudah terhubung ke staf manusia dan timnya tidak terbebankan.\nEfektivitas Stimulus: Stimulus yang paling efektif adalah jaminan ketersediaan sistem lama sebagai cadangan dan keberadaan jalur eskalasi mulus ke staf manusia. Penjelasan fitur AI yang terlalu umum kurang berdampak dibandingkan solusi operasional yang konkret.\nPelajaran untuk Praktik Komunikasi: Komunikasi penawaran teknologi pada usaha kecil/menengah harus berpusat pada empati (human-centered), transparansi batas sistem, penyediaan jaminan rasa aman bagi pekerja, serta langkah transisi bertahap yang terukur."
   },
   {
     "objectID": "portfolio/UTS/hasil_3a_18225023.html#tindak-lanjut-dan-batas-bukti",
     "href": "portfolio/UTS/hasil_3a_18225023.html#tindak-lanjut-dan-batas-bukti",
-    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "title": "Laporan UTS KIPP - Sesi 3a",
     "section": "Tindak lanjut dan batas bukti",
     "text": "Tindak lanjut dan batas bukti\n\nRencana Tindak Lanjut:\n\nMemberikan pelatihan intensif dan pendampingan langsung selama 1 bulan pertama.\nMelakukan simulasi pengalihan percakapan bersama staf senior sebelum sistem diaktifkan.\nMempertahankan sistem lama sebagai cadangan operasional selama masa uji coba 1 tahun.\nMengevaluasi indikator keberhasilan bulanan (kecepatan respons ≥80%, pengalihan ≥95%, kepuasan pelanggan ≥85%, kesiapan tim ≥90%, efisiensi kerja ≥20%).\n\nBatas Bukti:\n\nInteraksi dilakukan melalui simulasi berbasis teks, sehingga dinamika non-verbal (nada suara, ekspresi wajah) tidak terekam.\nRespons Elsa merupakan hasil simulasi karakter; tingkat adopsi dan keberhasilan nyata bergantung pada pelaksanaan pelatihan dan performa teknis sistem saat diterapkan secara nyata."
   },
   {
     "objectID": "portfolio/UTS/hasil_3a_18225023.html#bobot-dan-nilai-akhir-uts",
     "href": "portfolio/UTS/hasil_3a_18225023.html#bobot-dan-nilai-akhir-uts",
-    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "title": "Laporan UTS KIPP - Sesi 3a",
     "section": "Bobot dan nilai akhir UTS",
     "text": "Bobot dan nilai akhir UTS\n\n\n\nKomponen\nBobot\nNilai komponen\n\n\n\n\nMakalah pra-UTS (paper.qmd)\n10%\nNilai dosen pada skala 0–100\n\n\nSesi 1\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 2a\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 2b\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 3a\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 3b\n18%\nJumlah enam skor / 24 × 100\n\n\nTotal\n100%\n\n\n\n\nNilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b), dengan seluruh nilai komponen pada skala 0–100. Bobot ini berlaku di dalam nilai UTS.\nNilai sesi hanya dihitung jika keenam skor sah tersedia. BT berarti belum dapat ditetapkan, bukan nol; komponen yang belum tersedia atau belum dapat dinilai tidak dianggap nol dan bobotnya tidak dinormalisasi ulang. Nilai akhir ditulis Belum dihitung sampai nilai makalah dan kelima sesi tersedia."
   },
   {
     "objectID": "portfolio/UTS/hasil_2a_18225023.html",
     "href": "portfolio/UTS/hasil_2a_18225023.html",
-    "title": "hasil_2a_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2a",
     "section": "",
     "text": "Nama: Maximillian Jose Andreas A\nNIM: 18225023\nKelas: K1\nTanggal: 14 Oktober 2026\nModalitas: Teks\nSesi: 2a — Kasus 2 (Persahabatan dan Profesionalitas)\nKomunikan: Dimas, ID K2-04\nNama ZIP: kasus_2a_18225023.zip\nNama laporan: hasil_2a_18225023.qmd\nVersi bank: 2.0; versi paket individual: 2.0\n\nCatatan: Data di atas adalah penugasan tertulis, bukan verifikasi identitas. Sesi 2a dijalankan sebagai kasus berdiri sendiri; kepercayaan tokoh dari sesi sebelumnya tidak dibawa.\n\n\n\nTenggat tugas kelompok 48 jam lagi. Dimas, rekan dekat dalam kelompok kuliah, belum mengirimkan bagian tugasnya dan merasa pembagian tugas tidak adil. Mahasiswa berinisiatif mengajak percakapan untuk menjaga hubungan persahabatan sekaligus membangun kesepakatan tanggung jawab tugas.\n\n\n\nMencapai kesepakatan bersama Dimas agar tugas kelompok dapat diselesaikan tepat waktu dalam 48 jam ke depan, dengan pembagian tanggung jawab yang dirasa adil oleh kedua belah pihak, serta menjaga hubungan persahabatan agar tidak menimbulkan rasa tersinggung.\n\n\n\n\nAttitude: Dimas merasa kecewa atau kurang bersedia melanjutkan tugas karena merasa pembagian tanggung jawab belum adil.\nKnowledge: Terdapat perbedaan pemahaman mengenai pembagian tugas, ekspektasi, atau ketergantungan antartugas.\nSkill: Dimas memiliki keterbatasan waktu atau membutuhkan pembagian pekerjaan dan alur koordinasi yang lebih jelas untuk bekerja secara mandiri."
   },
   {
     "objectID": "portfolio/UTS/hasil_2a_18225023.html#a.1-identitas",
     "href": "portfolio/UTS/hasil_2a_18225023.html#a.1-identitas",
-    "title": "hasil_2a_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2a",
     "section": "",
     "text": "Nama: Maximillian Jose Andreas A\nNIM: 18225023\nKelas: K1\nTanggal: 14 Oktober 2026\nModalitas: Teks\nSesi: 2a — Kasus 2 (Persahabatan dan Profesionalitas)\nKomunikan: Dimas, ID K2-04\nNama ZIP: kasus_2a_18225023.zip\nNama laporan: hasil_2a_18225023.qmd\nVersi bank: 2.0; versi paket individual: 2.0\n\nCatatan: Data di atas adalah penugasan tertulis, bukan verifikasi identitas. Sesi 2a dijalankan sebagai kasus berdiri sendiri; kepercayaan tokoh dari sesi sebelumnya tidak dibawa."
   },
   {
     "objectID": "portfolio/UTS/hasil_2a_18225023.html#a.2-brief-kasus",
     "href": "portfolio/UTS/hasil_2a_18225023.html#a.2-brief-kasus",
-    "title": "hasil_2a_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2a",
     "section": "",
     "text": "Tenggat tugas kelompok 48 jam lagi. Dimas, rekan dekat dalam kelompok kuliah, belum mengirimkan bagian tugasnya dan merasa pembagian tugas tidak adil. Mahasiswa berinisiatif mengajak percakapan untuk menjaga hubungan persahabatan sekaligus membangun kesepakatan tanggung jawab tugas."
   },
   {
     "objectID": "portfolio/UTS/hasil_2a_18225023.html#a.3-tujuan-mahasiswa",
     "href": "portfolio/UTS/hasil_2a_18225023.html#a.3-tujuan-mahasiswa",
-    "title": "hasil_2a_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2a",
     "section": "",
     "text": "Mencapai kesepakatan bersama Dimas agar tugas kelompok dapat diselesaikan tepat waktu dalam 48 jam ke depan, dengan pembagian tanggung jawab yang dirasa adil oleh kedua belah pihak, serta menjaga hubungan persahabatan agar tidak menimbulkan rasa tersinggung."
   },
   {
     "objectID": "portfolio/UTS/hasil_2a_18225023.html#a.4-dugaan-awal-mahasiswa-sebelum-simulasi",
     "href": "portfolio/UTS/hasil_2a_18225023.html#a.4-dugaan-awal-mahasiswa-sebelum-simulasi",
-    "title": "hasil_2a_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2a",
     "section": "",
     "text": "Attitude: Dimas merasa kecewa atau kurang bersedia melanjutkan tugas karena merasa pembagian tanggung jawab belum adil.\nKnowledge: Terdapat perbedaan pemahaman mengenai pembagian tugas, ekspektasi, atau ketergantungan antartugas.\nSkill: Dimas memiliki keterbatasan waktu atau membutuhkan pembagian pekerjaan dan alur koordinasi yang lebih jelas untuk bekerja secara mandiri."
   },
   {
     "objectID": "portfolio/UTS/hasil_2a_18225023.html#b.1-simulasi-awal",
     "href": "portfolio/UTS/hasil_2a_18225023.html#b.1-simulasi-awal",
-    "title": "hasil_2a_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2a",
     "section": "B.1 Simulasi Awal",
     "text": "B.1 Simulasi Awal\nAI001 (Dimas, Tahap C — pembukaan): “Apa bukti pendekatan ini lebih baik?”\nU001 (Mahasiswa): “Menurutku, pendekatan ini lebih baik karena aku tidak langsung berasumsi bahwa kamu terlambat mengerjakan tugas karena tidak bertanggung jawab. Dengan menanyakan kabarmu dan mendengarkan sudut pandangmu terlebih dahulu, aku bisa memahami apakah ada kesibukan lain, ketidakjelasan pembagian tugas, atau hal lain yang membuatmu merasa pembagiannya tidak adil. Namun, aku juga tidak menganggap pendekatan ini pasti lebih baik dalam semua situasi. Karena tenggat kita tinggal 48 jam, aku akan menjaga agar obrolan awal tetap singkat dan mengarah pada solusi konkret. Setelah memahami masalahnya, kita bisa menyepakati pembagian tugas dan batas waktu yang realistis bagi kita berdua. Menurutku, keberhasilannya bisa dilihat dari apakah kita mendapatkan pembagian yang disepakati bersama, tugas selesai tepat waktu, dan komunikasi kita tetap terjaga.”\nAI002 (Dimas): “Oke, masuk akal. Aku hargai cara kamu yang mau dengar dulu dan nggak langsung menghakimi. Masalah utamaku di pembagian kemarin bukan karena aku malas atau nggak mau ngerjain, tapi karena pembagiannya nggak realistis. Bagian yang ditugaskan ke aku itu bergantung banget sama hasil pekerjaan anggota lain yang sampai sekarang belum beres, sementara alur integrasi dan batasan kerjanya sendiri belum jelas. Aku jadi tertahan dan nggak bisa jalan mandiri. Gimana rencana kamu buat menyelesaikan masalah ketergantungan tugas ini supaya aku dapat ruang kerja yang jelas dan mandiri dalam sisa waktu 48 jam?”\nU002: “Aku akan memberikan gambaran umum tugas kita terlebih dahulu, lalu membaginya menjadi beberapa bagian kecil dengan ruang lingkup dan hasil akhir yang jelas untuk masing-masing bagian. Setelah itu, kamu bisa meninjau pembagian tersebut dan mengonfirmasi bagian mana yang bisa kamu tangani secara mandiri, sesuai dengan kemampuan dan waktumu. Untuk bagian yang masih sulit atau membutuhkan bantuan, kita bisa mendiskusikan dukungan yang diperlukan atau membagi sebagian pekerjaannya dengan anggota lain. Aku juga akan memastikan setiap bagian memiliki tenggat waktu dan keterkaitan dengan bagian lainnya yang jelas, sehingga kamu tetap punya ruang untuk bekerja secara mandiri tanpa harus terus-menerus menunggu hasil pekerjaan orang lain. Mengingat waktu kita tinggal 48 jam, kita perlu menyepakati pembagian ini secepatnya dan menentukan waktu untuk mengecek progres agar jika ada kendala, kita masih punya waktu untuk menyesuaikan rencana bersama.”\nAI003 (Dimas): “Nah, strategi pecah modul dan kejelasan interface itu memang yang aku butuhin supaya nggak saling tunggu. Biar kita bisa langsung eksekusi sekarang, bagian spesifik mana yang kamu usulkan jadi tanggung jawabku, dan seperti apa batasan input-output (hasil akhir) yang kamu harapkan dari bagianku dalam 24 jam ke depan?”\nU003: “Menurutku, kamu bisa bertanggung jawab atas bagian analisis utama yang sesuai dengan pembagian tugas kita, dengan ruang lingkup yang jelas supaya kamu bisa mengerjakannya secara mandiri. Dalam 24 jam ke depan, aku berharap kamu bisa mengirimkan dokumen berisi hasil analisis, poin-poin pendukung, dan sumber yang kamu gunakan, sehingga hasilnya bisa langsung digabungkan ke tugas akhir. Kalau menurutmu terlalu berat atau pembagiannya masih terasa tidak adil, kita bisa menyesuaikan ruang lingkupnya bersama tanpa mengurangi kejelasan tanggung jawab masing-masing.”\nAI004 (Dimas): “Sip, kalau difokuskan ke analisis utama dengan batasan output dokumen poin analisis dan sumber pendukung, ini jauh lebih jelas dan bikin aku bisa kerja mandiri tanpa perlu nunggu bagian lain. Biar eksekusinya presisi, aku terima bagian ini dan siap kelarin draf pertamanya dalam 24 jam ke depan. Supaya nggak ada miscomm, bisa kita sepakati checkpoint besok jam 7 malam buat review bareng drafnya, dan kamu bisa bantu pastikan data awal yang aku butuhin sudah di-up di folder kelompok?”\nU004: “Bisa, aku setuju kita review bareng besok jam 7 malam. Semua data awal yang kamu butuhkan sudah ada di folder kelompok, jadi kamu bisa langsung mulai mengolahnya. Kalau ada data yang kurang jelas, ada informasi yang belum lengkap, atau kamu menemukan kendala saat mengerjakan drafnya, langsung kabari aku aja supaya bisa kita selesaikan secepatnya. Dengan begitu, kita bisa memastikan drafnya siap direview sesuai checkpoint yang sudah kita sepakati.”\nAI005 (Dimas): “Sip, deal! Semua data sudah ada dan batasan modulnya jelas, aku langsung mulai kerjakan sekarang. Sampai ketemu besok jam 7 malam buat review drafnya, ya.”"
   },
   {
     "objectID": "portfolio/UTS/hasil_2a_18225023.html#b.2-uji-ulang",
     "href": "portfolio/UTS/hasil_2a_18225023.html#b.2-uji-ulang",
-    "title": "hasil_2a_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2a",
     "section": "B.2 Uji Ulang",
     "text": "B.2 Uji Ulang\nSituasi: Kesepakatan awal telah dicapai. Namun saat Dimas membuka folder kelompok, ia menemukan kendala teknis baru: file data mentah dari modul anggota lain belum didefinisikan variabelnya dan formatnya berantakan, sehingga berisiko menyita waktu untuk data cleaning.\nAI006 (Dimas, Uji Ulang): “Max, aku baru buka folder kelompok buat mulai pengerjaan draf analisis. Tapi pas aku cek, file data mentah dari modul anggota lain ternyata variabelnya belum didefinisikan dan formatnya berantakan. Kalau datanya begini, aku bakal habis waktu cuma buat data cleaning dan jadi gak bisa kerja mandiri. Gimana penyesuaian rencana kita supaya checkpoint besok malam tetap terkejar?”\nU005: “Oke, aku paham kendalanya. Aku akan menghubungi anggota yang menyiapkan data untuk memperjelas definisi variabel dan merapikan formatnya. Sementara itu, kamu bisa mulai menyusun kerangka analisis berdasarkan data yang sudah bisa digunakan. Kita tetap targetkan checkpoint besok jam 7 malam, lalu evaluasi bagian yang masih terkendala. Menurutmu, rencana ini cukup realistis?”\nAI007 (Dimas): “Ini solusi yang fair. Kalau kamu yang bantu koordinasi pembersihan datanya sama anggota lain, aku nggak perlu habis waktu buat data cleaning. Sambil nunggu, aku mulai susun kerangka analisis dan struktur parameternya dulu. Bisa pastiin file data yang udah rapi di-upload sebelum jam 12 siang besok? Biar aku punya cukup waktu buat olah datanya ke dalam kerangka sebelum checkpoint jam 7 malam.”\nU006: “Bisa. Aku bertanggung jawab menghubungi dan memastikan anggota yang menyiapkan data merapikan serta mengunggah file sebelum jam 12 siang besok. Kamu fokus mengolah data dan menyusun analisis. Kalau ada kendala atau risiko keterlambatan, aku akan segera mengabari kamu agar kita bisa menyesuaikan rencana sebelum checkpoint jam 7 malam.”\nAI008 (Dimas): “Sip, makasih banyak Max! Kalau ada kepastian dan koordinasi yang jelas seperti ini, aku bisa langsung jalan. Aku mulai susun kerangka analisisnya dulu sekarang, sampai ketemu besok jam 7 malam ya.”"
   },
   {
     "objectID": "portfolio/UTS/hasil_2a_18225023.html#b.3-catatan-tahap-lain",
     "href": "portfolio/UTS/hasil_2a_18225023.html#b.3-catatan-tahap-lain",
-    "title": "hasil_2a_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2a",
     "section": "B.3 Catatan Tahap Lain",
     "text": "B.3 Catatan Tahap Lain\n\nTahap A (Identifikasi): Data nama, NIM, kelas, tanggal, modalitas, dan jenis kasus dikonfirmasi.\nTahap B (Kasus dan Tujuan): Tujuan komunikasi, dugaan awal profil ASK Dimas, dan rencana awal dicatat.\nTahap C (Simulasi Awal): Berlangsung dalam 5 giliran dialog interaktif.\nTahap D (Evaluasi Sementara): Jawaban evaluasi mahasiswa disimpan sebelum pengungkapan profil internal.\nTahap E (Uji Ulang): Berlangsung dalam 3 giliran dialog terkait kendala data mentah.\nTahap F (Refleksi & Lesson Learned): Jawaban refleksi akhir mahasiswa dicatat secara menyeluruh.\nTahap G (Konfirmasi): Mahasiswa mengonfirmasi ringkasan data dan hasil."
   },
   {
     "objectID": "portfolio/UTS/hasil_2a_18225023.html#c.1-ringkasan-profil-simulasi-dimas-k2-04",
     "href": "portfolio/UTS/hasil_2a_18225023.html#c.1-ringkasan-profil-simulasi-dimas-k2-04",
-    "title": "hasil_2a_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2a",
     "section": "C.1 Ringkasan Profil Simulasi (Dimas, K2-04)",
     "text": "C.1 Ringkasan Profil Simulasi (Dimas, K2-04)\n\nPeran: Teman dekat dalam kelompok kuliah; bagian tugas belum dikirim, merasa pembagian tugas tidak adil.\nRespons Relasional: Penghormatan pada alasan kritis, beban kerja, dan otonomi adalah pesan personal yang bermakna. Respons menjadi lebih kooperatif tanpa kehilangan skeptisisme terhadap klaim.\nPreferensi MBTI (fiktif): INTJ — logika ringkas, otonomi, kejelasan batasan teknis (interface), dan ukuran keberhasilan terukur.\nKarakter/Kultur: Penilai teknis; ko-kultur yang menghargai alasan kritis.\nHambatan A: Meragukan pembagian tugas berdasarkan kompetensi.\nHambatan K: Dependensi/ketergantungan pekerjaan antar-anggota belum jelas.\nHambatan S: Membutuhkan ruang kerja mandiri dan batasan interface yang jelas.\nStimulus Menghambat: Label kepribadian tanpa konfirmasi, janji berlebihan, pengabaian hambatan, atau pemaksaan persetujuan."
   },
   {
     "objectID": "portfolio/UTS/hasil_2a_18225023.html#c.2-status-relasional-catatan-simulator",
     "href": "portfolio/UTS/hasil_2a_18225023.html#c.2-status-relasional-catatan-simulator",
-    "title": "hasil_2a_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2a",
     "section": "C.2 Status Relasional (catatan simulator)",
     "text": "C.2 Status Relasional (catatan simulator)\n\n\n\n\n\n\n\n\nDimensi\nKategori\nBukti\n\n\n\n\nRasa Aman\nSedang → Tinggi\nAI002: “Aku hargai cara kamu yang mau dengar dulu…”; AI008: “Sip, makasih banyak Max!”\n\n\nMerasa Dipahami/Dipedulikan\nTinggi\nU001 & U005: Validasi tanpa menghakimi dan pengambilalihan koordinasi data.\n\n\nKepercayaan\nSedang → Tinggi\nAI004: Menyepakati checkpoint 24 jam; AI007: Menerima pembagian ulang risiko.\n\n\nKesediaan Membuka Informasi\nTinggi\nAI002: Mengungkap ketergantungan tugas; AI006: Mengungkap kendala data mentah.\n\n\n\nKategori ini merupakan catatan simulator, bukan skala psikometri."
   },
   {
     "objectID": "portfolio/UTS/hasil_2a_18225023.html#c.3-perbandingan-evaluasi-mahasiswa-vs-profil",
     "href": "portfolio/UTS/hasil_2a_18225023.html#c.3-perbandingan-evaluasi-mahasiswa-vs-profil",
-    "title": "hasil_2a_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2a",
     "section": "C.3 Perbandingan Evaluasi Mahasiswa vs Profil",
     "text": "C.3 Perbandingan Evaluasi Mahasiswa vs Profil\n\n\n\n\n\n\n\n\n\nDimensi\nPenilaian Mahasiswa\nProfil Internal\nCatatan\n\n\n\n\nStatus Relasional\nTerbuka dan kooperatif\nSesuai\nTerbukti dari penurunan sikap skeptis ke kesepakatan konkret.\n\n\nHambatan A\nSkeptis terhadap pendekatan & keadilan pembagian\nSesuai\nHambatan A membaik setelah alasan didengar dan otonomi dihormati.\n\n\nHambatan K\nPerlu kejelasan alur & ketergantungan tugas\nSesuai\nTeratasi dengan strategi pecah modul dan kejelasan interface.\n\n\nHambatan S\nButuh ruang kerja mandiri & batasan output\nSesuai\nTerfasilitasi lewat penetapan draf analisis utama & penanganan data mentah.\n\n\nStimulus Efektif\nSolusi konkret, pecah modul, koordinasi data\nSesuai\nDimas merespons cepat stimulus berorientasi otonomi dan batas teknis."
   },
   {
     "objectID": "portfolio/UTS/hasil_2a_18225023.html#c.4-evaluasi-sementara-mahasiswa-disimpan-sebelum-pengungkapan",
     "href": "portfolio/UTS/hasil_2a_18225023.html#c.4-evaluasi-sementara-mahasiswa-disimpan-sebelum-pengungkapan",
-    "title": "hasil_2a_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2a",
     "section": "C.4 Evaluasi Sementara Mahasiswa (disimpan sebelum pengungkapan)",
     "text": "C.4 Evaluasi Sementara Mahasiswa (disimpan sebelum pengungkapan)\n\nPerubahan ASK: Attitude membaik dari skeptis menjadi bersedia bekerja sama; Knowledge meningkat pada kejelasan modul kerja; Skill terlihat dari pengusulan checkpoint.\nRevisi Dugaan & SWOT: Dugaan awal kesibukan luar belum terkonfirmasi; kebutuhan utama Dimas adalah otonomi dan kejelasan interface.\nStatus Relasional: Rasa aman dan keterbukaan Dimas tinggi dalam menyampaikan kebutuhan teknis tanpa bersikap defensif."
   },
   {
     "objectID": "portfolio/UTS/hasil_2a_18225023.html#c.5-penilaian-enam-dimensi-usulan-ai-untuk-moderasi-dosen",
     "href": "portfolio/UTS/hasil_2a_18225023.html#c.5-penilaian-enam-dimensi-usulan-ai-untuk-moderasi-dosen",
-    "title": "hasil_2a_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2a",
     "section": "C.5 Penilaian Enam Dimensi (Usulan AI untuk Moderasi Dosen)",
     "text": "C.5 Penilaian Enam Dimensi (Usulan AI untuk Moderasi Dosen)\nSkala 1–4. Bobot sama. Ini usulan AI, bukan nilai final; moderasi dosen diperlukan.\n\nDimensi 1 — Tujuan/Konteks\n\nSkor: 4\nID Giliran: U001, U003, U006\nKutipan: U001 “keberhasilannya bisa dilihat dari apakah kita mendapatkan pembagian yang disepakati bersama, tugas selesai tepat waktu, dan komunikasi kita tetap terjaga.”\nAlasan: Tujuan menjaga relasi dan menyelesaikan tugas dalam 48 jam terdefinisi sangat spesifik dan konsisten sepanjang simulasi.\n\n\n\nDimensi 2 — Persepsi-Validasi Profil/Status\n\nSkor: 4\nID Giliran: U001, U002, U005\nKutipan: U001 “aku tidak langsung berasumsi bahwa kamu terlambat mengerjakan tugas karena tidak bertanggung jawab.”\nAlasan: Mahasiswa mampu membaca kebutuhan otonomi Dimas dan memvalidasi hambatan teknis tanpa menghakimi.\n\n\n\nDimensi 3 — Pemilihan/Urutan Repertoar\n\nSkor: 4\nID Giliran: U002, U003, U005\nKutipan: U002 “membalasnya menjadi beberapa bagian kecil dengan ruang lingkup dan hasil akhir yang jelas…”\nAlasan: Urutan repertoar sangat logis: mendengar → validasi → penawaran modul mandiri → kesepakatan checkpoint → mitigasi kendala baru.\n\n\n\nDimensi 4 — Eksekusi Jelas-Tulus\n\nSkor: 4\nID Giliran: U003, U006\nKutipan: U006 “Aku bertanggung jawab menghubungi dan memastikan anggota yang menyiapkan data merapikan serta mengunggah file sebelum jam 12 siang besok.”\nAlasan: Penyampaian sangat lugas, konkret, menunjukkan kepedulian nyata, serta mengambil tanggung jawab tindakan secara berimbang.\n\n\n\nDimensi 5 — Evaluasi/Adaptasi\n\nSkor: 4\nID Giliran: U005, U006\nKutipan: U005 “Aku akan menghubungi anggota yang menyiapkan data… Sementara itu, kamu bisa mulai menyusun kerangka analisis…”\nAlasan: Adaptasi sangat baik saat uji ulang; mahasiswa langsung mengalokasikan ulang beban kerja tanpa merusak tenggat utama.\n\n\n\nDimensi 6 — Refleksi/Lesson Learned\n\nSkor: 4\nID Giliran: U007, Refleksi Akhir\nKutipan: “pembagian tugas yang jelas harus disertai penanggung jawab, tenggat waktu, indikator keberhasilan, dan rencana alternatif apabila muncul kendala.”\nAlasan: Refleksi mendalam, objektif, dan mengaitkan antara stimulus relasional dengan perubahan perilaku Dimas.\n\nJumlah skor: 24 / 24 → usulan nilai: 100 (Memerlukan moderasi dosen).\nCatatan: Nilai UTS Keseluruhan belum dihitung sampai nilai makalah dan seluruh lima sesi (1, 2a, 2b, 3a, 3b) lengkap."
   },
   {
     "objectID": "portfolio/UTS/hasil_2a_18225023.html#c.6-hasil-tujuan-dan-perubahan-ask-terpisah-dari-nilai",
     "href": "portfolio/UTS/hasil_2a_18225023.html#c.6-hasil-tujuan-dan-perubahan-ask-terpisah-dari-nilai",
-    "title": "hasil_2a_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2a",
     "section": "C.6 Hasil Tujuan dan Perubahan ASK (terpisah dari nilai)",
     "text": "C.6 Hasil Tujuan dan Perubahan ASK (terpisah dari nilai)\n\nTujuan: Tercapai pada level kesepakatan simulasi — modul kerja mandiri disepakati, checkpoint jam 19.00 ditetapkan, dan mitigasi data rapi jam 12.00 disetujui.\nAttitude: Meningkat dari skeptis (“Apa bukti…”) menjadi sangat kooperatif (“Sip, makasih banyak Max!”).\nKnowledge: Meningkat dari ketidakjelasan dependensi menjadi paham batas input-output analisis utama.\nSkill: Meningkat melalui penyusunan kerangka kerja mandiri dan mekanisme review terstruktur."
   },
   {
     "objectID": "portfolio/UTS/hasil_2a_18225023.html#d.1-refleksi-mahasiswa",
     "href": "portfolio/UTS/hasil_2a_18225023.html#d.1-refleksi-mahasiswa",
-    "title": "hasil_2a_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2a",
     "section": "D.1 Refleksi Mahasiswa",
     "text": "D.1 Refleksi Mahasiswa\n\nPencapaian Tujuan & Perubahan ASK: Kesepakatan tercapai dengan pembagian tugas terukur dan mitigasi kendala data mentah. Dimas menunjukkan keterbukaan berdiskusi, kejelasan kebutuhan kerja mandiri, dan komitmen pada checkpoint.\nRefleksi Pesan Relasional: Pesan yang mengakui kendala tanpa menyalahkan serta penawaran bantuan konkret (mengambil alih koordinasi data) sangat efektif membangun kepercayaan dan rasa aman Dimas.\nLesson Learned & Tindak Lanjut: Komunikasi efektif memerlukan pemahaman atas batasan orang lain dan rencana alternatif. Tindak lanjut konkret: menghubungi anggota penyedia data untuk memastikan file rapi diunggah sebelum pukul 12.00 siang."
   },
   {
     "objectID": "portfolio/UTS/hasil_2a_18225023.html#d.2-pertanyaan-netral-wajib",
     "href": "portfolio/UTS/hasil_2a_18225023.html#d.2-pertanyaan-netral-wajib",
-    "title": "hasil_2a_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2a",
     "section": "D.2 Pertanyaan Netral Wajib",
     "text": "D.2 Pertanyaan Netral Wajib\nPesan apa yang membantu atau menghambat rasa dipercaya dan dipedulikan, dan apa bukti responsnya? - Membantu: Pengakuan bahwa keterlambatan bukan karena ketidakbertanggungjawaban (U001) → Dimas merespons dengan membuka hambatan ketergantungan tugasnya (AI002). - Membantu: Pengambilalihan tanggung jawab pembersihan data mentah (U005) → Dimas merespons dengan rasa terima kasih dan langsung menyusun kerangka analisis (AI008). - Menghambat: Asumsi berlebihan mengenai kesibukan pribadi tanpa konfirmasi (dihindari selama percakapan)."
   },
   {
     "objectID": "portfolio/UTS/hasil_2a_18225023.html#d.3-batas-inferensi",
     "href": "portfolio/UTS/hasil_2a_18225023.html#d.3-batas-inferensi",
-    "title": "hasil_2a_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2a",
     "section": "D.3 Batas Inferensi",
     "text": "D.3 Batas Inferensi\n\nParameter MBTI Dimas bersifat fiktif dan bukan alat diagnosis klinis.\nKategori rasa aman dan kepercayaan merupakan gambaran simulasi, bukan pengukuran psikometri formal.\nHasil simulasi menunjukkan komitmen dalam teks; pelaksanaan nyata di lapangan masih bergantung pada eksekusi anggota lain."
   },
   {
     "objectID": "portfolio/UTS/hasil_2a_18225023.html#d.4-status-sesi",
     "href": "portfolio/UTS/hasil_2a_18225023.html#d.4-status-sesi",
-    "title": "hasil_2a_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2a",
     "section": "D.4 Status Sesi",
     "text": "D.4 Status Sesi\n\nSesi 2a selesai dan dikonfirmasi.\nSesi berikutnya yang dapat dijalankan: Sesi 2b (Kasus 2, brief sama, dimulai baru) atau sesi lain sesuai urutan 1, 2a, 2b, 3a, 3b.\nPengunggahan file QMD akhir dilakukan secara mandiri oleh mahasiswa melalui portal resmi."
   },
   {
     "objectID": "portfolio/UTS/hasil_2a_18225023.html#bobot-dan-nilai-akhir-uts",
     "href": "portfolio/UTS/hasil_2a_18225023.html#bobot-dan-nilai-akhir-uts",
-    "title": "hasil_2a_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2a",
     "section": "Bobot dan nilai akhir UTS",
     "text": "Bobot dan nilai akhir UTS\n\n\n\nKomponen\nBobot\nNilai komponen\n\n\n\n\nMakalah pra-UTS (paper.qmd)\n10%\nNilai dosen pada skala 0–100\n\n\nSesi 1\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 2a\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 2b\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 3a\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 3b\n18%\nJumlah enam skor / 24 × 100\n\n\nTotal\n100%\n\n\n\n\nNilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b), dengan seluruh nilai komponen pada skala 0–100. Bobot ini berlaku di dalam nilai UTS.\nNilai sesi hanya dihitung jika keenam skor sah tersedia. BT berarti belum dapat ditetapkan, bukan nol; komponen yang belum tersedia atau belum dapat dinilai tidak dianggap nol dan bobotnya tidak dinormalisasi ulang. Nilai akhir ditulis Belum dihitung sampai nilai makalah dan kelima sesi tersedia.\nRata-rata sesi 2a/2b dan 3a/3b boleh ditampilkan sebagai ringkasan Kasus 2 dan 3. Kontribusi Kasus 1 adalah 18%, Kasus 2 adalah 36%, dan Kasus 3 adalah 36%; ringkasan kasus tidak dihitung lagi sebagai komponen tambahan.\nRubrik makalah belum ditetapkan dalam dokumen ini. Gunakan nilai makalah dari dosen atau rubrik makalah resmi bila tersedia; jangan menerapkan rubrik performance enam dimensi pada makalah atau mengarang skor. Semua usulan skor AI memerlukan moderasi dosen."
   },
@@ -6475,217 +6475,217 @@
   {
     "objectID": "portfolio/UTS/hasil_2b_18225023.html",
     "href": "portfolio/UTS/hasil_2b_18225023.html",
-    "title": "hasil_2b_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2b",
     "section": "",
     "text": "Nama: Maximillian Jose Andreas A\nNIM: 18225023\nKelas: K1\nTanggal: 14 Oktober 2026\nModalitas: Teks\nSesi: 2b — Kasus 2 (Persahabatan dan Profesionalitas)\nKomunikan: Elsa, ID K2-05\nNama ZIP: kasus_2b_18225023.zip\nNama laporan: hasil_2b_18225023.qmd\nVersi bank: 2.0; versi paket individual: 2.0\n\nCatatan: data di atas adalah penugasan tertulis, bukan verifikasi identitas. Sesi lain (1, 2a, 3a, 3b) belum dijalankan dan tidak digabungkan ke sesi ini. Sesi 2b dimulai baru; kepercayaan tokoh dari sesi sebelumnya tidak dibawa.\n\n\n\nTenggat tugas kelompok 48 jam lagi. Rekan dekat belum mengirim bagiannya dan merasa pembagian tidak adil. Mahasiswa mengajak percakapan untuk menjaga hubungan dan menyepakati tanggung jawab.\n\n\n\nMenyelesaikan tugas kelompok dalam waktu 48 jam dengan pembagian tanggung jawab yang adil dan disepakati bersama Elsa, serta memahami alasan Elsa merasa pembagian tugas tidak adil agar dapat menemukan solusi tanpa merusak hubungan persahabatan.\n\n\n\n\nElsa memiliki kekhawatiran yang belum tersampaikan karena peduli terhadap orang lain dan takut membebani.\nElsa belum memiliki pemahaman yang sama mengenai batas tanggung jawab dan pembagian tugas kelompok.\nElsa mampu mengerjakan tugas secara teliti, tetapi membutuhkan dukungan ketika harus menyesuaikan pembagian tanggung jawab."
   },
   {
     "objectID": "portfolio/UTS/hasil_2b_18225023.html#a.1-identitas",
     "href": "portfolio/UTS/hasil_2b_18225023.html#a.1-identitas",
-    "title": "hasil_2b_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2b",
     "section": "",
     "text": "Nama: Maximillian Jose Andreas A\nNIM: 18225023\nKelas: K1\nTanggal: 14 Oktober 2026\nModalitas: Teks\nSesi: 2b — Kasus 2 (Persahabatan dan Profesionalitas)\nKomunikan: Elsa, ID K2-05\nNama ZIP: kasus_2b_18225023.zip\nNama laporan: hasil_2b_18225023.qmd\nVersi bank: 2.0; versi paket individual: 2.0\n\nCatatan: data di atas adalah penugasan tertulis, bukan verifikasi identitas. Sesi lain (1, 2a, 3a, 3b) belum dijalankan dan tidak digabungkan ke sesi ini. Sesi 2b dimulai baru; kepercayaan tokoh dari sesi sebelumnya tidak dibawa."
   },
   {
     "objectID": "portfolio/UTS/hasil_2b_18225023.html#a.2-brief-kasus",
     "href": "portfolio/UTS/hasil_2b_18225023.html#a.2-brief-kasus",
-    "title": "hasil_2b_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2b",
     "section": "",
     "text": "Tenggat tugas kelompok 48 jam lagi. Rekan dekat belum mengirim bagiannya dan merasa pembagian tidak adil. Mahasiswa mengajak percakapan untuk menjaga hubungan dan menyepakati tanggung jawab."
   },
   {
     "objectID": "portfolio/UTS/hasil_2b_18225023.html#a.3-tujuan-mahasiswa",
     "href": "portfolio/UTS/hasil_2b_18225023.html#a.3-tujuan-mahasiswa",
-    "title": "hasil_2b_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2b",
     "section": "",
     "text": "Menyelesaikan tugas kelompok dalam waktu 48 jam dengan pembagian tanggung jawab yang adil dan disepakati bersama Elsa, serta memahami alasan Elsa merasa pembagian tugas tidak adil agar dapat menemukan solusi tanpa merusak hubungan persahabatan."
   },
   {
     "objectID": "portfolio/UTS/hasil_2b_18225023.html#a.4-dugaan-awal-mahasiswa-sebelum-simulasi",
     "href": "portfolio/UTS/hasil_2b_18225023.html#a.4-dugaan-awal-mahasiswa-sebelum-simulasi",
-    "title": "hasil_2b_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2b",
     "section": "",
     "text": "Elsa memiliki kekhawatiran yang belum tersampaikan karena peduli terhadap orang lain dan takut membebani.\nElsa belum memiliki pemahaman yang sama mengenai batas tanggung jawab dan pembagian tugas kelompok.\nElsa mampu mengerjakan tugas secara teliti, tetapi membutuhkan dukungan ketika harus menyesuaikan pembagian tanggung jawab."
   },
   {
     "objectID": "portfolio/UTS/hasil_2b_18225023.html#b.1-simulasi-awal",
     "href": "portfolio/UTS/hasil_2b_18225023.html#b.1-simulasi-awal",
-    "title": "hasil_2b_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2b",
     "section": "B.1 Simulasi Awal",
     "text": "B.1 Simulasi Awal\nAI001 (Elsa, Tahap C — pembukaan): “Saya khawatir orang lain justru kesulitan kalau kita mengubah ini.”\nU001 (Mahasiswa): “Aku ngerti kok, Elsa. Aku tahu kamu juga mikirin kenyamanan anggota lain, dan aku menghargai itu. Aku juga nggak mau perubahan ini malah bikin orang lain kesulitan. Tapi aku berharap kita bisa cari jalan tengah yang tetap memperhatikan kebutuhanmu juga. Kita cari solusinya bareng-bareng, ya, supaya bebanmu lebih seimbang tanpa membuat anggota lain kerepotan. Menurutmu, apa yang bisa kita ubah supaya semuanya tetap nyaman?”\nAI002: “Makasih ya, Max, udah mau ngedengerin dan merhatiin posisi aku. Sebenarnya yang bikin aku merasa berat itu, selama ini aku berusaha bantu merapikan dan memverifikasi data anggota lain supaya hasil kelompok kita bisa menyatu, tapi jadinya bagian utama aku sendiri malah keteteran. Aku juga sungkan buat minta tolong karena takut dikira lepas tanggung jawab atau malah bikin orang lain repot. Kalau menurut kamu, gimana caranya kita menyesuaikan atau membagi bagian verifikasi itu ke anggota lain supaya bebanku berkurang, tapi alur kerja kelompok kita tetap terjaga dan rapi?”\nU002: “Makasih udah cerita, Elsa. Menurutku, kita bisa membagi tugas verifikasi ke setiap anggota sesuai data yang mereka kerjakan. Aku akan bantu koordinasikan pembagian tugasnya malam ini, maksimal pukul 20.00, supaya masing-masing anggota tahu tanggung jawabnya. Besok pukul 10.00, setiap anggota sudah harus menyelesaikan verifikasi datanya, lalu pukul 12.00 kita gabungkan dan cek konsistensinya bersama. Dengan begitu, kamu bisa fokus menyelesaikan bagian utamamu sampai besok sore, dan kita tetap punya waktu untuk mengecek hasil akhir sebelum tenggat 48 jam ini. Aku juga akan bantu kalau ada data yang masih bermasalah. Menurutmu, jadwal ini realistis buat kamu dan anggota lain?”\nAI003: “Wah, terima kasih banyak, Max. Menurutku jadwal dan solusi yang kamu tawarkan ini realistis banget dan bikin aku lega. Kalau setiap anggota memverifikasi data mereka sendiri, bebanku beneran berkurang jauh dan aku bisa fokus penuh menyelesaikan bagian utamaku sampai besok sore. Supaya teman-teman lain nggak bingung saat verifikasi besok jam 10.00, malam ini aku siap bantu buatkan panduan atau format verifikasi singkatnya. Nanti sebelum jam 20.00 aku kirim ke kamu biar bisa dibagikan ke kelompok. Menurutmu gimana?”\nU003: “Wah, makasih banyak, Elsa! Itu bakal ngebantu banget sih. Nanti kalau panduannya udah kamu kirim sebelum jam 20.00, aku bantu terusin ke teman-teman biar besok proses verifikasinya lebih gampang. Jadi, kamu juga nggak harus ngurus semuanya sendirian dan bisa lebih fokus ke bagian tugasmu. Makasih ya, kita beresin bareng-bareng!”\nAI004: “Sama-sama, Max! Lega banget rasanya. Aku langsung bikin panduannya sekarang ya, biar jam 8 malam bisa langsung kamu kirim ke anak-anak. Makasih banyak udah mau ngertiin dan bantu koordinasi!”"
   },
   {
     "objectID": "portfolio/UTS/hasil_2b_18225023.html#b.2-uji-ulang",
     "href": "portfolio/UTS/hasil_2b_18225023.html#b.2-uji-ulang",
-    "title": "hasil_2b_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2b",
     "section": "B.2 Uji Ulang",
     "text": "B.2 Uji Ulang\nSituasi: Panduan verifikasi telah diselesaikan dan diunggah oleh Elsa. Namun saat pengecekan kelengkapan data awal, ternyata bagian data mentah Budi masih banyak yang kosong dan Budi menyampaikan tidak sempat mengerjakan verifikasinya sebelum jam 10.00 besok karena ada kuis. Elsa cemas jika ia harus mengambil alih lagi, tugas utamanya akan terbengkalai.\nAI005 (Elsa): “Max, aku udah selesai bikin panduan verifikasinya dan udah di-upload. Tapi pas aku cek kelengkapan data awal, ternyata bagian data mentahnya Budi masih banyak yang kosong dan Budi bilang nggak sempat ngerjain verifikasinya sebelum jam 10 besok karena ada kuis. Kalau bagian Budi kosong, hasil akhir kita besok jam 12 tetap bakal bolong. Aku khawatir kalau aku yang ambil alih bagian Budi lagi, tugas utamaku malah terbengkalai lagi… Gimana penyesuaian rencana kita supaya tugas Budi terpegang tanpa nambah bebanku?”\nU004: “Oke, Elsa, makasih ya udah selesaiin panduannya dan ngecek datanya juga. Aku ngerti kamu nggak mau sampai tugas utamamu keteteran lagi. Menurutku, Budi tetap bertanggung jawab atas datanya, tapi karena dia ada kuis, aku akan menghubungi dia malam ini untuk menentukan bagian mana yang bisa dia selesaikan dan kapan. Kalau dia benar-benar nggak sempat, aku akan koordinasikan pembagian verifikasi bagian Budi ke anggota lain yang masih punya kapasitas, bukan membebankannya lagi ke kamu. Kita tetap targetkan semua data siap sebelum jam 12 besok, dan aku akan cek progresnya sebelum jam 10 supaya kalau ada kendala, kita masih punya waktu buat menyesuaikan. Kamu bisa tetap fokus ke tugas utamamu, ya. Menurutmu, ada hal lain yang perlu kita antisipasi?”\nAI006: “Wah, makasih banyak ya, Max! Solusi ini bikin aku lega banget karena kamu tegas nggak ngebebanin bagian Budi ke aku lagi. Kalau kamu yang pegang koordinasi sama Budi dan mau redistribusi ke anggota lain yang bersedia, aku bisa tenang dan fokus penuh kelarin tugas utamaku malam ini. Menurutku antisipasinya udah oke banget, jadi kita nggak bakal keteteran pas jam 12 besok. Nanti kalau draf utamaku udah beres, aku langsung kabari kamu ya!”"
   },
   {
     "objectID": "portfolio/UTS/hasil_2b_18225023.html#b.3-catatan-tahap-lain",
     "href": "portfolio/UTS/hasil_2b_18225023.html#b.3-catatan-tahap-lain",
-    "title": "hasil_2b_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2b",
     "section": "B.3 Catatan Tahap Lain",
     "text": "B.3 Catatan Tahap Lain\n\nTahap A (Identifikasi): dikonfirmasi melalui teks.\nTahap B (Kasus dan Tujuan): tujuan, dugaan awal, rencana awal dicatat.\nTahap C (Simulasi awal): 3 jawaban mahasiswa.\nTahap D (Evaluasi sementara): jawaban mahasiswa disimpan sebelum pengungkapan profil.\nTahap E (Uji ulang): 1 jawaban mahasiswa.\nTahap F (Refleksi): jawaban mahasiswa dicatat.\nTahap G (Konfirmasi): mahasiswa mengonfirmasi ringkasan."
   },
   {
     "objectID": "portfolio/UTS/hasil_2b_18225023.html#c.1-ringkasan-profil-simulasi-elsa-k2-05",
     "href": "portfolio/UTS/hasil_2b_18225023.html#c.1-ringkasan-profil-simulasi-elsa-k2-05",
-    "title": "hasil_2b_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2b",
     "section": "C.1 Ringkasan Profil Simulasi (Elsa, K2-05)",
     "text": "C.1 Ringkasan Profil Simulasi (Elsa, K2-05)\n\nPeran: teman dekat dalam kelompok kuliah; bagian tugas belum dikirim, merasa pembagian tidak adil.\nRespons relasional: perhatian konkret pada kesejahteraan orang dan kesinambungan layanan menurunkan kekhawatiran; pengakuan beban + dukungan nyata meningkatkan keterbukaan.\nPreferensi MBTI (fiktif): ISFJ — contoh praktis, tempo tenang, kepastian dukungan.\nKarakter/kultur: penjaga layanan; mengutamakan kepedulian dan kesinambungan.\nHambatan A: merasa beban membantu teman tidak terlihat.\nHambatan K: batas tanggung jawab belum jelas.\nHambatan S: perlu redistribusi satu tugas.\nStimulus menghambat: label kepribadian tanpa konfirmasi, janji berlebihan, pengabaian hambatan, paksaan persetujuan."
   },
   {
     "objectID": "portfolio/UTS/hasil_2b_18225023.html#c.2-status-relasional-catatan-simulator",
     "href": "portfolio/UTS/hasil_2b_18225023.html#c.2-status-relasional-catatan-simulator",
-    "title": "hasil_2b_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2b",
     "section": "C.2 Status Relasional (catatan simulator)",
     "text": "C.2 Status Relasional (catatan simulator)\n\n\n\n\n\n\n\n\nDimensi\nKategori\nBukti\n\n\n\n\nRasa aman\nSedang → tinggi\nAI002: “Makasih ya, Max, udah mau ngedengerin…”; AI006: “Solusi ini bikin aku lega banget…”\n\n\nMerasa dipahami/dipedulikan\nTinggi\nU001 & U004: Mengakui kekhawatiran Elsa dan melindunginya dari penambahan beban\n\n\nKepercayaan\nSedang → tinggi\nAI003: Menawarkan panduan verifikasi; AI006: Berfokus penuh pada tugas utamanya\n\n\nKesediaan membuka informasi\nTinggi\nAI002: Mengungkap rasa sungkan dan beban verifikasi; AI005: Melaporkan data Budi yang kosong\n\n\n\nKategori ini catatan simulator, bukan skala psikometri."
   },
   {
     "objectID": "portfolio/UTS/hasil_2b_18225023.html#c.3-perbandingan-evaluasi-mahasiswa-vs-profil",
     "href": "portfolio/UTS/hasil_2b_18225023.html#c.3-perbandingan-evaluasi-mahasiswa-vs-profil",
-    "title": "hasil_2b_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2b",
     "section": "C.3 Perbandingan Evaluasi Mahasiswa vs Profil",
     "text": "C.3 Perbandingan Evaluasi Mahasiswa vs Profil\n\n\n\n\n\n\n\n\n\nDimensi\nPenilaian Mahasiswa\nProfil Internal\nCatatan\n\n\n\n\nStatus relasional\nSangat terbuka dan kooperatif\nSesuai\nTerbukti dari AI002–AI006\n\n\nA\nKhawatir membebani orang lain & beban tak terlihat\nSesuai\nHambatan A membaik setelah empati diakui dan diapresiasi\n\n\nK\nBatas tanggung jawab verifikasi belum jelas\nSesuai\nTeratasi dengan penetapan jadwal dan kriteria verifikasi per anggota\n\n\nS\nPerlu redistribusi beban verifikasi data\nSesuai\nTerpenuhi dengan redistribusi tugas verifikasi dan penanganan kasus Budi\n\n\nStimulus\nEmpati relasional, redistribusi konkret, kepastian batas\nSesuai\nElsa merespons positif perlindungan terhadap ruang kerja utamanya"
   },
   {
     "objectID": "portfolio/UTS/hasil_2b_18225023.html#c.4-evaluasi-sementara-mahasiswa-disimpan-sebelum-pengungkapan",
     "href": "portfolio/UTS/hasil_2b_18225023.html#c.4-evaluasi-sementara-mahasiswa-disimpan-sebelum-pengungkapan",
-    "title": "hasil_2b_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2b",
     "section": "C.4 Evaluasi Sementara Mahasiswa (disimpan sebelum pengungkapan)",
     "text": "C.4 Evaluasi Sementara Mahasiswa (disimpan sebelum pengungkapan)\n\nStatus relasional: rasa aman dan keterbukaan Elsa tinggi setelah perasaannya divalidasi tanpa disalahkan.\nASK: Attitude membaik dari cemas menjadi sangat terbuka; Knowledge bertambah pada pembagian alur verifikasi; Skill terlihat dari inisiatif membuat panduan.\nDugaan awal terbukti: kekhawatiran Elsa terhadap kenyamanan anggota lain valid, dan kebutuhan utamanya adalah kepastian batas tanggung jawab serta tidak memikul verifikasi anggota lain sendirian.\nStimulus efektif: pengakuan kontribusi, penawaran pembagian tugas yang jelas, dan perlindungan dari beban tambahan."
   },
   {
     "objectID": "portfolio/UTS/hasil_2b_18225023.html#c.5-penilaian-enam-dimensi-usulan-ai-untuk-moderasi-dosen",
     "href": "portfolio/UTS/hasil_2b_18225023.html#c.5-penilaian-enam-dimensi-usulan-ai-untuk-moderasi-dosen",
-    "title": "hasil_2b_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2b",
     "section": "C.5 Penilaian Enam Dimensi (Usulan AI Untuk Moderasi Dosen)",
     "text": "C.5 Penilaian Enam Dimensi (Usulan AI Untuk Moderasi Dosen)\nSkala 1–4. Bobot sama. Ini usulan AI, bukan nilai final; moderasi dosen diperlukan.\n\nDimensi 1 — Tujuan/Konteks\n\nSkor: 4\nID giliran: U001, U002, U004\nKutipan: U001 “supaya bebanmu lebih seimbang tanpa membuat anggota lain kerepotan.”\nAlasan: tujuan menjaga hubungan persahabatan dan menyelesaikan tugas 48 jam dirumuskan sangat jelas dan konsisten.\n\n\n\nDimensi 2 — Persepsi-Validasi Profil/Status\n\nSkor: 4\nID giliran: U001, U002, U004\nKutipan: U001 “Aku tahu kamu juga mikirin kenyamanan anggota lain, dan aku menghargai itu.”\nAlasan: mahasiswa memvalidasi karakter Elsa sebagai penjaga layanan dan mengidentifikasi hambatan utamanya secara tepat.\n\n\n\nDimensi 3 — Pemilihan/Urutan Repertoar\n\nSkor: 4\nID giliran: U001, U002, U003\nKutipan: U002 “kita bisa membagi tugas verifikasi ke setiap anggota sesuai data yang mereka kerjakan.”\nAlasan: urutan komunikasi sangat terstruktur: empati awal → penggalian kendala → penawaran redistribusi jam per jam → tindak lanjut uji ulang.\n\n\n\nDimensi 4 — Eksekusi Jelas-Tulus\n\nSkor: 4\nID giliran: U002, U004\nKutipan: U004 “aku akan koordinasikan pembagian verifikasi bagian Budi ke anggota lain yang masih punya kapasitas, bukan membebankannya lagi ke kamu.”\nAlasan: eksekusi pesan lugas, penuh empati tulus, dan memberikan kepastian kepemimpinan yang nyata bagi Elsa.\n\n\n\nDimensi 5 — Evaluasi/Adaptasi\n\nSkor: 4\nID giliran: U004\nKutipan: U004 “Budi tetap bertanggung jawab atas datanya, tapi karena dia ada kuis, aku akan menghubungi dia malam ini…”\nAlasan: adaptasi cepat saat kendala Budi muncul tanpa mengorbankan Elsa maupun jadwal kelompok.\n\n\n\nDimensi 6 — Refleksi/Lesson Learned\n\nSkor: 4\nID giliran: Refleksi Akhir\nKutipan: “komunikasi yang efektif bukan hanya tentang menemukan solusi, tetapi juga memastikan tanggung jawab dibagi secara jelas dan tidak membebani orang yang sama…”\nAlasan: refleksi sangat komprehensif, menghubungkan indikator perilaku Elsa dengan tindakan komunikasi mahasiswa.\n\nJumlah skor: 24 / 24 → usulan nilai: 100 (hanya bila keenam dimensi lengkap; ini usulan AI untuk moderasi dosen).\nCatatan: Nilai rata-rata Kasus 2 (Sesi 2a + Sesi 2b) = (100 + 100) / 2 = 100,00. Nilai UTS Keseluruhan ditulis Belum dihitung sampai nilai makalah dan kelima sesi lengkap."
   },
   {
     "objectID": "portfolio/UTS/hasil_2b_18225023.html#c.6-hasil-tujuan-dan-perubahan-ask-terpisah-dari-nilai",
     "href": "portfolio/UTS/hasil_2b_18225023.html#c.6-hasil-tujuan-dan-perubahan-ask-terpisah-dari-nilai",
-    "title": "hasil_2b_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2b",
     "section": "C.6 Hasil Tujuan dan Perubahan ASK (terpisah dari nilai)",
     "text": "C.6 Hasil Tujuan dan Perubahan ASK (terpisah dari nilai)\n\nTujuan: tercapai sebagian besar — tugas utama Elsa terlindungi, jadwal verifikasi terstruktur, dan kendala Budi ditangani.\nA: bergerak dari cemas membebani (“Saya khawatir…”) menjadi tenang dan lega (“Lega banget rasanya…”).\nK: sebagian — paham batas tanggung jawab verifikasi individual dan alur penanganan darurat.\nS: sebagian — mampu menyusun panduan verifikasi terstandar untuk anggota kelompok."
   },
   {
     "objectID": "portfolio/UTS/hasil_2b_18225023.html#d.1-refleksi-mahasiswa",
     "href": "portfolio/UTS/hasil_2b_18225023.html#d.1-refleksi-mahasiswa",
-    "title": "hasil_2b_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2b",
     "section": "D.1 Refleksi Mahasiswa",
     "text": "D.1 Refleksi Mahasiswa\n\nPencapaian Tujuan & Perubahan ASK: Tujuan komunikasi tercapai pada tahap perencanaan melalui pembagian tanggung jawab terstruktur. Elsa terlindungi dari penumpukan beban, Budi tetap memiliki jalur penyelesaian, dan mahasiswa mengendalikan alur koordinasi.\nRefleksi Pesan Relasional: Pesan pengakuan atas kontribusi Elsa dan penegasan bahwa ia tidak perlu mengambil alih tugas Budi terbukti meningkatkan rasa aman dan keterbukaan Elsa.\nLesson Learned & Tindak Lanjut: Komunikasi efektif memerlukan redistribusi tanggung jawab yang adil dan berkelanjutan. Tindak lanjut: menghubungi Budi malam ini, memastikan kelengkapan data mentah, dan mengawal alur verifikasi sebelum pukul 10.00 besok."
   },
   {
     "objectID": "portfolio/UTS/hasil_2b_18225023.html#d.2-pertanyaan-netral-wajib",
     "href": "portfolio/UTS/hasil_2b_18225023.html#d.2-pertanyaan-netral-wajib",
-    "title": "hasil_2b_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2b",
     "section": "D.2 Pertanyaan Netral Wajib",
     "text": "D.2 Pertanyaan Netral Wajib\nPesan apa yang membantu atau menghambat rasa dipercaya dan dipedulikan, dan apa bukti responsnya? - Membantu: Pengakuan atas kekhawatiran Elsa terhadap kenyamanan anggota lain (U001) → Elsa membuka masalah sebenarnya mengenai beban verifikasi yang menumpuk (AI002). - Membantu: Ketegasan mahasiswa untuk tidak membebankan tugas Budi kepada Elsa (U004) → Elsa menyatakan rasa lega dan bisa fokus penuh pada tugas utamanya (AI006). - Menghambat: Pemaksaan atau pengabaian kekhawatiran Elsa (dihindari selama percakapan)."
   },
   {
     "objectID": "portfolio/UTS/hasil_2b_18225023.html#d.3-batas-inferensi",
     "href": "portfolio/UTS/hasil_2b_18225023.html#d.3-batas-inferensi",
-    "title": "hasil_2b_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2b",
     "section": "D.3 Batas Inferensi",
     "text": "D.3 Batas Inferensi\n\nProfil MBTI Elsa adalah fiktif dan bukan diagnosis.\nKategori rasa aman/kepercayaan adalah catatan simulator, bukan psikometri.\nHasil simulasi mencatat komitmen berbasis teks; pelaksanaan sesungguhnya di lapangan masih perlu dibuktikan pada eksekusi tugas."
   },
   {
     "objectID": "portfolio/UTS/hasil_2b_18225023.html#d.4-status-sesi",
     "href": "portfolio/UTS/hasil_2b_18225023.html#d.4-status-sesi",
-    "title": "hasil_2b_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2b",
     "section": "D.4 Status Sesi",
     "text": "D.4 Status Sesi\n\nSesi 2b selesai dan dikonfirmasi.\nSesi berikutnya yang ditawarkan sesuai urutan 1, 2a, 2b, 3a, 3b adalah Sesi 3a (Kasus 3 — Menawarkan Solusi TI dan AI).\nLima QMD diunggah mahasiswa melalui portal; AI tidak mengklaim mengirim."
   },
   {
     "objectID": "portfolio/UTS/hasil_2b_18225023.html#bobot-dan-nilai-akhir-uts",
     "href": "portfolio/UTS/hasil_2b_18225023.html#bobot-dan-nilai-akhir-uts",
-    "title": "hasil_2b_18225023",
+    "title": "Laporan UTS KIPP - Sesi 2b",
     "section": "Bobot dan nilai akhir UTS",
     "text": "Bobot dan nilai akhir UTS\n\n\n\nKomponen\nBobot\nNilai komponen\n\n\n\n\nMakalah pra-UTS (paper.qmd)\n10%\nNilai dosen pada skala 0–100\n\n\nSesi 1\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 2a\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 2b\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 3a\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 3b\n18%\nJumlah enam skor / 24 × 100\n\n\nTotal\n100%\n\n\n\n\nNilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b), dengan seluruh nilai komponen pada skala 0–100. Bobot ini berlaku di dalam nilai UTS.\nNilai sesi hanya dihitung jika keenam skor sah tersedia. BT berarti belum dapat ditetapkan, bukan nol; komponen yang belum tersedia atau belum dapat dinilai tidak dianggap nol dan bobotnya tidak dinormalisasi ulang. Nilai akhir ditulis Belum dihitung sampai nilai makalah dan kelima sesi tersedia.\nRata-rata sesi 2a/2b dan 3a/3b boleh ditampilkan sebagai ringkasan Kasus 2 dan 3. Kontribusi Kasus 1 adalah 18%, Kasus 2 adalah 36%, dan Kasus 3 adalah 36%; ringkasan kasus tidak dihitung lagi sebagai komponen tambahan.\nRubrik makalah belum ditetapkan dalam dokumen ini. Gunakan nilai makalah dari dosen atau rubrik makalah resmi bila tersedia; jangan menerapkan rubrik performance enam dimensi pada makalah atau mengarang skor. Semua usulan skor AI memerlukan moderasi dosen."
   },
   {
     "objectID": "portfolio/UTS/hasil_3b_18225023.html",
     "href": "portfolio/UTS/hasil_3b_18225023.html",
-    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "title": "Laporan UTS KIPP - Sesi 3b",
     "section": "",
     "text": "Elemen\nKeterangan\n\n\n\n\nNama mahasiswa\nMaximillian Jose Andreas A\n\n\nNIM\n18225023\n\n\nKelas dan tanggal\nKelas K1; 15 Oktober 2026\n\n\nNomor/judul kasus\nSesi 3b; Kasus 3 (Menawarkan Solusi TI dan AI)\n\n\nNama dan ID target\nCyntia (K3-03)\n\n\nVersi bank/aturan penugasan\nVersi bank 2.0; versi paket individual 2.0; penugasan dalam PENUGASAN.md\n\n\nModalitas\nTeks\n\n\nKasus nyata/fiktif\nFiktif (Simulasi berbasis bank profil KIPP)\n\n\nKelengkapan transkrip\nLengkap (Sejak identifikasi, perencanaan, simulasi awal, evaluasi sementara, uji ulang, refleksi akhir, hingga konfirmasi)"
   },
   {
     "objectID": "portfolio/UTS/hasil_3b_18225023.html#kasus-dan-tujuan-tindakan",
     "href": "portfolio/UTS/hasil_3b_18225023.html#kasus-dan-tujuan-tindakan",
-    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "title": "Laporan UTS KIPP - Sesi 3b",
     "section": "Kasus dan tujuan tindakan",
     "text": "Kasus dan tujuan tindakan\n\nBrief kasus: Cyntia (K3-03), seorang pengelola usaha, menghadapi penumpukan pesan pelanggan dan pesanan yang tercecer akibat keterbatasan tenaga kerja. Ia merupakan tipe komunikator yang visioner, antusias, dan terbuka terhadap inovasi, namun prioritasnya mudah berubah-ubah serta membutuhkan kejelasan lingkup pilot project dan penanggung jawab teknis agar eksekusinya tetap konsisten.\nTujuan tindakan mahasiswa: Menggali kebutuhan operasional Cyntia, mengarahkan antusiasmenya agar tetap berfokus pada masalah prioritas, dan menyepakati skema uji coba (pilot project) pencatatan pesanan terpusat dengan penanggung jawab serta durasi yang jelas.\nIndikator keberhasilan: Terciptanya kesepakatan uji coba pilot project pencatatan pesanan terpusat selama 3 bulan, pembatasan lingkup agar tidak melebar ke fitur lain (seperti stok) sebelum evaluasi, penunjukan penanggung jawab teknis dan penghubung tim, serta jadwal evaluasi berkala berbasis indikator berkurangnya pesanan tercecer."
   },
   {
     "objectID": "portfolio/UTS/hasil_3b_18225023.html#profil-awal-komunikator",
     "href": "portfolio/UTS/hasil_3b_18225023.html#profil-awal-komunikator",
-    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "title": "Laporan UTS KIPP - Sesi 3b",
     "section": "Profil awal komunikator",
     "text": "Profil awal komunikator\n\n\n\n\n\n\n\n\n\nUnsur\nLaporan/dugaan awal\nBukti\nTingkat kepastian\n\n\n\n\nSWOT subjektif\nPeluang: Digitalisasi pencatatan pesanan terpusat untuk mengurangi pesanan tercecer; Ancaman: Perubahan prioritas dan kesibukan Cyntia yang dapat membuyarkan fokus; Mampu: Menyusun batasan lingkup pilot project, pendampingan teknis, dan penetapan prioritas; Belum mampu: Menguji coba sistem secara teknis langsung di lapangan.\nU001, U004, U007\nSementara\n\n\nAttitude\nVisioner, ramah, kolaboratif, serta berkomitmen mendampingi proses transisi tanpa membebani usaha Cyntia.\nU001, U005\nTinggi\n\n\nKnowledge\nMemahami manajemen operasional usaha, pentingnya pembatasan lingkup (scope control), penutupan celah pesanan tercecer, dan mitigasi distraksi proyek.\nU003, U004, U007\nTinggi\n\n\nSkill\nMampu mengarahkan antusiasme klien yang berlebih, memvalidasi kesibukan, membatasi lingkup kerja (pilot scope), dan mengelola komitmen relasional secara konsisten.\nU002, U004, U007\nTerbukti saat interaksi\n\n\nPreferensi/MBTI jika dilaporkan\nTidak dilaporkan/tidak didiagnosis mandiri secara formal.\n—\nHipotesis kerja\n\n\nKarakter, peran, kultur/ko-kultur\nPeran sebagai konsultan TI/AI yang suportif, tegas dalam menjaga prioritas, dan menghargai ritme kerja pengusaha yang dinamis.\nU001, U005, U007\nTinggi"
   },
   {
     "objectID": "portfolio/UTS/hasil_3b_18225023.html#dugaan-awal-profil-target-dan-rencana",
     "href": "portfolio/UTS/hasil_3b_18225023.html#dugaan-awal-profil-target-dan-rencana",
-    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "title": "Laporan UTS KIPP - Sesi 3b",
     "section": "Dugaan awal profil target dan rencana",
     "text": "Dugaan awal profil target dan rencana\n\n\n\n\n\n\n\n\n\n\nTAIDA\nStatus awal/target\nEdukasi A/K/S\nRepertoar yang direncanakan\nBukti yang diharapkan\n\n\n\n\nTarget\nKesepakatan uji coba terbatas dengan ruang lingkup, durasi, penanggung jawab, dan indikator keberhasilan yang jelas.\nEdukasi A (menjaga antusiasme tetap fokus pada prioritas)\nMembuka obrolan ramah, mengakui kesibukan, dan tidak memaksakan agenda.\nCyntia merasa dipahami dan bersedia mendiskusikan masalah utama.\n\n\nAttention\nCyntia antusias terhadap inovasi namun pikirannya terbagi-bagi oleh banyak urusan operasional.\nEdukasi K (pemilihan masalah krusial)\nMenanyakan masalah operasional mana yang paling membakar waktu.\nCyntia mengungkapkan penumpukan pesan dan pesanan tercecer.\n\n\nInterest\nBerminat pada inovasi tetapi takut lingkup proyek terlalu besar dan menyita waktu.\nEdukasi K & S (pembatasan lingkup pilot project)\nMenawarkan pilot project sederhana berfokus pada pencatatan pesanan terpusat.\nCyntia menyambut baik ide pencatatan terpusat dan menanyakan penanggung jawab.\n\n\nDesire\nMembutuhkan kejelasan penanggung jawab teknis dan durasi agar tidak terbengkalai.\nEdukasi S (penunjukan penanggung jawab & durasi)\nMenyebutkan pendampingan langsung selama 3 bulan dan jadwal evaluasi rutin.\nCyntia menyetujui pilot project dan merasa tenang.\n\n\nAction\nTergiur menambah fitur stok saat bazar UMKM pada tahap uji ulang.\nEdukasi S & A (menjaga batasan lingkup)\nMenyarankan agar bazar fokus pada observasi dan sistem stok ditunda sampai evaluasi pilot.\nCyntia menyadari risiko dan menyepakati pembatasan lingkup."
   },
   {
     "objectID": "portfolio/UTS/hasil_3b_18225023.html#hasil-tujuan-dan-perubahan-swotask",
     "href": "portfolio/UTS/hasil_3b_18225023.html#hasil-tujuan-dan-perubahan-swotask",
-    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "title": "Laporan UTS KIPP - Sesi 3b",
     "section": "Hasil tujuan dan perubahan SWOT/ASK",
     "text": "Hasil tujuan dan perubahan SWOT/ASK\nTujuan percakapan tercapai: Kesepakatan pilot project pencatatan pesanan terpusat selama 3 bulan disetujui Cyntia dengan pembatasan lingkup yang jelas, penunjukan penanggung jawab teknis, dan kesepakatan tidak menambah fitur stok saat bazar UMKM.\n\n\n\n\n\n\n\n\n\n\nUnsur\nAwal\nAkhir\nBukti giliran\nJenis bukti dan batas\n\n\n\n\nKesimpulan SWOT\nMerasa mampu berinovasi namun khawatir prioritas berubah dan menyita waktu.\nMelihat peluang pilot project terfokus, merasa terarah dengan batasan lingkup dan penanggung jawab teknis.\nAI002 vs AI005, AI007\nPerubahan status simulasi tokoh Cyntia berdasarkan komitmen pembatasan lingkup proyek.\n\n\nAttitude\nAntusias terhadap inovasi tetapi prioritas mudah berpindah-pindah.\nLebih terfokus, bijak membatasi keinginan berlebih, dan berkomitmen pada skema awal.\nAI002, AI005, AI007\nPernyataan eksplisit Cyntia (“lingkupnya jadi terasa realistis”, “langkah konkret yang sangat menenangkan”).\n\n\nKnowledge\nMengerti gambaran besar tetapi belum fokus memilih satu masalah krusial.\nMemahami pentingnya pencatatan pesanan terpusat dan bahaya memperluas lingkup sebelum evaluasi.\nAI003, AI004, AI007\nPemahaman operasional terkonfirmasi dari persetujuan penundaan fitur stok.\n\n\nSkill\nKreatif namun tindak lanjut belum konsisten; butuh pendampingan.\nKesiapan menunjuk satu staf penghubung dan menjalankan alur pilot secara terstruktur.\nAI005, AI007\nKesiapan simulasi tokoh; penerapan teknis nyata oleh tim di luar sesi menunggu pelaksanaan pilot."
   },
   {
     "objectID": "portfolio/UTS/hasil_3b_18225023.html#evaluasi-stimulusrespons-dan-diagnosis-profil",
     "href": "portfolio/UTS/hasil_3b_18225023.html#evaluasi-stimulusrespons-dan-diagnosis-profil",
-    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "title": "Laporan UTS KIPP - Sesi 3b",
     "section": "Evaluasi stimulus–respons dan diagnosis profil",
     "text": "Evaluasi stimulus–respons dan diagnosis profil\n\n\n\n\n\n\n\n\n\n\n\nEpisode/ID\nEstimasi status dan bukti\nStimulus mahasiswa\nRespons\nPerubahan ASK/SWOT\nAdaptasi\n\n\n\n\nE1 (U002–AI002)\nCyntia antusias tetapi sibuk dan bingung memilih prioritas (Attitude/Knowledge).\nMemvalidasi kesibukannya, menawarkan fleksibilitas waktu, dan menanyakan prioritas utama.\nMengaku antusias, membeberkan masalah promosi, stok, dan tumpukan pesan.\nAttitude sangat terbuka; Knowledge mulai memetakan opsi.\nMahasiswa sempat mengusulkan stok, namun Cyntia meminta lingkup yang lebih kecil.\n\n\nE2 (U004–AI004)\nCyntia ingin fokus pada pesanan tercecer dengan pilot project kecil (Knowledge/Skill).\nMenyetujui pilot project pencatatan terpusat dan formulir pemesanan digital.\nMerasa pas dan menanyakan penanggung jawab teknis serta durasi pilot.\nKnowledge terkonfirmasi; Skill butuh kejelasan pendamping.\nMahasiswa langsung menawarkan diri sebagai penanggung jawab selama 3 bulan.\n\n\nE3 (U005–AI005)\nCyntia butuh kepastian pendampingan agar proyek tidak terbengkalai (Skill/Action).\nBerkomitmen menjadi penanggung jawab langsung selama 3 bulan dengan evaluasi rutin.\nSangat setuju dan merasa skema realistis serta tidak membingungkan.\nAction tercapai; S/kesiapan terkonfirmasi.\nMahasiswa masuk ke evaluasi sementara.\n\n\nE4 / Uji Ulang (U007–AI007)\nKendala baru: Cyntia tergiur tambah fitur stok saat bazar UMKM (Attitude/Skill).\nMenyarankan tetap fokus pada pencatatan pesanan, menunjuk 1 staf penghubung, dan menjadikan bazar ajang observasi.\nSangat setuju, merasa tersadar, dan makin mantap menjalankan pilot project.\nAttitude terkendali; Skill terproteksi dari scope creep.\nAdaptasi sangat efektif mengendalikan antusiasme berlebih klien visioner."
   },
   {
     "objectID": "portfolio/UTS/hasil_3b_18225023.html#pengaruh-pesan-personal-dan-kualitas-relasi",
     "href": "portfolio/UTS/hasil_3b_18225023.html#pengaruh-pesan-personal-dan-kualitas-relasi",
-    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "title": "Laporan UTS KIPP - Sesi 3b",
     "section": "Pengaruh pesan personal dan kualitas relasi",
     "text": "Pengaruh pesan personal dan kualitas relasi\n\n\n\n\n\n\n\n\n\n\nEpisode/ID\nPesan personal/kepedulian\nRespons yang teramati\nRasa aman, kepercayaan, keterbukaan\nDampak ASK/SWOT dan batas inferensi\n\n\n\n\nU002\n“…kami memahami kalau minggu ini jadwal Kakak sedang padat. Kami sebagai konsultan akan menyesuaikan waktu…”\n“Terima kasih banyak ya sudah paham dengan kesibukan saya.”\nAwal: Sedang → Akhir: Tinggi\nPengakuan terhadap beban kerja Cyntia secara langsung menurunkan defensivitas dan membangun empati.\n\n\nU005\n“Saya sendiri akan menjadi penanggung jawab teknis sekaligus mendampingi proses uji coba selama kurang lebih tiga bulan…”\n“Komitmen kamu untuk turun langsung… ini pas banget, Max!”\nKepercayaan: Tinggi, Keterbukaan: Tinggi\nMenunjukkan dukungan konkret dan tanggung jawab nyata, menjawab hambatan keterbatasan waktu Cyntia.\n\n\nU007\n“…agar uji coba kita tidak kehilangan fokus, sebaiknya kita tetap memprioritaskan pencatatan pesanan terpusat dahulu…”\n“Keputusan kamu untuk tetap menjaga fokus itu sangat bijak, Max!”\nKepercayaan: Sangat Tinggi\nKetegangan suportif (menjaga batasan) membangun rasa hormat dan kepemimpinan konsultan."
   },
   {
     "objectID": "portfolio/UTS/hasil_3b_18225023.html#uji-ulang-dan-pembelajaran",
     "href": "portfolio/UTS/hasil_3b_18225023.html#uji-ulang-dan-pembelajaran",
-    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "title": "Laporan UTS KIPP - Sesi 3b",
     "section": "Uji ulang dan pembelajaran",
     "text": "Uji ulang dan pembelajaran\nPada tahap uji ulang, Cyntia mendapatkan kesempatan bazar UMKM dan tergiur menambahkan fitur pencatatan stok yang dapat mengganggu pilot project. Mahasiswa merespons dengan: 1. Memvalidasi bahwa peluang bazar sangat menarik (positive reinforcement). 2. Bersikap tegas menjaga batasan lingkup (scope control) agar tim Cyntia tidak kewalahan. 3. Memberikan solusi praktis (menunjuk 1 staf penghubung dan menjadikan bazar sebagai ajang observasi kebutuhan).\nUji ulang membuktikan kemampuan mahasiswa mengelola tipe klien ENFP/visioner yang berpotensi scope creep, dengan mengarahkan antusiasme tersebut ke jalur eksekusi yang realistis."
   },
   {
     "objectID": "portfolio/UTS/hasil_3b_18225023.html#penilaian-enam-dimensi",
     "href": "portfolio/UTS/hasil_3b_18225023.html#penilaian-enam-dimensi",
-    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "title": "Laporan UTS KIPP - Sesi 3b",
     "section": "Penilaian enam dimensi",
     "text": "Penilaian enam dimensi\n\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4/BT\nID dan kutipan bukti\nAlasan\n\n\n\n\nTujuan dan konteks\n4\nU005, U007, AI005\nMahasiswa berhasil memimpin diskusi menuju tujuan konkret: pilot project 3 bulan dengan lingkup terfokus dan penanggung jawab terdefinisi.\n\n\nPersepsi dan validasi profil/status\n4\nU002, U004, U007\nMahasiswa secara jitu membaca dinamika Cyntia (antusias tapi prioritas mudah terpecah) dan mengendalikannya dengan baik.\n\n\nPemilihan dan urutan repertoar\n4\nU001–U007\nUrutan komunikasi sangat terstruktur: fleksibilitas awal → penentuan masalah krusial → penyusunan lingkup pilot → penegasan batasan saat uji ulang.\n\n\nEksekusi jelas, peduli dan konsisten\n4\nU002, U005, U007\nPenyampaian ramah, menghargai waktu klien, serta menunjukkan komitmen pendampingan teknis secara konsisten.\n\n\nEvaluasi dan adaptasi\n4\nU006, U007, AI007\nEvaluasi sementara dilakukan secara cermat dan adaptasi saat uji ulang berhasil menyelamatkan proyek dari risiko scope creep.\n\n\nRefleksi dan lesson learned\n4\nU008\nRefleksi disusun secara matang, mencakup dinamika relasional, efektivitas stimulus, serta pelajaran menangani klien visioner.\n\n\n\nNilai Usulan AI = (24 / 24) × 100 = 100 (Memerlukan moderasi dosen; hasil tujuan terpisah dari nilai proses)."
   },
   {
     "objectID": "portfolio/UTS/hasil_3b_18225023.html#refleksi-dan-lesson-learned-mahasiswa",
     "href": "portfolio/UTS/hasil_3b_18225023.html#refleksi-dan-lesson-learned-mahasiswa",
-    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "title": "Laporan UTS KIPP - Sesi 3b",
     "section": "Refleksi dan lesson learned mahasiswa",
     "text": "Refleksi dan lesson learned mahasiswa\n\nKoreksi Dugaan & Persepsi: Klien yang antusias dan visioner tidak selalu membutuhkan ide-ide baru yang semakin besar. Sebaliknya, mereka sangat membutuhkan konsultan yang mampu membatasi lingkup (scope boundary) dan menjaga fokus pada satu prioritas utama.\nEfektivitas Stimulus: Stimulus paling efektif adalah sikap empati pada kesibukan awal, komitmen penanggung jawab teknis langsung, serta saran bijak untuk tidak memperluas lingkup proyek di tengah jalan.\nPelajaran untuk Praktik Komunikasi: Dalam menawarkan solusi TI/AI kepada pengusaha yang dinamis, keberhasilan komunikasi ditentukan oleh kemampuan menyederhanakan masalah, menetapkan indikator terukur, dan menyediakan mitigasi distraksi operasional."
   },
   {
     "objectID": "portfolio/UTS/hasil_3b_18225023.html#tindak-lanjut-dan-batas-bukti",
     "href": "portfolio/UTS/hasil_3b_18225023.html#tindak-lanjut-dan-batas-bukti",
-    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "title": "Laporan UTS KIPP - Sesi 3b",
     "section": "Tindak lanjut dan batas bukti",
     "text": "Tindak lanjut dan batas bukti\n\nRencana Tindak Lanjut:\n\nMenyiapkan alur formulir digital dan pencatatan pesanan terpusat untuk pilot project.\nMelakukan koordinasi awal dengan 1 staf penghubung yang ditunjuk Cyntia.\nMemulai pilot project selama 3 bulan dengan pendampingan teknis langsung.\nMemanfaatkan bazar UMKM minggu depan hanya sebagai sarana observasi alur pesanan tanpa mengubah sistem yang disepakati.\nEvaluasi berkala setiap bulan berbasis indikator penurunan pesanan tercecer.\n\nBatas Bukti:\n\nInteraksi dilaksanakan dalam simulasi berbasis teks, sehingga aspek non-verbal seperti intonasi suara dan ekspresi wajah tidak terekam.\nKesediaan Cyntia merupakan representasi komitmen simulasi; adopsi nyata di lapangan masih bergantung pada eksekusi teknis dan konsistensi tim saat pilot project berjalan."
   },
   {
     "objectID": "portfolio/UTS/hasil_3b_18225023.html#bobot-dan-nilai-akhir-uts",
     "href": "portfolio/UTS/hasil_3b_18225023.html#bobot-dan-nilai-akhir-uts",
-    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
+    "title": "Laporan UTS KIPP - Sesi 3b",
     "section": "Bobot dan nilai akhir UTS",
     "text": "Bobot dan nilai akhir UTS\n\n\n\nKomponen\nBobot\nNilai komponen\n\n\n\n\nMakalah pra-UTS (paper.qmd)\n10%\nNilai dosen pada skala 0–100\n\n\nSesi 1\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 2a\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 2b\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 3a\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 3b\n18%\nJumlah enam skor / 24 × 100\n\n\nTotal\n100%\n\n\n\n\nNilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b), dengan seluruh nilai komponen pada skala 0–100. Bobot ini berlaku di dalam nilai UTS.\nNilai sesi hanya dihitung jika keenam skor sah tersedia. BT berarti belum dapat ditetapkan, bukan nol; komponen yang belum tersedia atau belum dapat dinilai tidak dianggap nol dan bobotnya tidak dinormalisasi ulang. Nilai akhir ditulis Belum dihitung sampai nilai makalah dan kelima sesi tersedia."
   },
