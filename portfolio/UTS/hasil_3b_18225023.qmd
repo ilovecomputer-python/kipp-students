@@ -1,7 +1,11 @@
 ---
-title: "Laporan UTS KIPP 2026 — Versi 2.0"
-subtitle: "Sesi 3b — Kasus 3"
+title: "Laporan UTS KIPP - Sesi 3b"
+subtitle: "Menawarkan solusi TI dan AI - target kedua"
+author: "Maximillian Jose Andreas A (18225023)"
 lang: id
+status: "Selesai"
+aliases:
+  - hasil_3b.html
 format:
   html:
     toc: true

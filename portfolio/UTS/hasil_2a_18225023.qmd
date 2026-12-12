@@ -1,8 +1,16 @@
 ---
-title: "hasil_2a_18225023"
+title: "Laporan UTS KIPP - Sesi 2a"
+subtitle: "Persahabatan dan profesionalitas - target pertama"
 author: "Maximillian Jose Andreas A (18225023)"
-date: "2026-10-14"
-format: html
+lang: id
+status: "Selesai"
+aliases:
+  - hasil_2a.html
+format:
+  html:
+    toc: true
+execute:
+  eval: false
 ---
 
 # A. Identifikasi dan Tujuan

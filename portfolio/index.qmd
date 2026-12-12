@@ -22,9 +22,12 @@ Perbarui metadata di bagian atas setiap file `week-XX.qmd`. Nilai `status` yang 
 Lihat [contoh portfolio lengkap untuk Minggu 1–15](../examples/index.qmd). Semua contoh menggunakan mahasiswa, person, percakapan, dan artefak fiktif. Gunakan sebagai acuan mutu dan struktur, bukan sebagai jawaban untuk disalin.
 :::
 
-## Template UTS
+## Laporan UTS
 
-[Buka portfolio Minggu 8](week-08.qmd) untuk mengisi makalah pra-UTS dan lima laporan sesi 1, 2a, 2b, 3a, 3b. Template di `portfolio/UTS` belum berisi jawaban; nama laporan akhir mengikuti PENUGASAN.md dalam ZIP masing-masing.
+[Buka portfolio Minggu 8](week-08.qmd) untuk ringkasan UTS. Makalah dan kelima laporan sudah terisi:
+
+- [Makalah pra-UTS](UTS/paper.qmd)
+- [Sesi 1](UTS/hasil_1_18225023.qmd) · [Sesi 2a](UTS/hasil_2a_18225023.qmd) · [Sesi 2b](UTS/hasil_2b_18225023.qmd) · [Sesi 3a](UTS/hasil_3a_18225023.qmd) · [Sesi 3b](UTS/hasil_3b_18225023.qmd)
 
 ## Template UAS
 

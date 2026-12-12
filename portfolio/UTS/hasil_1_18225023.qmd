@@ -4,6 +4,8 @@ subtitle: "Memimpin diri dan terus belajar"
 author: "Maximillian Jose Andreas A"
 lang: id
 status: "Selesai"
+aliases:
+  - hasil_1.html
 format:
   html:
     toc: true
