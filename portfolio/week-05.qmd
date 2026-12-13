@@ -1,105 +1,98 @@
 ---
-title: "Intra-Self Communication Journal"
+title: "Professional Discovery Interview"
 week: 5
-status: "Siap Dinilai"
-self_score: "19"
+status: "Siap dinilai"
+self_score: "18/20"
 assessor_score: "—"
-description: "Evidence perubahan dari asumsi awal menuju pemahaman masalah bersama."
-categories: [Fondasi, Intra-Self]
+description: "Discovery menuju shared problem statement."
+categories: [Professional, Discovery]
 ---
 
-## Episode
+**Nama Praktikan:** Maximillian Jose Andreas Aditjandra  
+**Tanggal & Konteks:** 27 September 2026 — Wawancara *discovery* dengan **Kak Aurel** (nama samaran), pemilik UMKM *skincare online*
 
-**Peristiwa:** Saya menemukan adanya ketidakjelasan mengenai biaya admin pada proses berjualan melalui Shopee. Kondisi tersebut membuat saya mempertanyakan apakah masalah utama yang terjadi berasal dari kurangnya informasi, kurangnya transparansi, atau dari cara penjual memahami struktur biaya yang berlaku.
+---
 
-| Lapisan | Catatan Jose |
-|---|---|
-| Fact | Terdapat biaya admin pada transaksi Shopee yang memengaruhi pendapatan penjual, sementara informasi mengenai struktur dan dampaknya tidak selalu langsung dipahami oleh penjual. |
-| Initial story | “Penjual dirugikan karena Shopee tidak transparan mengenai biaya admin.” Saya pada awalnya cenderung melihat masalah ini sebagai persoalan transparansi dari pihak platform. |
-| Emotion/body signal | Saya merasa bingung dan cukup kesal karena terdapat selisih antara ekspektasi pendapatan dengan hasil yang diterima setelah adanya biaya. Kondisi tersebut membuat saya terdorong untuk segera mencari pihak yang dianggap bertanggung jawab. |
-| Reactive character | “Victim” yang langsung melihat masalah sebagai sesuatu yang dilakukan pihak lain terhadap penjual dan cenderung mencari penyebab dari luar diri sendiri. |
-| Desired character | “Growth Leader” yang mampu menahan asumsi awal, memeriksa informasi yang tersedia, memahami perspektif pihak lain, dan merumuskan masalah secara lebih objektif. |
+## 1. Initial Assumption dan Rencana Discovery
 
-Setelah memisahkan fakta dari interpretasi, saya menyadari bahwa pernyataan “Shopee tidak transparan” masih merupakan asumsi. Adanya biaya admin memang merupakan fakta, tetapi kesimpulan bahwa masalah utamanya adalah ketidaktransparanan perlu diuji lebih lanjut.
+**Asumsi awal saya:** Sebelum wawancara, saya mengira masalah utama pelaku UMKM dalam menghadapi potongan biaya admin *e-commerce* (Shopee) bersifat matematis—sehingga bisa langsung diselesaikan dengan membangun **sistem prediktif berbasis *Machine Learning*** untuk memetakan pola potongannya.
 
-## Testing Initial Assumption
+**Lima pertanyaan *discovery* yang disiapkan (terbuka, bebas solusi awal):**
 
-Saya kemudian mencoba melihat masalah dari beberapa kemungkinan perspektif.
+1. Ceritakan pengalaman terakhir kali Kakak mengalami kendala potongan biaya admin di *e-commerce*.
+2. Di bagian mana proses tersebut paling menghambat operasional atau strategi harga (*pricing*)?
+3. Apa dampaknya terhadap margin keuntungan maupun pihak lain seperti pembeli?
+4. Langkah apa yang sudah dicoba untuk mencari kejelasan (misalnya menghubungi *Customer Service*)?
+5. Kendala atau aturan apa (kebijakan platform, waktu, biaya) yang membatasi penyelesaian masalah ini?
 
-Pertama, masalah dapat berasal dari **kurangnya pemahaman penjual terhadap struktur biaya**. Penjual mungkin mengetahui bahwa terdapat biaya admin, tetapi tidak memahami bagaimana biaya tersebut dihitung atau bagaimana perubahan biaya memengaruhi margin keuntungan.
+**Etika & privasi:** Narasumber menyetujui wawancara secara sukarela dengan syarat identitas diri dan nama toko *skincare*-nya disamarkan agar tidak berdampak pada kelangsungan tokonya di platform.
 
-Kedua, masalah dapat berasal dari **informasi yang sulit dipahami atau tersebar dalam beberapa bagian**, sehingga penjual kesulitan memperoleh gambaran mengenai total biaya yang sebenarnya.
+---
 
-Ketiga, masalah juga dapat dilihat dari sisi **keterbatasan sistem atau aturan platform**. Penjual tidak memiliki kendali penuh terhadap besarnya biaya yang ditetapkan, sehingga keputusan bisnis mereka harus menyesuaikan dengan aturan platform.
+## 2. Potongan Transkrip Wawancara
 
-Dari pengujian tersebut, saya tidak lagi melihat masalah hanya sebagai “Shopee merugikan penjual”. Saya mulai melihat adanya hubungan antara **informasi biaya, pemahaman penjual, dan keterbatasan platform**.
+> **Jose:** "Kak, boleh ceritakan pengalaman pas kena potong biaya admin di Shopee kemarin? Gimana rasanya waktu tahu nominalnya nggak sesuai ekspektasi?"  
+> **Kak Aurel:** "Iya, itu yang bikin pusing. Pemotongan biaya adminnya dirasa nggak transparan. Tiba-tiba persentasenya berubah atau kepotong besar tanpa ada rincian perhitungan atau dasar yang jelas di setiap transaksi."  
+> *(Saya menahan insting awal untuk langsung menawarkan ide model Machine Learning, lalu memparafrase untuk mengecek pemahaman dan menggali dampaknya.)*  
+> **Jose:** "Jadi masalah utamanya ada di ketidakjelasan variabel perhitungannya ya, Kak? Seberapa sering hal itu bikin margin keuntungan kegeser?"  
+> **Kak Aurel:** "Banget! Margin jadi nggak menentu. Terpaksa aku harus sedikit menaikkan harga jual produk secara mendadak demi menutup biaya admin yang nggak bisa diprediksi itu, dan itu bikin pembeli komplain."  
+> **Jose:** "Waktu Kak Aurel coba tanya ke *Customer Service* (CS), respons mereka gimana?"  
+> **Kak Aurel:** "Pernah aku tanyain, tapi CS nggak bisa bantu karena alasan 'aturan kerahasiaan dan keamanan data perusahaan'. Formula perhitungannya dikunci total."
 
-## Objective & State
+---
 
-Tujuan awal saya adalah memahami mengapa penjual dapat merasa dirugikan oleh biaya admin dan faktor apa yang sebenarnya dapat dikendalikan.
+## 3. Pembaruan Pembacaan: Fakta, Dampak, dan Constraint
 
-State awal saya cukup reaktif karena saya langsung menghubungkan biaya admin dengan ketidaktransparanan. Setelah melakukan pengujian terhadap asumsi tersebut, state saya berubah menjadi lebih analitis.
+Wawancara ini mematahkan asumsi *technology-first* saya dan membedakan secara jelas antara **problem**, **need**, dan **solution**:
 
-Saya menyadari bahwa tidak semua faktor berada dalam kendali penjual. Penjual tidak dapat secara langsung mengubah kebijakan biaya platform, tetapi masih dapat mengendalikan cara menghitung margin, menentukan harga, memilih strategi penjualan, dan memahami dampak biaya terhadap keuntungan.
+| Lapisan Discovery | Temuan dari Wawancara | Perubahan Pembacaan Saya |
+|---|---|---|
+| **Fact** | Potongan biaya admin berubah-ubah tanpa rincian variabel per transaksi; CS menolak membuka formula perhitungan | Masalah bukan sekadar "kurang rajin menghitung", melainkan absennya akses informasi |
+| **Impact** | Margin keuntungan tergerus dan tidak stabil; penjual terpaksa menaikkan harga mendadak sehingga pembeli dirugikan | Pihak terdampak mencakup dua sisi: penjual (*seller*) dan pembeli (*customer*) |
+| **Need** | Kemampuan mengetahui dasar komponen biaya agar *pricing* stabil ke depan | Fokus bergeser dari *"aplikasi apa yang dibuat?"* ke *"kejelasan apa yang dibutuhkan?"* |
+| **Constraint** | Kebijakan tertutup platform mengunci formula sebagai rahasia perusahaan | Ide awal *Machine Learning* tidak *feasible* tanpa akses parameter dasar dari platform |
 
-Dengan demikian, fokus saya bergeser dari mencari pihak yang salah menjadi memahami **bagaimana masalah biaya dapat dikelola oleh penjual dalam batasan sistem yang ada**.
+---
 
-## Alternative Narratives
+## 4. Shared Problem Statement (Sebelum vs Sesudah Konfirmasi)
 
-1. **Information gap:** Masalah tidak selalu berarti informasi sengaja disembunyikan, tetapi dapat terjadi karena informasi biaya belum dipahami dengan baik oleh penjual.
-2. **Business constraint:** Biaya admin merupakan salah satu constraint dalam menjalankan bisnis melalui marketplace yang harus diperhitungkan dalam penetapan harga dan margin.
-3. **Shared problem:** Masalah dapat dipahami sebagai kesenjangan antara informasi biaya yang tersedia, kemampuan penjual memahami informasi tersebut, dan kebutuhan penjual untuk mengambil keputusan bisnis.
+- **Draft 1 (Rumusan awal saya sebelum konfirmasi):**  
+  *"Pemilik UMKM online mengalami pemotongan biaya admin yang tiba-tiba dan tidak memiliki rincian pasti ketika berjualan di platform e-commerce, sehingga ia terpaksa menaikkan harga barang yang membebani pembeli. Ia membutuhkan transparansi perhitungan agar bisa menyesuaikan harga dengan stabil, dengan mempertimbangkan kendala bahwa CS dilarang membeberkan variabel perhitungan tersebut."*
 
-Alternative yang paling membantu adalah melihat persoalan sebagai **masalah pemahaman dan pengelolaan biaya**, bukan hanya sebagai persoalan siapa yang bersalah.
+- **Draft 2 — *Shared Problem Statement* Terkonfirmasi bersama Kak Aurel:**  
+  > *"Pemilik UMKM online mengalami pemotongan biaya admin yang tidak transparan dan bervariasi ketika memproses transaksi di e-commerce, sehingga margin keuntungannya tergerus dan terpaksa membebankan kenaikan harga pada pembeli. Ia membutuhkan kemampuan untuk mengetahui dasar variabel potongan secara pasti agar dapat merancang strategi harga (pricing) yang stabil ke depan, dengan mempertimbangkan kendala birokrasi platform tertutup yang mengunci formula perhitungan sebagai data rahasia perusahaan."*
 
-## Shared Problem Statement
+Kak Aurel mengonfirmasi bahwa rumusan kedua ini tepat menggambarkan situasi operasionalnya tanpa menjanjikan solusi instan yang tidak realistis.
 
-Setelah menguji asumsi awal, saya merumuskan masalah bersama sebagai berikut:
+---
 
-> **Bagaimana membantu penjual memahami dan memperhitungkan biaya admin marketplace secara lebih jelas sehingga mereka dapat menentukan harga, margin, dan strategi penjualan dengan lebih tepat dalam keterbatasan aturan platform?**
+## 5. Penggunaan AI, Refleksi, dan Tindak Lanjut
 
-Problem statement tersebut lebih berguna dibandingkan asumsi awal karena tidak langsung menyalahkan salah satu pihak dan masih membuka ruang untuk mencari solusi.
+**Penggunaan AI:** Tidak ada penggunaan AI sebagai alat utama dalam wawancara langsung; seluruh pertanyaan, pendengaran aktif, dan konfirmasi rumusan masalah dilakukan langsung dengan Kak Aurel. AI hanya digunakan secara terbatas pasca-wawancara sebagai alat bantu merapikan pemisahan fakta, asumsi, dan *constraint* dari catatan lapangan, sehingga aspek AI tidak dijadikan alasan memaksimalkan skor dimensi ketiga.
 
-## Internal Conversation dan Agreement
+**Refleksi pembelajaran:** Sebagai mahasiswa Komputasi, kecenderungan otomatis saya adalah *over-directing*—langsung merancang solusi teknis di kepala saat mendengar masalah. Wawancara ini mengajarkan bahwa sistem secanggih apa pun tetap gagal bila *constraint* lapangan (birokrasi platform yang menutup data) belum dipetakan. Saya juga menjaga kepercayaan profesional dengan menyamarkan identitas toko Kak Aurel dan tidak menjanjikan "solusi teknis palsu".
 
-> **Victim:** “Berarti penjual memang dirugikan karena biaya adminnya besar. Shopee seharusnya lebih transparan.”
->
-> **Growth Leader:** “Biaya admin memang berdampak pada keuntungan, tetapi jangan langsung menyimpulkan bahwa masalah utamanya hanya transparansi. Coba lihat apakah penjual memahami struktur biayanya dan apa yang masih bisa mereka kendalikan.”
->
-> **Jose:** “Saya perlu memisahkan faktor yang bisa dan tidak bisa dikendalikan. Daripada hanya mempertanyakan kebijakan platform, lebih baik mencari cara agar penjual dapat memahami biaya tersebut dan menyesuaikan strategi bisnisnya.”
+**Next practice:** Pada wawancara *discovery* berikutnya, saya akan mengonfirmasi *current workaround* (bagaimana narasumber mencatat margin manual saat ini) sebelum menyusun *problem statement*, serta merekam/mencatat log tanya-jawab lengkap dengan izin narasumber.
 
-**Internal agreement:** Saya sepakat untuk tidak menggunakan asumsi awal sebagai kesimpulan akhir. Saya akan melihat masalah dari perspektif penjual dan constraint yang mereka hadapi, kemudian merumuskan masalah yang dapat ditindaklanjuti.
+---
 
-## Evidence Tindakan
+## 6. Self-Assessment
 
-Setelah mengubah perspektif, saya tidak lagi hanya berfokus pada apakah biaya admin Shopee merupakan sesuatu yang adil atau tidak. Saya mulai memetakan faktor yang dapat dikendalikan oleh penjual dan faktor yang berada di luar kendali mereka.
-
-Faktor yang relatif dapat dikendalikan antara lain penetapan harga jual, perhitungan margin, pemilihan produk, serta strategi penggunaan marketplace. Sementara itu, kebijakan dan besaran biaya platform merupakan constraint eksternal yang harus diperhitungkan.
-
-Dari pemetaan tersebut, saya mengubah arah penyelesaian masalah menjadi pencarian cara untuk membuat biaya marketplace lebih mudah dipahami dan diperhitungkan dalam keputusan bisnis.
-
-Perubahan ini membuat saya tidak lagi melihat masalah sebagai konflik antara penjual dan platform, tetapi sebagai persoalan yang membutuhkan pemahaman bersama mengenai **biaya, dampak terhadap margin, dan batasan yang dimiliki masing-masing pihak**.
-
-## Feedback, Repertoire, dan Refleksi
-
-Pengalaman ini menunjukkan bahwa asumsi awal dapat membuat saya terlalu cepat menentukan siapa yang menjadi penyebab masalah. Ketika asumsi tersebut diuji, saya menemukan bahwa persoalannya lebih kompleks karena melibatkan informasi, pemahaman pengguna, dan constraint dari sistem marketplace.
-
-Repertoire yang saya gunakan adalah **assumption testing**, pemisahan antara fakta dan interpretasi, serta pemetaan faktor yang dapat dan tidak dapat dikendalikan. Repertoire tersebut membantu saya mengubah respons dari reaktif menjadi lebih analitis.
-
-Saya juga belajar bahwa dalam menyelesaikan masalah, shared problem statement lebih berguna daripada langsung menentukan siapa yang salah. Dengan merumuskan masalah secara bersama, ruang solusi menjadi lebih luas dan tindakan yang diambil dapat lebih realistis terhadap constraint yang ada.
-
-AI tidak saya jadikan sebagai evidence utama dalam proses ini karena tidak terdapat bukti fisik penggunaan AI yang dapat diverifikasi. Oleh karena itu, aspek AI tidak saya klaim sebagai evidence dan skor pada dimensi ini tidak saya maksimalkan.
-
-**Next practice:** ketika menemukan masalah serupa, saya akan terlebih dahulu menuliskan asumsi awal, memisahkan fakta dari interpretasi, menguji minimal satu alternatif penyebab, lalu merumuskan shared problem statement sebelum menentukan solusi.
-
-## Self-Assessment
-
-| Dimensi | Skor | Evidence singkat |
+| Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Person & Character | 4 | Saya mampu mengenali karakter “Victim” yang cepat menyalahkan faktor eksternal dan mengubahnya menjadi “Growth Leader” yang menguji asumsi serta melihat masalah dari beberapa perspektif. |
-| Objective & State | 4 | Saya mengidentifikasi tujuan untuk memahami sumber masalah dan perubahan state dari reaktif menjadi analitis. Saya juga membedakan faktor yang dapat dan tidak dapat dikendalikan. |
-| Repertoire, Language & AI | 3 | Saya menggunakan assumption testing, pemisahan fakta dan interpretasi, serta pemetaan constraint. Namun, tidak terdapat bukti fisik penggunaan AI yang dapat diverifikasi sehingga dimensi ini tidak dimaksimalkan. |
-| Response & Adaptation | 4 | Saya mengubah asumsi awal bahwa masalah terutama berasal dari ketidaktransparanan menjadi pemahaman bahwa masalah juga berkaitan dengan information gap, pemahaman penjual, dan constraint platform. |
-| Agreement, Action & Relationship | 4 | Perubahan perspektif menghasilkan shared problem statement dan tindakan yang lebih kolaboratif: memahami biaya, memetakan constraint, dan mencari cara agar penjual dapat mengambil keputusan bisnis dengan lebih tepat. |
+| Person & Character | 4 | Mengendalikan kecenderungan *over-directing* dan memetakan pengalaman, kebutuhan, serta batas privasi Kak Aurel sebagai pemilik UMKM |
+| Objective & State | 4 | Asumsi awal (solusi *Machine Learning*) diuji secara terbuka dan diperbarui menjadi pemahaman berbasis *constraint* birokrasi platform |
+| Repertoire, Language & AI | 3 | Pertanyaan terbuka, parafrase, dan konfirmasi *problem statement* dijalankan; bukti fisik penggunaan AI tidak ada sehingga tidak dimaksimalkan |
+| Response & Adaptation | 4 | Menahan tawaran solusi teknologi di tengah percakapan setelah mendengar kebijakan tertutup CS dan menyusun rumusan masalah bebas teknologi |
+| Agreement, Action & Relationship | 3 | *Shared problem statement* dikonfirmasi narasumber dan privasi dijaga; belum ada wawancara lanjutan untuk mengeksplorasi *workaround* pembukuan manual |
 
-**Total Skor Mandiri: 19 / 20 — Sangat Kompeten.**
+**Total:** 18 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

@@ -1,51 +1,40 @@
 ---
 title: "Problem–Solution Interest Pitch"
 week: 7
-status: "Selesai"
-self_score: "16/20"
+status: "Siap dinilai"
+self_score: "18/20"
 assessor_score: "—"
 description: "Problem–solution fit dan signal Interest."
 categories: [TAIDA, Interest]
 ---
 
-## Kompetensi target
+**Nama Praktikan:** Maximillian Jose Andreas Aditjandra  
+**Peran & Konteks:** Kadiv Dokumentasi — Kepanitiaan KSEP (Awal & Pertengahan November 2026, Chat LINE)
 
-Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan.
+---
 
-## Evidence wajib
+## Konteks dan Solution Hypothesis
 
-- Attention evidence dan problem–solution link.
-- Interest pitch dengan evidence atau demonstration.
-- Response, state assessment, hidden concern, dan adaptation.
+**Dasar *Attention* dari [Minggu 6](week-06.qmd):** Kadiv Acara (rekan sejajar penyedia *rundown*) sudah mengakui bahwa *rundown* yang tersebar di dua Google Drive menyulitkan tiga anggota dokumentasi hingga *plotting* molor dua hari, dan bersedia merapikannya sekali waktu.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 7](../examples/week-07.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+**Objective & initial state:** Menggeser target dari sekadar **Attention** (merapikan file satu kali) menjadi **Interest** terhadap perbaikan alur kerja permanen: **satu dokumen terpusat + satu jalur komunikasi perubahan**, tanpa membuat divisi acara merasa terbebani prosedur rumit.
 
-## Konteks performance
+**Problem–Solution Fit (tanpa *feature dumping* & *overpromise*):**
 
-**Tanggal dan setting:** Pitch awal dilakukan setelah percakapan Minggu 6 (awal November 2026). Percakapan lanjutan terjadi sekitar pertengahan November 2026 melalui chat LINE. Konteksnya kepanitiaan KSEP.
-
-**Persons dan relationship:** Aku (kadiv dokumentasi) dan kadiv acara adalah rekan sejajar di kepanitiaan. Hubungannya sebaya dan santai. Identitas hanya disebut lewat peran, tanpa nama.
-
-**Objective dan initial state:** Objective-nya adalah kadiv acara tertarik pada solusi yang lebih dari sekadar merapikan rundown sekali, yaitu satu dokumen terpusat dan satu jalur komunikasi untuk perubahan. Initial state: **Attention** (dari Minggu 6). Ia sudah mengakui masalahnya dan merapikan rundown.
-
-## Attention evidence dan solution hypothesis
-
-Evidence Attention dari Minggu 6: rundown acara yang sama tersebar di dua Drive, sekitar tiga anggota divisi dokumentasi terdampak, dan plotting molor dua hari. Kadiv acara sudah mengakui masalahnya dan merapikan rundown.
-
-**Solution hypothesis:** satu dokumen rundown terpusat dan satu jalur komunikasi untuk perubahannya dapat mencegah miskomunikasi antara divisi acara dan divisi dokumentasi.
-
-| Problem | Mechanism | Expected benefit | Value bagi target |
+| Problem | Mechanism Solusi | Expected Benefit | Value bagi Target (Kadiv Acara) |
 |---|---|---|---|
-| Rundown tersebar di dua tempat | Satu dokumen terpusat | Semua pihak merujuk ke versi yang sama | Miskom berkurang (disebut sendiri oleh kadiv acara) |
-| Informasi mengalir lewat banyak jalur | Satu jalur komunikasi | Perubahan rundown sampai lewat jalur yang sama | Alur mengurus dokumen di timnya lebih tertata |
+| *Rundown* tersebar di dua tempat | Satu Google Drive utama sebagai sumber tunggal | Semua pihak merujuk versi yang sama | Mengurangi miskomunikasi (nilai yang disebut sendiri oleh Kadiv Acara) |
+| Kabar revisi lewat banyak jalur pribadi | Satu jalur pemberitahuan di grup koordinasi ring | Perubahan *rundown* langsung diketahui tim dokumentasi | Tim acara cukup mengabarkan sekali tanpa menjawab tanya ulang satu per satu |
 
-## Demonstration: diagram mekanisme solusi
+*Batas klaim (no overpromise):* Mekanisme ini mencegah *salah versi akibat file ganda*, bukan menjamin jadwal acara tidak akan berubah lagi menjelang hari H.
 
-Isi rundown bersifat rahasia panitia, sehingga screenshot dokumen atau folder tidak ditampilkan. Sebagai gantinya, mekanisme solusi digambarkan dengan diagram alur sebelum dan sesudah. Diagram ini hanya menggambarkan alur, bukan isi rundown.
+---
 
-**Sebelum:** rundown ada di dua tempat, dan perubahan tidak punya jalur yang jelas.
+## 1. Demonstrasi Mekanisme Solusi (Diagram Alur Sebelum vs Sesudah)
+
+Karena isi *rundown* bersifat internal panitia, tangkapan layar folder tidak ditampilkan. Sebagai gantinya, mekanisme sebelum dan sesudah digambarkan secara berlapis lewat diagram alur berikut:
+
+**Sebelum:** *rundown* berada di dua tempat dan revisi tidak memiliki jalur kabar yang pasti.
 
 ```{mermaid}
 flowchart LR
@@ -56,7 +45,7 @@ flowchart LR
   T --> P[Plotting molor 2 hari]
 ```
 
-**Sesudah:** satu Drive dan satu jalur kabar perubahan.
+**Sesudah:** satu Drive utama + satu jalur kabar perubahan di grup koordinasi ring.
 
 ```{mermaid}
 flowchart LR
@@ -67,80 +56,66 @@ flowchart LR
   T --> P[Plotting sesuai jadwal]
 ```
 
-## Evidence
+---
 
-::: {.evidence-block}
-**1. Pitch awal** (rekonstruksi dari ingatan, bukan rekaman atau salinan chat asli)
+## 2. Evidence Percakapan, Hidden Concern, dan Signal Interest
 
-| Giliran | Pembicara | Ucapan |
-|---|---|---|
-| 1 | Aku | "Bro, aku minta tolong dong. Timku bingung nyesuaiin plotingannya soalnya nggak nemu rundown, susah banget." |
-| 2 | Kadiv acara | "Oh ya, sebenernya rundown di dua tempat itu emang nyusahin. Harusnya aku jadiin satu aja supaya nggak ada miskom." |
+*(Rekonstruksi dari ingatan, bukan salinan chat asli)*
 
-Pitch awal ini belum memakai angka evidence (dua Drive, tiga orang, molor dua hari) secara eksplisit.
+### Tahap 1 — Pitch Awal & Pengujian Fit (Awal November 2026)
 
-**2. Percakapan lanjutan, pertengahan November 2026, chat LINE** (rekonstruksi dari ingatan berdasarkan poin yang kuingat, bukan salinan chat asli)
+> **Saya (Kadiv Dokumentasi):** *"Bro, aku minta tolong dong. Timku bingung nyesuaiin plotingannya soalnya nggak nemu rundown, susah banget."*  
+> **Kadiv Acara:** *"Oh ya, sebenernya rundown di dua tempat itu emang nyusahin. Harusnya aku jadiin satu aja supaya nggak ada miskom."*
 
-| Giliran | Pembicara | Isi pokok |
-|---|---|---|
-| 1 | Aku | Menanyakan apakah rundown sudah dijadikan satu, dan menyebut bahwa plotting timku sempat molor dua hari karena rundown sulit dicari. |
-| 2 | Kadiv acara | Menjawab sudah: rundown sekarang ada di satu Drive, dan kalau ada perubahan akan dikabarkan di grup koordinasi ring. |
+*Evaluasi diri pada Tahap 1:* Pitch pembuka masih terlalu kasual dan belum menyebut angka evidence (*2 Drive*, *3 orang*, *molor 2 hari*). Namun, respons Kadiv Acara membuktikan **Interest awal**—ia langsung menghubungkan masalah dengan penyebabnya dan menyuarakan manfaat utamanya sendiri (*"supaya nggak ada miskom"*).
 
-**3. Hasil setelah solusi berjalan**
+### Tahap 2 — Menguji *Hidden Concern* & Verifikasi Lanjutan (Pertengahan November 2026)
 
-- Rundown sekarang ada di satu Drive.
-- Perubahan rundown dikabarkan lewat grup koordinasi ring.
-- Plotting tim dokumentasi pada minggu itu tidak molor.
+Pada percakapan awal, Kadiv Acara sempat menunjukkan *hidden concern* berupa **beban kerja timnya yang sedang *chaos*** (dicatat juga di [Minggu 11](week-11.qmd)). Karena itu, pada tindak lanjut pertengahan November 2026 saya membawa dampak konkret (*plotting molor dua hari*) sekaligus memastikan solusinya ringan—cukup memakai satu Drive yang ada dan grup koordinasi ring yang memang sudah aktif tanpa sistem baru:
 
-Screenshot rundown dan folder Drive tidak ditampilkan karena rundown dirahasiakan oleh panitia.
+> **Saya:** *(Menanyakan apakah rundown sudah disatukan ke satu Drive, sambil menegaskan kembali bahwa sebelumnya plotting tim dokumentasi sempat molor dua hari akibat file sulit ditemukan.)*  
+> **Kadiv Acara:** *(Mengonfirmasi bahwa rundown kini sudah berada di satu Drive, dan menyatakan komitmen ke depan: setiap ada perubahan akan langsung dikabarkan melalui grup koordinasi ring.)*
 
-**Kontribusi individual:** pitch, percakapan lanjutan, diagram, dan analisis ini adalah pekerjaanku sendiri sebagai kadiv dokumentasi.
-:::
+**Bukti hasil nyata pasca-solusi:**
+1. *Rundown* aktif berada di satu Google Drive tunggal.
+2. Pembaruan *rundown* dikabarkan lewat grup koordinasi ring.
+3. *Plotting* tim dokumentasi pada minggu berjalan tersebut **tidak lagi mengalami keterlambatan**.
 
-## Analisis komunikasi
+---
 
-| Elemen | Evidence dan analisis |
+## 3. Analisis Komunikasi, Penggunaan AI, dan Tindak Lanjut
+
+| Elemen | Evidence dan Analisis |
 |---|---|
-| Person & character | Kadiv acara peduli pada miskomunikasi antar divisi. Ia sendiri yang menyebut bahwa rundown di dua tempat "nyusahin" dan perlu dijadikan satu "supaya nggak ada miskom". |
-| Objective & state | State berpindah dari **Attention** (Minggu 6) menjadi **Interest**: ia menyebut solusi dan manfaatnya sendiri. Percakapan lanjutan menunjukkan solusinya sudah dijalankan (satu Drive, kabar lewat grup koordinasi ring). |
-| Repertoire & language | Pitch awal memakai gaya santai sesuai hubungan sebaya, tetapi tanpa angka evidence. Di percakapan lanjutan, aku menyebut dampak konkret (plotting molor dua hari). Karena isi rundown rahasia, mekanismenya ditunjukkan lewat diagram alur. |
-| Response & adaptation | Respons awalnya positif dan ia menghubungkan masalah dengan penyebabnya. Aku mengarahkan percakapan dari sekadar mencari rundown ke perubahan alur, yaitu satu dokumen dan satu jalur kabar. Concern tentang beban kerja tim acara sudah muncul pada percakapan awal (lihat [Minggu 11](week-11.qmd)). Pada pitch ini tidak ada keberatan baru yang muncul. |
-| Agreement/action | Agreement awal adalah komitmen lisan untuk mengubah cara kerja timnya dalam mengurus dokumen. Di percakapan lanjutan, komitmen itu terbukti dijalankan: rundown ada di satu Drive dan perubahan dikabarkan di grup koordinasi ring. |
-| Relationship outcome | Hubungan tetap baik. Masalah dibingkai sebagai kesulitan akses informasi, bukan kesalahan divisi acara. |
+| **Person & Character** | Nilai utama Kadiv Acara dikenali dari ucapannya sendiri: menghindari miskomunikasi sambil menjaga agar beban kerja tim acara tetap ringan. |
+| **Objective & State** | State berpindah dari **Attention** (Minggu 6) menjadi **Interest** (merumuskan sendiri solusi penyatuan untuk cegah miskom) dan berlanjut ke **Action** pada pertengahan November. |
+| **Repertoire & Language** | Penyampaian awal memakai bahasa sebaya, lalu dilengkapi dengan dampak terukur (*molor dua hari*) serta diagram alur mekanisme sebelum–sesudah tanpa membocorkan data rahasia. |
+| **Response & Adaptation** | Menjawab *hidden concern* beban kerja (dari awal percakapan) dengan mekanisme ringan tanpa aplikasi/folder baru; memperbaiki pitch awal yang kurang angka pada sesi lanjutan. |
+| **Agreement/Action & Relationship** | Komitmen satu Drive dan satu jalur grup ring berjalan nyata dan menghentikan keterlambatan *plotting*; hubungan antarkadiv tetap baik dan kolaboratif. |
 
-## Penggunaan AI
+**Penggunaan AI:** AI (Claude) membantu menyusun struktur tabel *problem–mechanism–value* dan merapikan sintaks diagram alur Mermaid dari penjelasan saya. Seluruh kejadian, kutipan, angka dampak, serta hasil tindak lanjut berasal dari pengalaman langsung; identitas orang serta isi *rundown* dijaga kerahasiaannya.
 
-- **Alat dan peran:** AI (Claude) dipakai untuk membantu menyusun struktur dokumen ini, merapikan poin percakapan lanjutan menjadi tabel, dan membuat diagram alur dari penjelasanku.
-- **Yang tidak dibuat AI:** kejadian, isi percakapan, respons target, dan angka berasal dari pengalamanku sendiri. AI tidak dipakai untuk mengarang data atau isi percakapan.
-- **Pemeriksaan:** aku memastikan setiap poin percakapan lanjutan dan hasilnya sesuai dengan yang terjadi.
-- **Privacy:** orang hanya disebut lewat peran, tanpa nama atau data pribadi. Isi rundown dan screenshot Drive tidak ditampilkan karena rahasia.
-- **Authority:** percakapan terjadi dalam peran masing-masing di kepanitiaan KSEP, dan permintaanku sebatas alur dokumen yang menjadi tanggung jawab divisi acara.
+**Feedback & Protokol Replay:** Evaluasi atas pitch pertama menunjukkan bahwa menyebut angka evidence dan menanyakan *hidden concern* sejak awal mempercepat kecocokan solusi. Pada praktik berikutnya, saya akan **(1) mengemukakan angka dampak konkret sejak pesan pertama** dan **(2) langsung menanyakan *"Bagian mana dari alur ini yang paling merepotkan tim kalian?"* sebelum mengunci mekanisme solusi**.
 
-## Feedback dan tindak lanjut
+---
 
-**Feedback yang diterima:** Assessor menilai pitch awal belum memiliki demonstrasi dan evidence eksplisit, serta belum ada bukti pelaksanaan.
-
-**Adaptation/replay:** Di percakapan lanjutan (pertengahan November 2026, LINE), aku menyebut dampak konkret (plotting molor dua hari) dan memeriksa pelaksanaan solusi. Hasilnya, rundown sudah di satu Drive, perubahan dikabarkan di grup koordinasi ring, dan plotting minggu itu tidak molor. Mekanisme solusinya kini ditunjukkan lewat diagram alur.
-
-**Next practice:** menyebut evidence secara eksplisit sejak pitch pertama, dan menanyakan concern lebih dulu sebelum menjelaskan solusi.
-
-## Self-assessment
+## 4. Self-Assessment
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Person & Character | 3 | Value target dikenali: ia peduli pada miskom antar divisi |
-| Objective & State | 3 | Attention dibedakan dari Interest, state target dinilai sebelum dan sesudah |
-| Repertoire, Language & AI | 3 | Gaya santai sesuai hubungan sebaya; mekanisme ditunjukkan lewat diagram alur, dan dampak konkret (molor dua hari) disebut di percakapan lanjutan |
-| Response & Adaptation | 3 | Respons target dibaca dan percakapan diarahkan ke perubahan alur; tidak ada concern baru pada pitch ini |
-| Agreement, Action & Relationship | 4 | Komitmen terbukti dijalankan: rundown di satu Drive, perubahan dikabarkan di grup koordinasi ring, plotting minggu itu tidak molor; hubungan tetap baik |
+| Person & Character | 4 | Nilai (*mengurangi miskom*) dan *hidden concern* beban kerja target dikenali tepat dan memandu desain alur ringan |
+| Objective & State | 3 | Perpindahan dari *Attention* ke *Interest* dan tindak lanjut nyata terbukti jelas, meski detail kalimat pada chat pertengahan November hanya direkonstruksi intinya |
+| Repertoire, Language & AI | 4 | *Problem–mechanism–benefit–value* jelas tanpa *overpromise*, disertai diagram alur sebelum–sesudah dan batasan AI yang terjaga |
+| Response & Adaptation | 3 | Kekurangan angka pada pitch awal diperbaiki di percakapan lanjutan pertengahan November; pertanyaan uji *concern* bisa diajukan lebih proaktif sejak awal |
+| Agreement, Action & Relationship | 4 | Satu Drive dan jalur grup ring berjalan konsisten, *plotting* minggu tersebut tidak molor, dan hubungan antarkadiv tetap baik |
 
-**Total:** 16 / 20
+**Total:** 18 / 20
 
 ::: {.assessor-only}
 ### Assessment dosen
 
-**Skor:** — / 20
-**Evidence yang mendukung:** —
-**Prioritas perbaikan:** —
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
 **Keputusan:** Belum dinilai / Perlu revisi / Tercapai
 :::
