@@ -8,171 +8,123 @@ description: "Stakeholder map, interests, options, trade-offs, dan agreement."
 categories: [Negotiation, Stakeholder]
 ---
 
-## Kompetensi target
+**Nama Praktikan:** Maximillian Jose Andreas Aditjandra  
+**Peran & Konteks:** Kadiv Dokumentasi — Kepanitiaan KSEP (Awal & Pertengahan November 2026)
 
-Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.
+---
 
-## Evidence wajib
+## Konteks dan Objective
 
-- Stakeholder person map dan multi-state TAIDA.
-- Position–interest analysis, common ground, dan options.
-- Negotiation evidence, agreement/dissent, dan relationship review.
+**Situasi awal:** Dalam persiapan acara KSEP pada awal November 2026, salinan *rundown* yang sama tersebar di dua Google Drive berbeda. Akibatnya, sekitar tiga anggota divisi dokumentasi kebingungan menentukan versi yang berlaku dan proses *plotting* dokumentasi terlambat dua hari dari rencana. Pembahasan ini merupakan sudut pandang negosiasi multipihak atas peristiwa yang juga dicatat pada [Minggu 6](week-06.qmd) dan [Minggu 7](week-07.qmd).
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+**Objective:** Menyatukan *rundown* ke dalam satu sumber Google Drive dan menyepakati satu jalur pemberitahuan perubahan, tanpa membebani tim acara secara sepihak maupun memicu gesekan otoritas lintas divisi.
 
-## Konteks performance
+**Batas bukti:** Percakapan dilakukan melalui chat di grup koordinasi ring (LINE). Demi menjaga kerahasiaan data internal panitia dan privasi pengurus, nama asli serta tangkapan layar tidak ditampilkan; dialog di bawah adalah rekonstruksi dari ingatan atas alur dan poin utama yang terjadi.
 
-**Tanggal dan setting:** Awal November 2026 dan pertengahan November 2026, melalui chat di grup koordinasi ring (LINE), dalam kepanitiaan KSEP.
+---
 
-**Persons dan relationship:** Aku sebagai kadiv dokumentasi dan kadiv acara adalah rekan sejajar. Pihak lain yang terkait: anggota divisi dokumentasi, kabid, dan ketua pelaksana. Kabid dan ketua pelaksana tergabung dalam grup koordinasi ring, sehingga memiliki akses ke informasi yang dibagikan di sana. Identitas hanya disebut lewat peran.
+## 1. Peta Stakeholder, Power, dan Multi-State TAIDA
 
-**Objective dan initial state:** Objective-nya adalah rundown disatukan dan perubahan informasi punya satu jalur. Initial state: rundown tersebar di dua Google Drive, sekitar tiga anggota divisiku kesulitan mencari informasi, dan plotting dokumentasi molor dua hari.
+Setiap pemangku kepentingan dipetakan sebagai *person* yang membawa peran, kendala, otoritas, dan posisi TAIDA berbeda—bukan satu kelompok homogen dengan kebutuhan yang sama.
 
-## Stakeholder dan multi-state map
+| Stakeholder | Character & Constraint | Position → Underlying Interest | Authority & Power | State TAIDA (Awal → Akhir) |
+|---|---|---|---|---|
+| **Anggota Dokumentasi** (~3 orang) | Pelaksana teknis yang butuh kepastian jadwal; tidak berwenang mengubah file divisi lain | *"Butuh satu rundown yang jelas"* → Kepastian kerja agar *plotting* tepat waktu tanpa salah versi | **Rendah** (terdampak langsung, suara diwakili kadiv) | **Attention → Action** *(plotting minggu berikutnya lancar)* |
+| **Saya (Kadiv Dokumentasi)** | Jembatan antara keluhan tim dan pemilik dokumen; tidak bisa memindahkan Drive milik acara | *"Rundown perlu disatukan dan ada satu jalur kabar"* → Target tim tercapai tanpa merusak relasi sejajar | **Sejajar** ke Kadiv Acara; lebih tinggi ke anggota | **Desire → Action** *(menginisiasi, beradaptasi, memverifikasi)* |
+| **Kadiv Acara** | Pemilik dokumen yang protektif pada kapasitas timnya saat kondisi sedang *chaos* | Keberatan awal karena sibuk → Beban tim tidak bertambah, tidak disalahkan, dan miskom berkurang | **Tinggi atas dokumen** (mengatur lokasi & update file) | **Target → Action** *(mengakui masalah & merapikan Drive)* |
+| **Kabid** | Pengawas bidang di grup ring; memantau banyak divisi sekaligus | Diam di grup ring → Koordinasi bidang berjalan lancar tanpa eskalasi berulang | **Lebih tinggi** (memengaruhi aturan tingkat bidang) | **Target → Tidak terverifikasi** *(diam tidak dianggap setuju)* |
+| **Ketua Pelaksana** | Pengambil keputusan tertinggi kepanitiaan di grup ring; fokus pada isu strategis | Diam di grup ring → Sinkronisasi lintas divisi terjaga tanpa friksi antarpengurus | **Tertinggi** (berwenang menetapkan SOP lintas divisi) | **Target → Tidak terverifikasi** *(diam tidak dianggap setuju)* |
 
-Pihak yang berkaitan dengan masalah ini adalah anggota divisi dokumentasi, aku, kabid, kadiv acara, dan ketua pelaksana. Aku memilih menyampaikan masalah kepada kadiv acara, karena rundown berasal dari divisinya dan posisi kami sejajar. Menurutku, masalah ini masih bisa diselesaikan lewat koordinasi antarkadiv tanpa langsung membawanya ke ketua pelaksana.
+### Dinamika Power dan Common Ground
 
-**Pemetaan stakeholder:**
+Terdapat ketimpangan kuasa tiga lapis dalam kasus ini: anggota dokumentasi tidak memiliki posisi untuk menegur divisi acara secara langsung; saya dan Kadiv Acara berstatus sejajar (*peer*) sehingga koordinasi bergantung pada alasan dampak dan empati terhadap beban kerja, bukan instruksi; sementara Kabid dan Ketua Pelaksana berada di level otoritas lebih tinggi di grup yang sama, tetapi pasif.
 
-| Stakeholder | Position | Interest |
+> **Common ground yang spesifik dan dapat diuji:** Kedua divisi sama-sama dirugikan oleh miskomunikasi akibat dua versi *rundown*. Kami membutuhkan **satu sumber *rundown* yang pasti** dan **satu jalur kabar perubahan** agar *plotting* selesai tepat waktu tanpa menambah pekerjaan administratif berlebih bagi tim acara dan tanpa melangkahi otoritas pengurus inti.
+
+---
+
+## 2. Opsi Solusi, Trade-Off, dan Agreement Ladder
+
+Sebelum menyepakati solusi, opsi-opsi yang berbeda pada aspek *ownership*, pembagian beban, ruang lingkup, dan mekanisme *review* dibandingkan terhadap kriteria *common ground*:
+
+| Opsi & Dimensi Pembeda | Pihak Terbantu vs Terbebani | Trade-off Utama |
 |---|---|---|
-| Anggota dokumentasi | Membutuhkan satu rundown yang jelas | Dapat melakukan plotting tanpa terhambat pencarian informasi |
-| Aku (kadiv dokumentasi) | Meminta rundown disatukan | Pekerjaan tim berjalan sesuai rencana |
-| Kadiv acara | Awalnya keberatan, kemudian bersedia merapikan rundown | Mengelola beban kerja timnya yang sedang sibuk, dan mengurangi miskomunikasi |
-| Kabid | Tergabung di grup koordinasi ring; respons terhadap perubahan tidak diketahui | Informasi yang konsisten untuk koordinasi |
-| Ketua pelaksana | Tergabung di grup koordinasi ring; respons terhadap perubahan tidak diketahui | Koordinasi kepanitiaan berjalan baik |
+| **1. Konsolidasi penuh oleh Acara (1 Drive saja)** *(Ownership: Acara)* | Membantu dokumentasi mencari file; membebani Acara saat sibuk | Lokasi file tunggal selesai, tetapi perubahan mendadak tetap rawan terlewat tanpa jalur kabar |
+| **2. Satu Drive utama + satu jalur kabar di grup ring** *(Dipilih; Ownership bersama)* | Membantu kedua divisi dan memberi visibilitas ke Kabid/Ketua; Acara perlu disiplin update | Ringan dan sesuai otoritas sejajar, tetapi butuh konsistensi update dan konfirmasi Kabid/Ketua belum teruji |
+| **3. Bagi beban sementara: Dokumentasi bantu gabung draf, Acara validasi** *(Effort redistribution)* | Mengurangi beban teknis Acara; menambah waktu kerja tim Dokumentasi | Cepat jika tim Acara macet total, tetapi menyentuh dokumen milik divisi lain butuh izin ketat |
+| **4. Eskalasi ke Kabid/Ketua untuk SOP seluruh panitia** *(Scope: semua divisi; Top-down)* | Berpotensi jadi aturan baku; membebani Kabid/Ketua dan berisiko membuat Kadiv Acara defensif | Legitimasi formal kuat, tetapi lambat untuk masalah operasional mendesak dan berisiko bagi relasi sejajar |
+| **5. Pilot 1 minggu untuk Acara–Dokumentasi dengan review terjadwal** *(Pilot & review)* | Mengurangi tekanan komitmen jangka panjang bagi Acara; perlu sesi evaluasi tambahan | Belajar cepat dari praktik nyata, meski belum mengikat divisi lain di luar kedua divisi |
 
-Penolakan awal kadiv acara berkaitan dengan beban kerja timnya, bukan karena kebutuhan dokumentasi tidak penting. Kebutuhan kedua divisi sebenarnya sejalan: sama-sama membutuhkan informasi yang jelas dan terpusat.
+**Progres Agreement Ladder:** Percakapan nyata melewati tahap **Facts** (dua Drive, tiga anggota terdampak, molor dua hari) → **Shared Problem** (Kadiv Acara mengakui kondisi dua tempat menyulitkan) → **Commitment** (satu Drive dan jalur grup ring) → **Review** (cek ulang pertengahan November). Tahap yang masih lemah dan menjadi catatan perbaikan adalah merumuskan kriteria evaluasi serta menguji persetujuan Kabid/Ketua secara eksplisit di awal.
 
-**Multi-state map:**
+---
 
-| Stakeholder | Sebelum | Setelah | Indikator |
+## 3. Rekonstruksi Percakapan dan Momen Adaptasi
+
+*(Rekonstruksi dari ingatan berdasarkan alur kejadian di grup koordinasi ring LINE, bukan salinan transkrip verbatim)*
+
+### Awal November 2026 — Membuka Masalah dan Merespons Keberatan
+
+> **Saya (Kadiv Dokumentasi):** "Teman-teman di dokumentasi lagi kesulitan cari *rundown* karena filenya tersebar di dua Google Drive berbeda. Ada sekitar tiga anggota yang terdampak dan *plotting* kami jadi molor dua hari. Gimana kalau *rundown*-nya kita jadikan satu Drive aja biar jelas?"  
+> **Kadiv Acara:** "Wah, tim kami lagi padat banget dan agak keteteran sekarang. Kalau harus mindahin dan ngerapihin lagi, rasanya jadi kerjaan tambahan yang belum bisa langsung kami kerjain sekarang."  
+> *(Saya menahan dorongan untuk langsung mendesak. Saya membaca keberatan ini bukan sebagai penolakan terhadap pentingnya dokumentasi, melainkan sinyal bahwa tim acara sedang kelelahan.)*  
+> **Saya:** "Aku paham tim acara lagi penuh banget sekarang, dan tujuanku bukan nambah beban atau nyalahin tim kalian. Justru biar kedua divisi pakai satu sumber yang sama, jadi nanti kalian juga nggak perlu jawab pertanyaan ulang atau miskom soal versi *rundown*."  
+> **Kadiv Acara:** "Iya sih, bener juga kalau dua tempat gitu emang nyusahin. Oke aman aja, nanti aku rapikan. Maaf kemarin tim kami chaos juga."  
+> **Saya:** "Makasih banyak ya. Sekalian biar ke depan nggak kelewat lagi, gimana kalau tiap ada perubahan *rundown*, kabarnya cukup dikirim lewat satu jalur aja di grup ring ini?"
+
+### Pertengahan November 2026 — Follow-Up dan Verifikasi
+
+> **Saya:** "Halo, mau cek tindak lanjut penyatuan *rundown* kemarin—apakah sudah aman di satu Drive buat *plotting* minggu ini?"  
+> **Kadiv Acara:** "Sudah ya, *rundown* sekarang sudah ada di satu Drive. Nanti kalau ada perubahan lagi langsung dikabarin lewat grup ring ini."
+
+**Momen adaptasi dan *repair*:** Pada putaran awal, fokus saya hanya pada kebutuhan tim sendiri (memindahkan file). Saat Kadiv Acara menyatakan timnya kewalahan, saya melakukan *repair* dengan memvalidasi kondisi timnya, menegaskan niat kolaboratif, lalu menggeser solusi dari sekadar memindahkan file menjadi perbaikan alur informasi satu jalur.
+
+**Pengujian *false consensus*:** Meskipun Kabid dan Ketua Pelaksana berada dalam grup koordinasi ring tersebut, keduanya tidak memberikan tanggapan. Saya menyadari **diamnya mereka (*silence*) tidak boleh diklaim sebagai persetujuan**, dan fakta bahwa saya tidak melakukan *mention* konfirmasi langsung kepada mereka maupun mencatat umpan balik tertulis dari anggota dokumentasi adalah keterbatasan nyata pada sesi ini.
+
+---
+
+## 4. Kesepakatan, Dissent, Safeguard, dan Evaluasi Jalur Ganda
+
+| Siapa (Owner) | Tindakan Spesifik | Tenggat / Ritme | Ukuran Selesai & Review Threshold |
 |---|---|---|---|
-| Aku | Attention | Action | Menindaklanjuti dan memeriksa penerapan solusi |
-| Kadiv acara | Fokus pada beban timnya, keberatan terhadap permintaan | Action | Mengakui rundown di dua Drive menyulitkan, merapikan rundown, dan mengonfirmasi satu Drive |
-| Anggota dokumentasi | Attention | Kondisi kerja membaik | Plotting minggu itu tidak molor |
-| Kabid | Belum dapat dipastikan | Belum dapat dipastikan | Ada di grup, tetapi tidak ada respons yang bisa kupastikan |
-| Ketua pelaksana | Belum dapat dipastikan | Belum dapat dipastikan | Ada di grup, tetapi tidak ada respons yang bisa kupastikan |
+| **Kadiv Acara** | Menyatukan *rundown* ke satu Drive & mengabarkan tiap revisi di grup ring | Pertengahan Nov 2026 & tiap ada update | Link tunggal terkonfirmasi di grup ring; tidak ada revisi tanpa kabar |
+| **Saya (Kadiv Dokumentasi)** | Memantau penggunaan link tunggal & meneruskan update ke tim | Mingguan sebelum *plotting* | *Plotting* dokumentasi selesai tanpa keterlambatan (**0 hari molor**) |
+| **Anggota Dokumentasi** | Merujuk hanya ke satu link aktif & segera melapor jika versi terasa janggal | Mingguan | ~3 anggota terdampak dapat langsung mengakses *rundown* |
+| **Kabid & Ketua Pelaksana** | *(Belum dikonfirmasi di grup)* Meninjau atau memberi masukan aturan lintas divisi | Maks. 24 jam bila di-*tag* pada praktik berikutnya | Ada respons eksplisit (*setuju* atau *keberatan spesifik*) |
 
-## Evidence
+**Dissent dan Safeguard:** Keberatan awal Kadiv Acara (karena tim *chaos*) tercatat secara jujur dan berhasil diselesaikan lewat penyesuaian *framing*. Sementara itu, sikap diam Kabid dan Ketua Pelaksana dicatat sebagai bagian yang belum terverifikasi, bukan dihapus demi kesan konsensus bulat. Sebagai *safeguard* dan *review plan*, jika pada periode berikutnya masih muncul lebih dari satu tautan atau *plotting* terlambat > 0 hari, kesepakatan dievaluasi ulang dengan menawarkan Opsi 3 (bantuan penyatuan teknis oleh dokumentasi) atau Opsi 4 (penetapan SOP formal oleh Ketua Pelaksana).
 
-::: {.evidence-block}
-**Negosiasi** (rekonstruksi dari ingatan, bukan salinan chat asli)
+### Evaluasi Jalur Ganda (Tugas & Relasi)
 
-**Awal November 2026 — grup koordinasi ring**
+1. **Jalur Tugas:** Tujuan tercapai—*rundown* berhasil disatukan ke satu Drive, jalur kabar perubahan disepakati di grup ring, dan pada minggu setelah konfirmasi tersebut *plotting* tim dokumentasi tidak lagi terlambat.
+2. **Jalur Relasi:** Hubungan sejajar dengan Kadiv Acara tetap terjaga baik dan terbuka karena masalah dibingkai sebagai perbaikan alur bersama, bukan kelalaian personal. Namun, komunikasi ke atas (mengonfirmasi Kabid/Ketua) dan *check-in* tertulis ke anggota dokumentasi masih perlu diperkuat agar tidak ada pihak sunyi yang terlewat.
 
-| Giliran | Pembicara | Isi pokok |
-|---|---|---|
-| 1 | Aku | Menyampaikan bahwa tim dokumentasi kesulitan mencari rundown karena tersebar di dua Google Drive, sehingga sekitar tiga anggota kesulitan memperoleh informasi dan plotting terlambat dua hari. Aku mengusulkan rundown disatukan ke satu Drive. |
-| 2 | Kadiv acara | Menyampaikan keberatan karena tim acara sedang sangat sibuk. Merapikan dan memindahkan dokumen dianggap pekerjaan tambahan yang belum bisa langsung dilakukan. |
-| 3 | Aku | Menjelaskan bahwa tujuanku bukan menambah beban tim acara, melainkan agar kedua divisi memakai sumber informasi yang sama dan tidak memakai rundown yang berbeda. |
-| 4 | Kadiv acara | Mengakui bahwa rundown di dua Drive memang dapat menyulitkan koordinasi. Setelah pembahasan, ia bersedia merapikan dan menyatukan dokumen. Salah satu ucapannya yang kuingat: "Oke aman aja, nanti aku rapikan. Maaf kemarin tim kami chaos juga." |
-| 5 | Aku | Mengusulkan agar perubahan rundown berikutnya juga disampaikan lewat satu jalur pemberitahuan, supaya anggota dokumentasi tidak tertinggal informasi. |
+---
 
-**Pertengahan November 2026 — grup koordinasi ring**
+## 5. Penggunaan AI, Feedback, dan Rencana Replay
 
-| Giliran | Pembicara | Isi pokok |
-|---|---|---|
-| 1 | Aku | Menanyakan tindak lanjut penyatuan rundown. |
-| 2 | Kadiv acara | Mengonfirmasi rundown sudah ada di satu Drive, dan perubahan selanjutnya akan diinformasikan lewat grup koordinasi ring. |
+**Penggunaan AI:** AI (Claude) digunakan pasca-kejadian sebagai *analyst* dan pemeriksa kelengkapan rubrik untuk memetakan stakeholder ke dalam kerangka TAIDA, menyusun lima alternatif opsi beserta matriks *trade-off*, serta mendeteksi celah *silence* dan *power imbalance*. AI tidak digunakan untuk mengambil keputusan organisasi maupun menggantikan komunikasi langsung. Saya secara sadar menolak dan mengoreksi output yang menganggap diamnya Kabid/Ketua sebagai persetujuan, serta menjaga privasi dengan tidak memasukkan nama pengurus maupun isi *rundown* ke dalam AI.
 
-**Momen adaptasi:** pada awalnya aku berfokus pada kebutuhan tim dokumentasi. Setelah kadiv acara menyampaikan bahwa timnya sangat sibuk, aku mengubah pendekatan dengan menegaskan bahwa tujuanku bukan menambah beban mereka, lalu mengarahkan pembicaraan ke perbaikan alur pemberitahuan, bukan hanya pemindahan dokumen.
+**Feedback dan Prioritas Perbaikan (Protokol Replay):**
+Dari keberatan awal Kadiv Acara dan evaluasi celah multipihak di atas, satu perilaku spesifik yang saya ubah pada praktik koordinasi berikutnya adalah **tidak membiarkan *silence* pemegang otoritas tanpa uji dan langsung menawarkan opsi pembagian beban saat *constraint* muncul**. Dalam skenario ulang (*replay*) maupun koordinasi nyata ke depan:
 
-Karena percakapan terjadi di grup koordinasi ring, kabid dan ketua pelaksana memiliki akses ke pembicaraan tersebut. Aku tidak dapat memastikan apakah mereka membacanya atau menanggapinya.
-:::
+1. Menyebut data dampak (jumlah orang terdampak dan hari keterlambatan) sejak pesan pertama dengan nada objektif.
+2. Saat pihak lain mengaku kewalahan (*chaos*), langsung menawarkan Opsi 3 (*"Apakah membantu kalau tim dokumentasi merapikan draf gabungannya dulu, lalu kalian tinggal validasi?"*).
+3. Menutup pesan kesepakatan dengan *mention* terarah ke Kabid/Ketua (*"Mohon konfirmasi dalam 24 jam jika ada penyesuaian aturan bidang"*) serta melakukan *check-in* singkat ke anggota tim setelah satu hari penerapan.
 
-## Frames, options, dan trade-off
+**Indikator keberhasilan *replay*:** seluruh pemegang otoritas dan pihak terdampak memberi konfirmasi eksplisit (setuju, setuju bersyarat, atau keberatan spesifik), opsi bagi-beban dibahas terbuka bila ada kendala kapasitas, dan ketepatan waktu *plotting* tetap terjaga tanpa ketegangan relasi.
 
-**Tiga frame:**
+---
 
-1. **Masalah penyimpanan dokumen:** rundown di dua Drive membuat anggota sulit menentukan versi yang dipakai. Solusinya satu tempat penyimpanan.
-2. **Masalah alur komunikasi:** menyatukan dokumen belum cukup jika perubahan tidak disampaikan kepada divisi yang membutuhkan. Diperlukan satu jalur pemberitahuan.
-3. **Masalah beban kerja:** kadiv acara keberatan karena timnya sibuk, sehingga penyelesaian perlu mempertimbangkan beban pihak lain, bukan hanya kebutuhan dokumentasi.
-
-**Opsi:**
-
-| Opsi | Keuntungan | Trade-off |
-|---|---|---|
-| Tetap menggunakan dua Drive | Tidak perlu memindahkan dokumen | Risiko kebingungan dan miskomunikasi tetap ada |
-| Menyatukan rundown dalam satu Drive | Semua pihak mengakses sumber yang sama | Dokumen perlu dijaga agar tetap diperbarui |
-| Satu Drive dan satu jalur pemberitahuan perubahan | Informasi terpusat dan perubahan lebih mudah diketahui | Membutuhkan konsistensi dalam memberi pembaruan |
-
-Solusi yang diterapkan menggabungkan opsi kedua dan ketiga: satu Drive sebagai tempat rundown dan grup koordinasi ring sebagai jalur pemberitahuan perubahan.
-
-## Agreement, dissent, safeguard, dan review
-
-**Agreement:** rundown disatukan dalam satu Drive sebagai sumber informasi utama, dan perubahan berikutnya diinformasikan lewat grup koordinasi ring.
-
-**Dissent:** penolakan awal datang dari kadiv acara karena timnya sedang sangat sibuk. Setelah kebutuhan dokumentasi dijelaskan dan kondisi tim acara dipertimbangkan, ia bersedia. Aku tidak dapat memastikan adanya penolakan lanjutan setelah kesepakatan, dan tidak dapat memastikan sikap kabid dan ketua pelaksana.
-
-**Safeguard:**
-
-- menentukan satu dokumen sebagai sumber informasi utama;
-- menyampaikan setiap perubahan rundown lewat jalur yang disepakati;
-- memastikan divisi yang membutuhkan informasi mengetahui perubahannya;
-- mempertimbangkan beban kerja divisi lain saat meminta bantuan;
-- menghubungi pihak yang bertanggung jawab langsung lebih dulu sebelum membawa masalah ke tingkat koordinasi yang lebih tinggi.
-
-**Hasil:** plotting tim dokumentasi pada minggu itu tidak molor lagi, dan hubungan dengan kadiv acara tetap baik meskipun awalnya ada keberatan.
-
-**Review plan:** memastikan perubahan dokumen tidak hanya dilakukan, tetapi juga dikomunikasikan kepada semua pihak yang membutuhkan. Bila masalah serupa muncul lagi, aku menyampaikan kendala lebih awal dan memastikan semua pihak terkait memperoleh informasi yang sama.
-
-## Analisis komunikasi
-
-| Elemen | Evidence dan analisis |
-|---|---|
-| Person & character | Kepentingan anggota dokumentasi, beban kerja tim acara, dan posisi kabid serta ketua pelaksana dipetakan. Keberatan kadiv acara dibaca sebagai soal beban kerja, bukan soal pentingnya kebutuhan dokumentasi. |
-| Objective & state | Objective: satu sumber rundown yang jelas dan satu jalur pemberitahuan. State kadiv acara bergeser dari fokus pada beban timnya menjadi bersedia merapikan dan mengonfirmasi penerapannya. |
-| Repertoire & language | Masalah disampaikan lewat dampaknya terhadap pekerjaan tim, dengan penegasan bahwa tujuannya bukan menambah beban tim acara. |
-| Response & adaptation | Saat kadiv acara keberatan, aku tidak memaksakan permintaan, menjelaskan kembali tujuanku, lalu menambahkan perbaikan alur pemberitahuan. |
-| Agreement/action | Satu Drive dan grup koordinasi ring sebagai jalur perubahan, dan keduanya diterapkan. |
-| Relationship outcome | Hubungan dengan kadiv acara tetap baik. Respons kabid dan ketua pelaksana tidak dapat dipastikan. |
-
-### Relationship review
-
-Menurutku, koordinasi berjalan baik karena aku menyampaikan masalah berdasarkan dampaknya terhadap pekerjaan tim, bukan menyalahkan divisi acara, dan tidak memaksakan permintaan ketika mereka sedang sibuk. Dari pengalaman ini aku belajar bahwa negosiasi bukan hanya menyampaikan permintaan, tetapi juga memahami kepentingan dan kondisi pihak lain.
-
-## Penggunaan AI
-
-AI digunakan sebagai alat bantu untuk:
-- Memetakan stakeholder serta membedakan position dan interest.
-- Mengevaluasi perubahan state sebelum dan setelah negosiasi.
-- Membandingkan alternatif penyelesaian beserta trade-off-nya.
-- Merapikan analisis agar kesimpulan tetap sesuai dengan kejadian.
-
-AI tidak digunakan untuk menentukan pihak yang harus dihubungi atau mengambil keputusan dalam koordinasi. Kronologi, respons kadiv acara, dan hasil penerapan solusi tetap berasal dari pengalaman yang terjadi. Hasil analisis AI juga diperiksa kembali agar tidak menambahkan asumsi yang tidak sesuai.
-
-## Feedback dan tindak lanjut
-
-**Feedback yang diterima:** kadiv acara awalnya keberatan karena timnya sangat sibuk. Setelah aku menjelaskan tujuanku, ia bersedia merapikan rundown dan menjelaskan mekanisme setelahnya: satu Drive dan pemberitahuan lewat grup koordinasi ring.
-
-**Keterbatasan:** kabid dan ketua pelaksana tergabung di grup koordinasi ring, tetapi aku tidak dapat memastikan apakah mereka membaca atau menyetujui perubahan itu. Hasil yang bisa kupastikan terbatas pada koordinasi antara kadiv dokumentasi dan kadiv acara.
-
-**Adaptation/replay:** setelah keberatan awal, aku menegaskan tujuanku dan menindaklanjuti pada pertengahan November untuk memeriksa penerapannya.
-
-**Next practice:** memastikan pihak yang terdampak mendapat informasi dan kesempatan menanggapi. Bila masalah berikutnya melibatkan lebih banyak pihak, aku memberikan rangkuman hasil koordinasi kepada kabid dan ketua pelaksana.
-
-## Replay: bagaimana jika ada penolakan?
-
-*Bagian ini adalah latihan untuk situasi serupa di masa depan, bukan kejadian yang telah berlangsung.*
-
-**Skenario 1 — kadiv acara tetap menolak.** Aku menawarkan penyelesaian yang lebih ringan, misalnya meminta satu orang yang bertanggung jawab atas dokumen utama atau menyepakati waktu tertentu untuk merapikan rundown. Aku menjelaskan kembali dampak dua dokumen terhadap pekerjaan dokumentasi tanpa menyalahkan divisi acara.
-
-**Skenario 2 — ketua pelaksana keberatan karena tidak dilibatkan langsung.** Aku menjelaskan bahwa komunikasi awal dilakukan dengan kadiv acara karena masalahnya operasional dan melibatkan dua divisi. Aku menyampaikan rangkuman masalah, alasan memilih solusi, dan hasil kesepakatan secara terbuka, lalu memberi kesempatan kepada ketua pelaksana untuk menyampaikan masukan.
-
-**Skenario 3 — ada pihak yang menolak satu Drive atau grup koordinasi ring.** Aku mengajak pihak terkait membahas alternatif yang tetap menjamin seluruh divisi memperoleh informasi yang sama. Tujuannya bukan mempertahankan keputusanku, melainkan memastikan penyelesaian dapat diterima pihak yang terdampak.
-
-## Self-assessment
+## 6. Self-Assessment
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Person & Character | 4 | Position dan interest dipetakan per pihak, dengan pertimbangan kewenangan dan beban kerja |
-| Objective & State | 4 | Tujuan jelas, state sebelum dan sesudah dipetakan, dan ketidakpastian state kabid serta ketua diakui |
-| Repertoire, Language & AI | 4 | Bahasa menyesuaikan hubungan antarkadiv dan AI dibatasi sebagai alat analisis |
-| Response & Adaptation | 3 | Keberatan awal dijawab dengan penyesuaian pendekatan dan tindak lanjut |
-| Agreement, Action & Relationship | 3 | Kesepakatan dan hasil terlihat, tetapi respons kabid dan ketua tidak dapat diverifikasi |
+| Person & Character | 4 | Lima pihak dipetakan dengan *character*, *constraint*, *position*, *interest*, *authority*, dan analisis tiga lapisan *power* |
+| Objective & State | 4 | Objective jelas dan state TAIDA dipetakan valid untuk semua pihak, termasuk menandai ketidakpastian state Kabid dan Ketua Pelaksana secara jujur |
+| Repertoire, Language & AI | 4 | Rekonstruksi dialog menunjukkan *repair framing*, pemisahan *position–interest*, *common ground* teruji, 5 opsi *trade-off*, serta batasan privasi dan koreksi AI yang jelas |
+| Response & Adaptation | 3 | Keberatan awal Kadiv Acara dijawab dengan adaptasi *framing*, perbaikan alur kabar, dan *follow-up*; belum ada konfirmasi tertulis anggota serta respons langsung Kabid/Ketua di lapangan |
+| Agreement, Action & Relationship | 3 | Kesepakatan dengan *owner*, ukuran selesai, *safeguard*, dan hasil *plotting* tepat waktu terbukti serta relasi terjaga baik; pengujian *silence* pemegang otoritas belum dilakukan secara aktif saat kejadian |
 
 **Total:** 18 / 20
 

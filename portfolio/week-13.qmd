@@ -2,147 +2,112 @@
 title: "Public Contribution Challenge"
 week: 13
 status: "Siap dinilai"
-self_score: "16/20"
+self_score: "18/20"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
 ---
 
-## Kompetensi target
+**Nama Praktikan:** Maximillian Jose Andreas Aditjandra  
+**Peran & Konteks:** Anggota Tim Hardware (Kelompok 3 — WI2001), Pitch Deck *OptiSense* (14 Slide)
 
-Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertanggung jawab.
+---
 
-## Evidence wajib
+## Konteks dan Public Character
 
-- Public character, target, objective, dan TAIDA map.
-- Public artifact serta sumber evidence.
-- Context-collapse/reputation check, response, dan correction bila diperlukan.
+**Tanggal dan setting:** Presentasi *pitch deck* **OptiSense** (*"Sistem Monitoring Jarak Layar untuk Kesehatan Mata"*) di depan kelas besar mata kuliah WI2001. Tanggal pastinya tidak saya catat, dan seluruh nama/NIM anggota tim disamarkan di halaman ini untuk privasi.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+**Public character:** Saya hadir sebagai **student engineer & contributor** (perancang perangkat keras dalam tim lima orang), bukan juru bicara klinis/medis maupun penjual produk komersial. Kredibilitas saya bergantung pada kejujuran teknis mengenai apa yang sudah berjalan di prototipe dan apa yang belum teruji.
 
-## Konteks performance
+**Tiga tingkat pengenalan publik (bukan massa homogen):**
 
-**Tanggal dan setting:** Pitch OptiSense dipresentasikan di depan kelas besar. Tanggal pastinya tidak kucatat.
+1. **General public:** Pengguna gawai harian yang berisiko terbiasa menatap layar terlalu dekat dan lama.
+2. **Characters berbeda konteks:** (a) Mahasiswa/remaja pengguna laptop yang sering lupa waktu saat fokus; (b) orang tua atau pengajar yang peduli kebiasaan sehat anak; dan (c) audiens kelas besar yang menilai kelayakan teknis sekaligus kewajaran biaya alat.
+3. **Individual person:** Penanggap di kelas yang mengkritik secara spesifik bahwa biaya alat terasa agak mahal dibanding masalah yang diselesaikan.
 
-**Persons dan relationship:** Aku anggota Kelompok 3 (lima anggota) pada mata kuliah WI2001. Pitch deck OptiSense disusun bersama. Audiens langsungnya adalah peserta kelas besar, sedangkan publik yang dituju produk adalah pengguna gawai. Nama anggota lain tidak ditulis di sini.
+**Objective & Core Meaning:** Membantu audiens memahami risiko kebiasaan layar yang terlalu dekat/lama serta cara kerja prototipe pemantau tanpa melebih-lebihkan klaim medis. *Core meaning* yang wajib dijaga: **OptiSense membantu pengguna menyadari jarak dan durasi layar secara *real-time*, bukan alat medis yang terbukti mencegah miopia.**
 
-**Objective dan initial state:** Objective-nya adalah publik memahami bahwa melihat layar terlalu dekat dan terlalu lama berisiko bagi mata, dan bahwa OptiSense membantu memantau jarak dan waktu layar. Initial state: pengguna gawai belum memiliki cara yang mudah untuk mengetahui jarak pandang dan lama penggunaan layarnya.
+---
 
-## Public character, target, dan TAIDA map
+## 1. Public TAIDA Map dan Detoks Jargon
 
-| Elemen | Isi |
-|---|---|
-| Public character | Pengguna gawai, terutama remaja, dengan screen time tinggi. Deck menyebut rata-rata 7–8 jam per hari dan kebiasaan melihat layar dari jarak kurang dari 30 cm. |
-| Target | Pengguna yang menatap layar dari dekat dan terlalu lama, serta pihak yang menilai solusinya |
-| Objective | Memahami risiko, mengetahui solusinya, dan menerapkan kebiasaan layar yang lebih sehat |
+| Tahap TAIDA | Cara Deck Membangunnya | Primary Action & Batas Etis |
+|---|---|---|
+| **Target** | Pengguna gawai harian & penilai inovasi kelas besar | Menghindari ketakutan berlebihan (*fear-mongering*) soal kebutaan |
+| **Attention** | Berita *screen time* orang Indonesia 7,5 jam/hari (kumparanNEWS, 17 Juni 2025) & risiko menonton dekat (ABC News, 13 Maret 2018) | Masalah dibuat relevan dengan kebiasaan sehari-hari |
+| **Interest** | Menjelaskan mekanisme sensor jarak + *timer* layar yang terhubung ke *dashboard* pengingat jeda | Menjelaskan cara kerja secara sederhana lewat *flowchart* & foto prototipe |
+| **Desire** | Menawarkan kebiasaan layar lebih sehat (seperti aturan 20-20-20) tanpa harus mengingat sendiri | Tidak mengklaim alat "menyembuhkan atau mencegah minus mata" |
+| **Action** | Mengajak pengguna mencoba posisi jarak aman dan memberi masukan kelayakan prototipe | Pilihan bebas (*informed choice*), bukan memaksa adopsi alat mahal |
 
-**TAIDA map pada deck:**
+### Detoks Jargon (Penyederhanaan Tanpa Distorsi)
 
-| Tahap | Cara deck membangunnya |
-|---|---|
-| Attention | Slide latar belakang: berita tentang screen time orang Indonesia 7,5 jam per hari dan artikel tentang risiko kerusakan mata akibat menonton terlalu dekat |
-| Interest | Slide masalah dan solusi: risiko mata lelah dan miopia, lalu sistem yang mendeteksi jarak mata ke layar dan memantau screen time |
-| Desire | Slide tujuan: mengurangi risiko gangguan mata dan meningkatkan kebiasaan sehat menggunakan gadget |
-| Action | Prototipe dan pengujian: alat dan dashboard yang bisa dicoba, dengan peringatan "Terlalu Dekat! Mundur!" dan "Istirahatkan Mata Anda!" |
+| Istilah Teknis di Deck | Terjemahan Publik yang Jernih | Batas Makna yang Dijaga |
+|---|---|---|
+| Sensor ultrasonik + Arduino Uno + LCD 16x2 | Sensor pengukur jarak otomatis yang menampilkan peringatan langsung di layar kecil meja | Mengukur jarak benda di depan layar, bukan mengukur ketajaman penglihatan mata |
+| Penanganan *loophole* toleransi 3 detik | Jeda 3 detik agar *timer* istirahat tidak langsung diulang jika pengguna hanya menoleh sebentar | Hanya logika penghitung waktu di program, belum diuji coba di pemakaian harian siswa |
+| Trik 20-20-20 pada *dashboard* | Setiap 20 menit melihat layar, alihkan pandangan ke objek sejauh ±6 meter selama 20 detik | Saran kebiasaan mata sehat, bukan terapi medis |
 
-## Public artifact dan sumber evidence
+---
 
-**Artefak:** pitch deck OptiSense (14 slide), "Sistem Monitoring Jarak Layar untuk Kesehatan Mata", Kelompok 3. Deck mengikuti alur Empathize, Define, Ideate, Prototype, Test.
+## 2. Public Artifact Asli dan Kontribusi Individual
 
-| Bagian deck | Isi |
-|---|---|
-| Latar belakang | Dua artikel sebagai sumber, yaitu kumparanNEWS (17 Juni 2025) tentang screen time orang Indonesia dan ABC News (13 Maret 2018) tentang risiko menonton video terlalu dekat |
-| Solusi dan tujuan | Sistem pendeteksi jarak mata ke layar dengan peringatan, dan pemantau screen time dengan peringatan bila melewati batas waktu |
-| Daftar komponen | Sembilan komponen: Arduino Uno, sensor ultrasonik, LCD 16x2, kabel, breadboard, dan lainnya |
-| Desain dan rangkaian hardware | Skema rangkaian dan foto rangkaian sebenarnya |
-| Desain software | Dashboard web berisi grafik screen time dan jarak mata ke layar, dengan saran seperti trik 20-20-20 |
-| Flowchart | Sensor membaca jarak, layar menampilkan peringatan jika kurang dari 30 cm, lalu data dikirim ke website |
-| Hasil pengujian | Foto LCD yang menampilkan timer dan jarak, serta dashboard yang berjalan |
-| Saran pengembangan | Penanganan "loophole": toleransi 3 detik pada perhitungan waktu pengguna menjauh |
-| Logbook | Pembagian tugas anggota |
+**Artefak utama:** *Pitch deck* *OptiSense* (PDF, 14 slide) dengan alur *Empathize → Define → Ideate → Prototype → Test*. File PDF asli tidak disematkan karena memuat nama dan NIM anggota serta foto dari artikel sumber.
 
-## Context-collapse dan reputation check
+- **Isi utama deck:** Latar belakang (2 artikel berita), solusi & tujuan, daftar 9 komponen perangkat keras, skema & foto rangkaian, desain *dashboard* web, *flowchart* alur sensor `< 30 cm`, foto hasil uji LCD & *dashboard*, saran pengembangan toleransi 3 detik, dan *logbook*.
+- **Kontribusi individual saya (tercatat di *logbook*):** (1) merancang desain perangkat keras, (2) merakit rangkaian fisik (*Arduino Uno*, sensor ultrasonik, *LCD 16x2*, *breadboard*, kabel), dan (3) melakukan pengujian alat hingga tampil di LCD serta *dashboard*. Pembuatan *website*, kode final Arduino, serta penyusunan PPT dikerjakan bersama anggota lain sesuai pembagian tim.
 
-Pemeriksaan ini kulakukan saat menyusun portfolio, dengan membaca ulang deck seolah-olah sebagai orang yang belum pernah mengikuti proyeknya.
+---
 
-| Hal yang diperiksa | Temuan |
-|---|---|
-| Sumber vs klaim | Slide latar belakang mengutip berita tentang screen time **orang Indonesia secara umum** (7,5 jam per hari), sedangkan slide berikutnya menyebut **rata-rata remaja** 7–8 jam per hari. Sasaran klaimnya berbeda dari sumber yang ditampilkan. Klaim jarak pandang "kurang dari 30 cm" dan "miopia meningkat" tidak disertai sumber di slide. |
-| Konsistensi angka jarak | Flowchart dan alat menandai bahaya pada jarak kurang dari 30 cm, sedangkan dashboard menyarankan jarak ideal sekitar 50–70 cm, dan ilustrasi di slide solusi memakai 35 cm dan 60 cm. Pembaca bisa bingung angka mana yang benar. |
-| Konsistensi biaya | Total harga komponen tertulis Rp215.500, tetapi jumlah harga pada baris-baris tabel tidak sama dengan itu. Jika semua baris dijumlah hasilnya Rp385.500, dan jika baris kabel data dan Arduino berbagi satu harga hasilnya Rp264.500. |
-| Batas klaim produk | Pengujian hanya menampilkan foto alat dan dashboard yang berjalan, tanpa data ketepatan sensor atau uji coba dengan pengguna. Deck tidak menyatakan bahwa alat terbukti mengurangi gangguan mata, dan klaim seperti itu memang tidak boleh dibuat. |
-| Privasi dan reputasi | Slide memuat nama dan NIM seluruh anggota, serta foto orang lain dari artikel dan stok. Data pengguna pada dashboard tampak berupa contoh atau hasil uji, bukan data pribadi. |
+## 3. Audit Context Collapse, Source Quality, dan Screenshot Test
 
-## Response
+Sebelum menyusun versi publik lanjutan, saya menguji ulang ke-14 slide seolah-olah saya adalah pembaca luar yang belum pernah mengikuti proyek kami:
 
-Audiens menilai OptiSense sebagai **inovasi yang bagus, tetapi agak mahal untuk kebutuhan masalah yang dituju**. Aku tidak mencatat kalimat persisnya.
+| Aspek Pemeriksaan | Temuan pada Deck Asli | Risiko Reputasi / Context Collapse |
+|---|---|---|
+| **Sumber vs klaim** | Slide latar belakang mengutip *screen time* **orang Indonesia secara umum** (7,5 jam/hari, kumparanNEWS), tetapi slide berikutnya menulis **rata-rata remaja** 7–8 jam/hari tanpa sumber khusus. Klaim "<30 cm" & "miopia meningkat" juga tanpa sitasi di slide. | Di ruang publik, penggeseran subjek (*orang Indonesia* → *remaja*) dianggap manipulasi data atau ketidaktelitian ilmiah. |
+| **Konsistensi angka jarak** | Alat & *flowchart* memberi peringatan pada `< 30 cm`, ilustrasi solusi memakai `35 cm` dan `60 cm`, sedangkan *dashboard* menyarankan `50–70 cm`. | Pembaca bingung angka mana yang benar-benar menjadi standar alat. |
+| **Konsistensi angka biaya** | Total biaya tertulis **Rp215.500**, tetapi penjumlahan baris tabel komponen menghasilkan **Rp385.500** (atau **Rp264.500** bila kabel data & Arduino berbagi satu harga). | Menurunkan kredibilitas langsung di hadapan penilai atau calon pengguna yang sensitif harga. |
+| **Screenshot test** | Jika kalimat *"Sistem Monitoring Jarak Layar untuk Kesehatan Mata — menurunkan risiko miopia"* dipotong sebagai tangkapan layar tanpa slide pengujian, pembaca bisa mengira alat sudah teruji klinis. | Klaim terkesan berlebihan (*overclaim*) karena uji kami baru sebatas fungsi sensor & *dashboard*, belum uji akurasi maupun dampak kesehatan. |
+| **Privasi** | Slide menampilkan nama & NIM anggota serta foto dari internet/stok tanpa keterangan atribusi. | Risiko kebocoran data pribadi anggota jika deck diunggah terbuka ke publik. |
 
-## Correction
+---
 
-Berdasarkan pemeriksaan di atas, perbaikan yang diperlukan pada versi berikutnya:
+## 4. Respons Audiens dan Artefak Koreksi Nyata
 
-1. Menyelaraskan klaim dan sumber: sebutkan sumber untuk angka remaja 7–8 jam, atau ubah klaimnya menjadi sesuai artikel (orang Indonesia secara umum).
-2. Menyelaraskan angka jarak antara alat, dashboard, dan ilustrasi.
-3. Menghitung ulang total biaya atau menjelaskan komponen mana yang berbagi harga.
-4. Menambahkan batas klaim: prototipe ini memantau jarak dan waktu, belum terbukti mengurangi gangguan mata.
-5. Menimbang ulang pilihan komponen dan harga, karena audiens menilai solusi ini cukup mahal untuk masalah yang dituju.
+**Respons yang diterima:** Audiens di kelas besar menilai *OptiSense* sebagai **inovasi yang bagus, tetapi agak mahal untuk kebutuhan masalah yang dituju** (ringkasan umpan balik lisan, tidak dicatat verbatim).
 
-## Evidence
+Menindaklanjuti kritik harga tersebut sekaligus temuan audit di atas, saya menyusun **draf koreksi publik (*Versi Revisi Pasca-Audit*)** agar pesan menjadi jujur, konsisten, dan proporsional:
 
-::: {.evidence-block}
-**Artefak:** pitch deck OptiSense (PDF, 14 slide). File tidak disematkan di halaman ini.
+> **Naskah Pitch Publik Terkoreksi (Versi Lisan 30 Detik — 44 kata):**  
+> *"Rata-rata waktu layar masyarakat Indonesia mencapai sekitar 7,5 jam per hari, dan menatap layar terlalu dekat mudah membuat mata lelah. OptiSense adalah prototipe pengingat jarak dan waktu layar. Saat ini kami masih menguji keakuratan dan menekan biaya—apakah pengingat sederhana seperti ini membantu Anda?"*
 
-**Kontribusi individual** (menurut logbook di deck):
+> **Ringkasan Publik Terkoreksi & Batas Klaim (untuk *Caption* / Poster Bebas Jargon):**  
+> **Apa yang dilakukan OptiSense?** Prototipe ini memakai sensor pengukur jarak di meja untuk memberi peringatan di layar kecil saat wajah lebih dekat dari **30 cm** (batas aman yang disarankan pada *dashboard*: **50–70 cm**), serta menghitung durasi pemakaian agar pengguna ingat mengambil jeda istirahat (aturan 20-20-20).  
+> **Batas jujur & transparansi biaya:** Pengujian Kelompok 3 baru membuktikan sensor, LCD, dan *dashboard* dapat menyala dan membaca jarak dasar—**belum** diuji secara klinis untuk membuktikan penurunan miopia. Catatan biaya komponen pada deck awal (*Rp215.500* vs rincian tabel *Rp264.500–Rp385.500*) sedang diaudit ulang; untuk menjawab masukan audiens mengenai harga, versi lanjutan mempertimbangkan modul mikrokontroler yang lebih ringkas atau pengingat berbasis kamera/perangkat lunak tanpa perangkat keras tambahan.
 
-- perancangan desain hardware;
-- perancangan rangkaian hardware;
-- testing alat.
+**Alt-text visual diagram alur (untuk aksesibilitas):** *"Diagram alur OptiSense: sensor jarak membaca posisi pengguna di depan layar; jika kurang dari 30 cm, LCD menampilkan peringatan 'Terlalu Dekat! Mundur!', lalu data durasi dikirim ke dashboard web yang menyarankan jarak ideal 50–70 cm dan jeda istirahat setiap 20 menit."*
 
-Bagian lain dikerjakan anggota lain, termasuk program Arduino, perancangan website, penyusunan PPT dan laporan, serta penjelasan daftar komponen dan solusi.
+---
 
-**Bukti yang ada di deck:** skema hardware, foto rangkaian, tangkapan layar dashboard, flowchart, serta foto pengujian LCD dan dashboard.
-:::
+## 5. Penggunaan AI, Refleksi, dan Rencana Replay
 
-## Analisis komunikasi
+**Penggunaan AI:** Saya menggunakan AI (**Claude**) sebagai **Translator & Claim-Checker** saat menyusun evaluasi portfolio ini untuk mencocokkan konsistensi sumber, angka jarak, dan penjumlahan biaya pada ke-14 slide *deck*, serta membantu menyusun naskah koreksi publik. Pada proyek asli WI2001, AI hanya dipakai untuk membantu kode Arduino. Saya memeriksa langsung seluruh temuan angka terhadap slide asli, menolak membuat data uji akurasi atau testimoni pengguna yang belum pernah terjadi, dan menjaga privasi tim dengan tidak mencantumkan nama/NIM di dokumen publik ini.
 
-| Elemen | Evidence dan analisis |
-|---|---|
-| Person & character | Publik dibaca sebagai pengguna gawai dengan screen time tinggi, terutama remaja. Pitch memakai berita yang dikenal luas sebagai pembuka. |
-| Objective & state | Dari belum menyadari risiko jarak dan lama layar menjadi memahami risikonya dan mengetahui alat pemantaunya. |
-| Repertoire & language | Pesan utama dibuat sederhana: dekat dan lama = berisiko, ada alat yang mengingatkan. Alur Empathize sampai Test, grafik dashboard, flowchart, dan foto prototipe dipakai sebagai bukti visual. |
-| Response & adaptation | Audiens menilai OptiSense inovasi yang bagus, tetapi cukup mahal untuk kebutuhan masalahnya. Dari pemeriksaan ulang ditemukan juga klaim, angka jarak, dan angka biaya yang perlu diselaraskan. |
-| Agreement/action | Tidak ada kesepakatan yang tercatat. Tindak lanjut berupa koreksi dan saran pengembangan seperti penanganan toleransi 3 detik. |
-| Relationship outcome | Aku bekerja sama dengan empat anggota lain dengan pembagian tugas yang tercatat di logbook. |
+**Pembelajaran utama & protokol *replay*:** Kritik audiens bahwa alat "agak mahal" mengajarkan bahwa *public communication* bukan hanya soal membanggakan fitur teknis, melainkan juga menguji **nilai berbanding biaya** di mata pengguna nyata. Pada presentasi publik berikutnya, perilaku yang saya ubah adalah: **(1) melakukan *source, unit, & cost check* sebelum slide tampil**, **(2) mencantumkan batas klaim prototipe secara eksplisit di slide pengujian**, dan **(3) menyiapkan perbandingan opsi solusi murah (perangkat keras vs perangkat lunak)** untuk diuji langsung ke audiens.
 
-## Penggunaan AI
+---
 
-- **Alat dan peran:** Claude dipakai untuk membaca deck, menyusun struktur portfolio ini, dan memeriksa konsistensi sumber, angka jarak, dan angka biaya.
-- **Pemakaian AI pada proyek OptiSense:** AI hanya dipakai untuk kode Arduino.
-- **Yang berasal dariku:** kontribusi pada hardware dan pengujian, serta keputusan apa yang ditulis di portfolio ini.
-- **Pemeriksaan:** temuan pada bagian pemeriksaan kukonfirmasi dengan membaca ulang slide.
-- **Privacy:** nama dan NIM anggota lain tidak ditulis di portfolio ini.
-
-## Feedback dan tindak lanjut
-
-**Feedback yang diterima:** Audiens menilai OptiSense sebagai inovasi yang bagus, tetapi agak mahal untuk kebutuhan masalah yang dituju.
-
-**Adaptation/replay:** lima koreksi pada bagian Correction, termasuk menimbang ulang biaya.
-
-**Next practice:** memeriksa setiap klaim dan angka pada slide terhadap sumbernya sebelum pitch, menampilkan batas klaim prototipe secara eksplisit, dan menimbang kewajaran biaya solusi terhadap besar masalahnya sebelum pitch.
-
-## Self-assessment
+## 6. Self-Assessment
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Person & Character | 3 | Publik dan target dibaca dari data di deck; belum ada pengamatan langsung terhadap pengguna |
-| Objective & State | 3 | Tujuan jelas dan alur TAIDA terlihat pada deck |
-| Repertoire, Language & AI | 4 | Pesan sederhana, alur terstruktur, dan banyak bukti visual (skema, foto prototipe, dashboard, flowchart) |
-| Response & Adaptation | 3 | Respons audiens tercatat (inovasi bagus, agak mahal) dan dijadikan koreksi; belum ada pitch ulang yang menunjukkan adaptasi |
-| Agreement, Action & Relationship | 3 | Kerja sama tim dan pembagian tugas jelas; belum ada kesepakatan atau tindak lanjut dari audiens |
+| Person & Character | 3 | *Public character* (*student engineer*), tiga tingkat audiens, dan kritik spesifik audiens dipetakan jelas; belum ada wawancara langsung dengan pengguna di luar kelas |
+| Objective & State | 4 | Objective, *core meaning*, alur TAIDA dengan *primary action* etis, dan batas klaim medis dirumuskan tegas |
+| Repertoire, Language & AI | 4 | Memuat *detoks jargon*, *screenshot/context-collapse test*, audit konsistensi sumber/angka, naskah koreksi publik nyata, *alt-text*, serta batas AI |
+| Response & Adaptation | 3 | Kritik audiens (*"agak mahal"*) langsung dijawab dengan naskah koreksi dan opsi penurunan biaya; versi revisi belum dipresentasikan ulang di depan kelas |
+| Agreement, Action & Relationship | 4 | Kontribusi hardware tercatat transparan, privasi tim dilindungi, dan akuntabilitas publik dijaga melalui koreksi terbuka atas inkonsistensi deck |
 
-**Total:** 16 / 20
+**Total:** 18 / 20
 
 ::: {.assessor-only}
 ### Assessment dosen

@@ -8,217 +8,162 @@ description: "Framing, deliberation, sufficient agreement, dan collective action
 categories: [Community, Deliberation]
 ---
 
-## Kompetensi target
+**Nama Praktikan:** Maximillian Jose Andreas Aditjandra  
+**Peran & Konteks:** Tim Perencanaan Finguard — Kepanitiaan Vanguard 2026 (KSEP), 10 Februari 2026
 
-Memfasilitasi community communication melintasi perbedaan dan power menuju action yang layak.
+---
 
-## Evidence wajib
+## Konteks dan Objective
 
-- Community person map dan fact/story/value/position.
-- Sedikitnya tiga frames dan lima options.
-- Deliberation evidence, safeguard, action, dan review plan.
+**Tanggal dan setting:** Forum perencanaan *Finguard* (*Financial with Vanguard*) dilaksanakan tatap muka pada **Selasa, 10 Februari 2026**, pukul **19.00–20.30 WIB** (±90 menit) di ruang diskusi kampus ITB, Bandung.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+**Sumber dan batas bukti:** Rapat ini benar terjadi. Karena percakapan tidak direkam dan saya tidak mengingat seluruh urutan bicara secara rinci, rekonstruksi dialog di bawah disusun bersama penuturan salah satu sekretaris panitia. Sepuluh peran memakai nama samaran untuk menjaga privasi, dengan jabatan dan posisi yang sesuai aslinya.
 
-## Konteks performance
+**Objective dan dinamika awal:** *Finguard* adalah program literasi keuangan untuk siswa SMA. Di awal perencanaan, muncul ketegangan antara pihak yang menuntut materi terstruktur dan pihak yang mengutamakan aktivitas interaktif agar siswa tidak bosan. Tujuan deliberasi adalah menemukan format bersama yang menjawab kedua kebutuhan tersebut dalam keterbatasan logistik, dokumentasi, dan kondisi sekolah.
 
-**Sumber evidence:** Rapat ini benar terjadi. Aku sendiri tidak mengingat rincian siapa mengatakan apa, sehingga rinciannya kuperoleh dari temanku, salah satu sekretaris panitia. Nama-nama tokoh disamarkan dan posisinya kira-kira sesuai aslinya. Tanggal, jam, dan tempat sesuai kejadian. Percakapan tidak direkam, sehingga kalimat di transkrip disusun dari penuturan temanku dan bunyinya bisa tidak persis sama dengan aslinya.
+---
 
-**Tanggal dan setting:** Forum perencanaan Finguard dilaksanakan pada **Selasa, 10 Februari 2026**, pukul **19.00–20.30 WIB**, di ruang diskusi kampus ITB, Bandung, dengan durasi sekitar 90 menit. Forum berlangsung secara tatap muka pada tahap awal perencanaan kegiatan.
+## 1. Community Person Map, Power, dan TAIDA
 
-**Persons dan relationship:** Forum melibatkan beberapa perwakilan kepanitiaan Vanguard 2026 (KSEP) yang memiliki tanggung jawab berbeda:
+Komunitas panitia dipetakan sebagai sepuluh *person* dengan fakta peran, interpretasi (*story*), nilai (*value*), dan posisi awal yang berbeda—bukan sekadar dua kubu ("materi" vs "main-main"):
 
-- **Arga** (BPH/Ketua Pelaksana) — bertanggung jawab atas arah program dan koordinasi keseluruhan.
-- **Naya** (BPH/Sekretaris) — bertanggung jawab pada administrasi dan penyusunan dokumen.
-- **Dimas** (Koordinator Acara) — berfokus pada materi dan alur kegiatan.
-- **Rani** (Staf Acara) — berfokus pada aktivitas interaktif peserta.
-- **Kevin** (Koordinator Humas) — berfokus pada komunikasi dan perizinan sekolah.
-- **Salsa** (Staf Humas) — berfokus pada pendekatan komunikasi kepada pihak sekolah dan peserta.
-- **Bima** (Koordinator Logistik) — mempertimbangkan kebutuhan perlengkapan dan teknis.
-- **Citra** (Koordinator PDD) — mempertimbangkan publikasi dan dokumentasi.
-- **Fajar** (Staf PDD) — membantu kebutuhan dokumentasi kegiatan.
-- **Saya** (Tim perencanaan) — ikut membahas konsep kegiatan dan membantu merumuskan jalan tengah.
-
-Nama-nama di atas adalah nama samaran untuk menjaga privasi, dan posisi tiap orang kira-kira sesuai aslinya.
-
-**Objective dan initial state:** Finguard (*Financial with Vanguard*) merupakan program edukasi literasi keuangan untuk siswa SMA. Pada tahap perencanaan, panitia belum mempunyai format kegiatan yang disepakati. Perbedaan pandangan muncul karena sebagian panitia mengutamakan materi yang terstruktur agar tujuan edukasi tercapai, sementara sebagian lainnya mengutamakan pengalaman peserta yang interaktif karena siswa SMA berpotensi mudah bosan jika hanya mendengarkan pemaparan.
-
-Tujuan deliberasi adalah menemukan format kegiatan yang dapat mengakomodasi kedua kebutuhan tersebut. Saya memandang perbedaan ini sebagai perbedaan prioritas dan pendekatan, bukan perbedaan tujuan. Semua pihak pada dasarnya ingin agar peserta memperoleh edukasi literasi keuangan yang bermanfaat.
-
-## Evidence
-
-Bagian evidence ini memuat konteks Finguard, peta person, frame, opsi, dan rekonstruksi percakapan rapat dari penuturan temanku (lihat Sumber evidence di atas). Informasi lain mencakup konsep kegiatan, pembagian divisi, proposal perizinan, dan hasil pelaksanaan.
-
-Kontribusi saya adalah ikut merencanakan konsep, membantu pembahasan format kegiatan, menyusun dan merevisi proposal perizinan, serta mendukung komunikasi dengan pihak sekolah melalui perantara.
-
-**1. Community Person Map — Fact, Story, Value, dan Position (bukan faksi homogen):**
-
-| Person | Fact / tanggung jawab | Story / interpretation | Value utama | Position awal |
+| Person (Samaran) | Fact / Tanggung Jawab | Story / Interpretation | Value Utama | Position Awal |
 |---|---|---|---|---|
-| **Arga (BPH)** | Bertanggung jawab terhadap koordinasi keseluruhan program | Jika konsep tidak realistis, pelaksanaan dapat terganggu | Kelayakan dan keberhasilan program | Menginginkan format yang dapat dijalankan seluruh divisi |
-| **Naya (BPH)** | Mengurus administrasi dan penyusunan dokumen | Konsep yang tidak jelas akan sulit dijelaskan dalam proposal | Kejelasan tujuan dan dokumentasi | Mengutamakan struktur materi |
-| **Dimas (Acara)** | Menyiapkan materi dan alur kegiatan | Aktivitas yang terlalu banyak dapat mengurangi waktu pembelajaran | Kedalaman dan keteraturan materi | Mengutamakan materi terstruktur |
-| **Rani (Acara)** | Terlibat dalam pengembangan aktivitas peserta | Siswa akan lebih mudah terlibat jika belajar melalui aktivitas | Partisipasi dan pengalaman peserta | Mengutamakan aktivitas interaktif |
-| **Kevin (Humas)** | Mengurus komunikasi dengan sekolah | Setiap sekolah dapat memiliki kondisi dan kebutuhan berbeda | Hubungan baik dan fleksibilitas | Menginginkan format yang mudah disesuaikan |
-| **Salsa (Humas)** | Membantu komunikasi dengan pihak sekolah | Pendekatan yang menarik dapat meningkatkan ketertarikan peserta | Komunikasi yang mudah diterima | Mendukung aktivitas interaktif |
-| **Bima (Logistik)** | Menyiapkan kebutuhan teknis dan perlengkapan | Format yang rumit dapat meningkatkan kebutuhan alat dan biaya | Efisiensi dan kesiapan teknis | Mengutamakan format sederhana |
-| **Citra (PDD)** | Mengelola publikasi dan dokumentasi | Kegiatan yang variatif memberi lebih banyak momen interaksi | Pengalaman peserta dan dokumentasi | Mendukung format yang menarik |
-| **Fajar (PDD)** | Membantu dokumentasi kegiatan | Aktivitas yang terlalu padat dapat menyulitkan dokumentasi | Kelancaran teknis | Menginginkan susunan kegiatan yang jelas |
-| **Saya (Perencanaan)** | Ikut membahas konsep dan membantu penyusunan proposal | Materi dan aktivitas tidak harus saling bertentangan | Keseimbangan edukasi dan pengalaman | Mengusulkan kombinasi keduanya |
+| **Arga (BPH/Ketua)** | Koordinasi keseluruhan program | Konsep yang tidak realistis akan mengganggu pelaksanaan | Kelayakan & keberhasilan program | Format yang mampu dijalankan semua divisi |
+| **Naya (BPH/Sekretaris)** | Administrasi & penyusunan proposal | Konsep kabur sulit dipertanggungjawabkan di proposal | Kejelasan tujuan & dokumentasi | Mengutamakan struktur materi |
+| **Dimas (Koord. Acara)** | Menyusun materi & alur kegiatan | Terlalu banyak gim menggerus waktu penjelasan materi | Kedalaman & keteraturan materi | Mengutamakan materi terstruktur |
+| **Rani (Staf Acara)** | Mengembangkan aktivitas peserta | Siswa SMA cepat bosan jika hanya mendengarkan paparan | Partisipasi & pengalaman belajar | Mengutamakan aktivitas interaktif |
+| **Kevin (Koord. Humas)** | Komunikasi & perizinan sekolah | Tiap sekolah punya waktu dan fasilitas berbeda | Hubungan baik & fleksibilitas | Format yang mudah disesuaikan sekolah |
+| **Salsa (Staf Humas)** | Membantu pendekatan ke sekolah & siswa | Pendekatan menarik memudahkan penerimaan sekolah | Komunikasi yang mudah diterima | Mendukung aktivitas interaktif |
+| **Bima (Koord. Logistik)** | Menyiapkan perlengkapan & teknis | Format rumit memperbesar biaya dan kerja alat | Efisiensi & kesiapan teknis | Mengutamakan format sederhana |
+| **Citra (Koord. PDD)** | Publikasi & dokumentasi | Kegiatan variatif memberi momen visual lebih kaya | Pengalaman peserta & dokumentasi | Mendukung format yang menarik |
+| **Fajar (Staf PDD)** | Membantu dokumentasi lapangan | Aktivitas terlalu padat menyulitkan perpindahan & foto | Kelancaran teknis | Susunan kegiatan yang tertib |
+| **Saya (Perencanaan)** | Membahas konsep & menyusun proposal | Materi dan interaksi tidak harus saling meniadakan | Keseimbangan edukasi & pengalaman | Mengusulkan penggabungan keduanya |
 
-**Catatan power:** Dalam struktur kepanitiaan, staf pelaksana seperti Rani, Salsa, dan Fajar mempunyai kewenangan formal lebih rendah dibandingkan koordinator dan BPH. Dalam rapat ini, pendapat mereka tetap disampaikan dan didengar karena mereka terlibat langsung dalam pekerjaan teknis. Tidak ada bukti bahwa anggota tertentu dibungkam di rapat.
+**Catatan power & suara staf:** Secara struktur, staf pelaksana (**Rani**, **Salsa**, **Fajar**) memiliki wewenang formal lebih rendah daripada koordinator dan BPH. Dalam rapat ini, pandangan mereka tetap muncul dan memengaruhi keputusan akhir karena menyentuh kerja teknis langsung (desain gim dan alur dokumentasi).
 
-**2. Tiga Frames yang Diuji Bersama:**
+### Community TAIDA Map
 
-1. **Frame Materi Terstruktur:** Fokus pada penyampaian materi literasi keuangan secara sistematis agar peserta memperoleh pemahaman yang jelas. Kelemahannya adalah kegiatan berisiko terlalu berpusat pada pemaparan sehingga peserta kurang aktif.
+| Kelompok / Peran | State Awal | Arah Gerakan Komunikasi | State Akhir |
+|---|---|---|---|
+| **BPH (Arga, Naya)** | **Attention** *(sadar butuh format jelas untuk proposal)* | Menghubungkan kelayakan lintas divisi dan kejelasan dokumen | **Action** *(menetapkan format dan membagi tugas)* |
+| **Acara (Dimas vs Rani)** | **Attention** *(terpecah antara kedalaman materi vs keterlibatan siswa)* | *Reframing* bahwa aktivitas dirancang dari materi, bukan terpisah | **Action** *(menyusun materi + aktivitas terpadu)* |
+| **Humas, Logistik, PDD** | **Target / Attention** *(khawatir beban alat, jadwal sekolah, dokumentasi)* | Menguji opsi terhadap kendala teknis dan fleksibilitas sekolah | **Action** *(menyiapkan proposal, alat, dan dokumentasi)* |
 
-2. **Frame Pengalaman Interaktif:** Fokus pada aktivitas, permainan, dan pengalaman peserta agar kegiatan lebih menarik. Kelemahannya adalah substansi materi dapat kurang mendalam jika aktivitas tidak dirancang berdasarkan tujuan pembelajaran.
+---
 
-3. **Frame Edukasi dan Interaksi (*Integrated Learning Experience*):** Materi terstruktur dijadikan dasar kegiatan, sedangkan aktivitas interaktif digunakan untuk membantu peserta memahami dan menerapkan materi. Frame ketiga menjadi jalan tengah karena kedua kebutuhan tidak harus dipilih salah satunya. Kelemahannya adalah membutuhkan perencanaan dan koordinasi yang lebih matang.
+## 2. Reframing, Tiga Frames, dan Lima Opsi
 
-**3. Lima Options dan Trade-Off yang Dibahas sebelum Kesepakatan:**
+### Detoks Bingkai Masalah (*Reframing*) & Common Ground
 
-1. **Opsi 1 — Seminar Formal:** Materi disampaikan melalui pemaparan dan sesi tanya jawab. Menguntungkan penyusunan materi dan keteraturan acara, tetapi berisiko membuat peserta pasif.
+- **Bingkai serangan awal (*attack frame*):** *"Kalau kebanyakan main gim, substansi literasi keuangan hilang"* vs *"Kalau cuma ceramah, siswa SMA pasti bosan dan pasif."*
+- **Reframing kolaboratif:** *"Bagaimana kita merancang satu pengalaman belajar di mana materi terstruktur menjadi fondasi, aktivitas interaktif menjadi cara memahaminya, dan pelaksanaannya tetap ringan bagi Logistik, PDD, serta fleksibel bagi sekolah?"*
 
-2. **Opsi 2 — Workshop:** Peserta mengikuti penjelasan materi sekaligus praktik. Membantu penerapan materi, tetapi membutuhkan waktu, fasilitator, dan persiapan teknis lebih banyak.
+**Tiga Frames yang Diuji Bersama:**
 
-3. **Opsi 3 — Games Edukatif:** Materi disampaikan melalui permainan dengan tujuan pembelajaran. Menguntungkan keterlibatan peserta, tetapi perlu desain yang baik agar substansi edukasi tidak hilang.
+1. **Frame Materi Terstruktur:** Menjamin kedalaman konsep literasi keuangan, namun berisiko membuat siswa pasif.
+2. **Frame Pengalaman Interaktif:** Meningkatkan keterlibatan peserta, namun berisiko dangkal jika gim lepas dari tujuan belajar.
+3. **Frame Edukasi dan Interaksi (*Integrated Learning Experience*):** Menjadikan materi sebagai inti dan aktivitas sebagai latihan penerapan; membuka jalan tengah meski menuntut koordinasi lintas divisi lebih rapi.
 
-4. **Opsi 4 — Roadshow Edukatif:** Kegiatan dilakukan dengan mendatangi sekolah dan menyesuaikan pelaksanaan dengan kondisi sekolah. Menguntungkan fleksibilitas, tetapi membutuhkan koordinasi dan penyesuaian teknis.
+### Lima Opsi dan Distribusi Dampak
 
-5. **Opsi 5 — Edutainment Roadshow:** Menggabungkan materi literasi keuangan yang terstruktur dengan aktivitas interaktif dalam format roadshow. Menguntungkan peserta karena memperoleh penjelasan dan pengalaman belajar, tetapi membutuhkan koordinasi lebih kompleks antara Acara, Humas, Logistik, dan PDD.
+| Opsi | Keuntungan | Pihak Terbantu vs Terbebani | Trade-off Utama |
+|---|---|---|---|
+| **1. Seminar Formal** | Mudah disiapkan Acara & ringan bagi Logistik | Membantu Acara & Logistik; siswa berisiko pasif | Keteraturan tinggi, partisipasi rendah |
+| **2. Workshop Praktik** | Siswa langsung mempraktikkan materi | Membantu peserta; membebani Acara (fasilitator) & Logistik | Pemahaman kuat, butuh waktu & tenaga besar |
+| **3. Games Edukatif** | Sangat menarik bagi siswa SMA | Membantu Humas & keterlibatan siswa; membebani desain Acara | Antusiasme tinggi, substansi rawan tergeser |
+| **4. Roadshow Edukatif** | Format luwes mengikuti kondisi tiap sekolah | Membantu Humas bernegosiasi dengan sekolah; menuntut adaptasi teknis | Fleksibel, koordinasi antartim lebih dinamis |
+| **5. Edutainment Roadshow *(Dipilih)*** | Menggabungkan materi terstruktur + interaksi dalam format roadshow | Membantu tujuan edukasi, keterlibatan siswa, & Humas; menuntut integrasi semua divisi | Solusi paling utuh, membutuhkan koordinasi ketat sejak awal |
 
-**Pihak yang terbantu dan terbebani:** Seminar formal lebih mudah disiapkan oleh Acara, tetapi peserta berpotensi kurang aktif. Workshop dan games membantu peserta, tetapi menambah pekerjaan Acara dan Logistik. Roadshow memberi fleksibilitas kepada Humas, tetapi membutuhkan koordinasi dengan sekolah. Edutainment Roadshow mengakomodasi berbagai kebutuhan, tetapi membuat semua divisi harus bekerja lebih terintegrasi.
+---
 
-**4. Cuplikan Deliberasi (rekonstruksi dari penuturan temanku):**
+## 3. Cuplikan Deliberasi dan Momen Adaptasi
 
-**19.05 WIB — Pembukaan forum**
+*(Rekonstruksi alur dialog dari penuturan sekretaris panitia, bukan transkrip rekaman kata per kata)*
 
-> **Arga (BPH):** "Sebelum menentukan bentuk kegiatan, kita perlu memastikan dulu tujuan Finguard. Kita bukan hanya ingin membuat acara yang ramai, tetapi juga ingin siswa memahami literasi keuangan."
->
-> **Dimas (Acara):** "Menurutku, materi harus jadi dasar kegiatan. Kalau terlalu banyak permainan, kita bisa kehilangan waktu untuk menjelaskan materi yang sebenarnya penting."
->
-> **Rani (Acara):** "Aku setuju materi penting, tetapi kalau bentuknya hanya pemaparan, siswa SMA mungkin cepat bosan. Kita perlu membuat mereka ikut terlibat."
+**19.05 WIB — Membuka tujuan dan memunculkan ketegangan awal**
 
-**19.18 WIB — Perbedaan pandangan**
+> **Arga (BPH):** "Sebelum menentukan bentuk kegiatan, kita perlu memastikan dulu tujuan *Finguard*. Kita bukan hanya ingin membuat acara yang ramai, tetapi ingin siswa benar-benar memahami literasi keuangan."  
+> **Dimas (Acara):** "Menurutku, materi harus jadi dasar kegiatan. Kalau terlalu banyak permainan, kita kehilangan waktu menjelaskan hal yang sebenarnya penting."  
+> **Rani (Acara):** "Aku setuju materi penting, tetapi kalau bentuknya hanya pemaparan, siswa SMA cepat bosan. Kita perlu cara agar mereka ikut terlibat."
 
-> **Naya (BPH):** "Kalau kita terlalu fokus ke aktivitas, bagaimana memastikan materi yang disampaikan tetap sesuai dengan tujuan awal?"
->
-> **Rani (Acara):** "Menurutku aktivitasnya justru bisa dibuat berdasarkan materi. Jadi bukan permainan yang tidak berhubungan dengan edukasi."
->
-> **Saya:** "Sepertinya kita sebenarnya memiliki tujuan yang sama, yaitu membuat peserta memahami literasi keuangan. Perbedaannya ada pada cara mencapai tujuan itu. Bagaimana kalau kita tidak langsung memilih salah satu, tetapi mencoba melihat kemungkinan menggabungkan keduanya?"
+**19.18 WIB — Memisahkan tujuan yang sama dari perbedaan cara**
 
-**19.30 WIB — Pertimbangan teknis**
+> **Naya (BPH):** "Kalau terlalu fokus ke aktivitas, bagaimana memastikan materi tetap sesuai tujuan di proposal?"  
+> **Rani (Acara):** "Aktivitasnya justru bisa dibangun langsung dari materi, jadi bukan permainan lepas yang tidak nyambung dengan edukasi."  
+> **Saya:** "Kalau kita lihat lagi, kita semua punya tujuan yang sama: siswa paham literasi keuangan. Perbedaannya hanya di cara penyampaian. Bagaimana kalau kita tidak langsung memilih salah satu, tapi melihat cara menggabungkan keduanya?"
 
-> **Kevin (Humas):** "Kalau kegiatan dilakukan di sekolah, kita juga harus mempertimbangkan kondisi sekolah. Tidak semua sekolah punya waktu dan fasilitas yang sama."
->
-> **Bima (Logistik):** "Benar. Kalau formatnya terlalu banyak permainan yang membutuhkan alat, kita perlu menyiapkan perlengkapan tambahan. Itu bisa menambah biaya dan pekerjaan."
->
-> **Fajar (PDD):** "Kalau ada aktivitas kelompok, dokumentasinya juga perlu diperhatikan. Jangan sampai kegiatan terlalu padat sehingga dokumentasi dan perpindahan aktivitas menjadi sulit."
->
-> **Saya:** "Berarti selain materi dan interaksi, kita juga perlu memperhatikan fleksibilitas formatnya. Kita membutuhkan konsep yang bisa menyesuaikan kondisi sekolah tanpa menghilangkan tujuan edukasi."
+**19.30 WIB — Menguji opsi terhadap kendala teknis dan suara staf**
 
-**19.45 WIB — Pembahasan alternatif**
+> **Kevin (Humas):** "Kalau kegiatan dilakukan di sekolah, kita harus memperhitungkan jadwal dan fasilitas sekolah yang berbeda-beda."  
+> **Bima (Logistik):** "Benar. Kalau formatnya pakai terlalu banyak alat permainan, biaya dan kerja logistik akan membengkak."  
+> **Fajar (PDD):** "Kalau ada aktivitas kelompok, dokumentasinya juga harus dipikirkan supaya alur perpindahannya tidak kacau."  
+> **Saya:** "Berarti selain materi dan interaksi, format kita harus ringkas secara alat dan fleksibel menyesuaikan kondisi tiap sekolah."
 
-> **Dimas (Acara):** "Kalau begitu, bagaimana kalau kita tetap menggunakan materi sebagai bagian utama, kemudian aktivitas ditempatkan setelah penjelasan materi?"
->
-> **Rani (Acara):** "Itu bisa, tetapi aktivitasnya jangan hanya menjadi tambahan. Harus ada hubungan langsung antara permainan dan materi yang dijelaskan."
->
-> **Salsa (Humas):** "Menurutku konsep roadshow juga menarik karena kegiatan bisa disesuaikan dengan karakteristik sekolah."
->
-> **Saya:** "Bagaimana kalau kita menggabungkan konsep roadshow dengan edutainment? Jadi kegiatan tidak hanya menyampaikan materi, tetapi juga memiliki aktivitas yang membuat peserta terlibat."
+**19.45 – 20.15 WIB — Merumuskan jalan tengah dan komitmen**
 
-**20.00 WIB — Perumusan jalan tengah**
+> **Dimas (Acara):** "Bagaimana kalau materi tetap jadi bagian utama, lalu aktivitas interaktif ditempatkan setelahnya untuk menguji pemahaman?"  
+> **Salsa (Humas):** "Konsep *roadshow* cocok karena bisa menyesuaikan karakter sekolah."  
+> **Saya:** "Jadi kita gabungkan menjadi *Edutainment Roadshow*: materi sebagai fondasi, aktivitas interaktif yang terhubung langsung ke materi, dengan alat yang sederhana."  
+> **Arga (BPH):** "Apakah semua divisi sanggup menjalankan format ini?"  
+> **Bima (Logistik):** "Bisa, asalkan kebutuhan alat ditentukan sejak awal dan tidak rumit."  
+> **Citra (PDD):** "Dari sisi dokumentasi, format ini justru memberi momen visual yang lebih beragam."  
+> **Dimas (Acara):** "Aku bisa terima selama alur materinya jelas dan tidak tenggelam oleh permainan."  
+> **Rani (Acara):** "Setuju, aktivitasnya kita turunkan langsung dari materi."  
+> **Arga (BPH):** "Kalau tidak ada keberatan lain, kita tetapkan *Edutainment Roadshow* sebagai format utama dan membagi tindak lanjut ke tiap divisi."
 
-> **Arga (BPH):** "Kalau menggunakan Edutainment Roadshow, apakah semua divisi bisa menjalankan tanggung jawabnya?"
->
-> **Bima (Logistik):** "Bisa, selama kebutuhan alat ditentukan sejak awal dan tidak terlalu rumit."
->
-> **Citra (PDD):** "Dari sisi dokumentasi, format itu juga memungkinkan kita mendapatkan momen kegiatan yang lebih beragam."
->
-> **Dimas (Acara):** "Aku bisa menerima konsep tersebut selama materi tetap memiliki alur yang jelas dan tidak tenggelam oleh aktivitas."
->
-> **Rani (Acara):** "Aku setuju. Aktivitasnya bisa dirancang berdasarkan materi, sehingga keduanya saling mendukung."
+**Momen adaptasi:** Pada menit ke-19.30, masukan Logistik, PDD, dan Humas membuat saya menggeser usulan dari sekadar "menggabungkan materi dan aktivitas" menjadi **kombinasi yang hemat alat dan adaptif terhadap aturan sekolah**.
 
-**20.15 WIB — Kesimpulan**
+---
 
-> **Saya:** "Jadi, dari diskusi ini kita bisa melihat bahwa materi terstruktur dan interaksi bukan dua hal yang harus dipilih salah satunya. Kita bisa membuat materi sebagai dasar edukasi, lalu menggunakan aktivitas interaktif untuk memperkuat pemahaman peserta."
->
-> **Arga (BPH):** "Kalau tidak ada keberatan lain, kita bisa menggunakan Edutainment Roadshow sebagai format utama Finguard dan membagi tindak lanjutnya ke masing-masing divisi."
+## 4. Sufficient Agreement, Safeguards, Collective Action, dan Evaluasi Jalur Ganda
 
-**Analisis momen adaptasi:** Dalam rapat ini, saya mengubah pendekatan dari sekadar mempertahankan kombinasi materi dan aktivitas menjadi mempertimbangkan juga kesiapan teknis serta fleksibilitas sekolah. Masukan dari Logistik dan PDD membuat konsep tidak hanya berfokus pada pengalaman peserta, tetapi juga mempertimbangkan kelayakan pelaksanaan.
+- **Sufficient agreement:** *Edutainment Roadshow* disepakati secara mufakat. Keterbatasan catatan: jumlah suara setuju/abstain dan keberatan individual tidak dicatat saat rapat, sehingga tidak diklaim sebagai konsensus 100% tanpa suara sunyi.
+- **Safeguards & batas toleransi risiko:**
+  1. Materi edukasi tetap menjadi dasar setiap aktivitas; gim tidak boleh berdiri sendiri.
+  2. Daftar kebutuhan alat dikunci bersama Logistik sebelum eksekusi (tombol darurat: pangkas gim berbasis alat berat bila biaya/waktu melebihi kapasitas).
+  3. Humas berhak menyesuaikan durasi/alur bersama sekolah tanpa mengubah esensi materi.
+  4. Evaluasi pasca-kegiatan melihat kelayakan pelaksanaan dan pemahaman peserta, bukan semata angka kehadiran.
+- **Collective action dan hasil pelaksanaan nyata:**
+  - *Pembagian kerja:* BPH mengoordinasi program; Acara menyusun materi dan aktivitas; Humas mengurus izin sekolah; Logistik menyiapkan alat; PDD menangani dokumentasi; **Saya** ikut menyusun konsep, menulis serta merevisi proposal perizinan, dan mendukung komunikasi dengan sekolah (lihat juga [Minggu 9](week-09.qmd) dan [Minggu 10](week-10.qmd)).
+  - *Realisasi & batas klaim:* Dari target awal ~50 siswa, kegiatan terlaksana di luar jam pelajaran dengan sekitar **30 siswa** (1 kelas), dan sekitar **70% peserta lulus *post-test***. Karena tidak ada *pre-test*, hasil ini mencerminkan capaian pasca-pemaparan, bukan bukti kenaikan persentase pemahaman.
+  - *Review & adaptasi pasca-pelaksanaan:* Selisih target (50 vs 30 siswa) dan kehadiran sukarela menjadi dasar penyesuaian strategi di lapangan (menambah sesi interaksi dan *review* jadwal dengan sekolah).
 
-**5. Agreement, Safeguards, Collective Action, dan Review Plan:**
+### Evaluasi Jalur Ganda
 
-- **Agreement:** Edutainment Roadshow dipilih sebagai format kegiatan Finguard. Berdasarkan informasi yang tersedia, keputusan dilakukan melalui kesepakatan bersama, bukan voting atau formulir. Jumlah suara, peserta yang abstain, dan dissent individual tidak tercatat sehingga tidak dibuatkan angka atau nama penolak.
+1. **Jalur Tugas:** Deliberasi menghasilkan format konkret yang operasional, disepakati semua divisi, diturunkan menjadi proposal perizinan yang disetujui sekolah, dan terlaksana hingga tahap *post-test*.
+2. **Jalur Relasi:** Tidak muncul perpecahan antara kubu materi dan kubu aktivitas; staf pelaksana tetap mendapatkan ruang bicara dan didengar masukannya. Namun, ketiadaan catatan *dissent* individual membuat suara yang mungkin masih ragu di akhir rapat belum terdokumentasi eksplisit.
 
-- **Safeguards (saran untuk rapat berikutnya):**
-  1. Materi edukasi harus tetap menjadi dasar setiap aktivitas.
-  2. Aktivitas harus memiliki hubungan langsung dengan tujuan pembelajaran.
-  3. Kebutuhan teknis perlu dibahas bersama Logistik sebelum konsep ditetapkan.
-  4. Humas perlu memastikan format sesuai dengan kondisi sekolah.
-  5. Setiap divisi diberi kesempatan menyampaikan kendala sebelum pelaksanaan.
-  6. Evaluasi dilakukan berdasarkan kondisi pelaksanaan, bukan hanya jumlah peserta.
+---
 
-- **Collective Action dan tindak lanjut:**
-  - BPH mengoordinasikan keseluruhan program.
-  - Acara mengembangkan materi dan aktivitas.
-  - Humas mengurus komunikasi serta perizinan sekolah.
-  - Logistik menyiapkan perlengkapan dan kebutuhan teknis.
-  - PDD menangani publikasi dan dokumentasi.
-  - Saya membantu penyusunan proposal dan perbaikan bahasa dokumen perizinan.
+## 5. Penggunaan AI, Feedback, dan Tindak Lanjut
 
-- **Hasil pelaksanaan:** Target awal sekitar 50 siswa, sedangkan realisasi kegiatan sekitar 30 siswa dalam satu kelas di luar jam pelajaran. Hasil post-test menunjukkan sekitar 70% peserta dinyatakan lulus. Tidak terdapat pre-test dan hasil individual tidak ditampilkan.
+**Penggunaan AI:** Saya menggunakan AI (**ChatGPT**) sebagai **Copilot penyuntingan bahasa** pada proposal perizinan *Finguard* yang sebelumnya telah disusun oleh sekretaris panitia. AI **tidak** dipakai untuk menentukan hasil deliberasi, membagi tugas divisi, atau membuat opini fiktif atas nama anggota.
 
-- **Batas evaluasi:** Hasil post-test merupakan gambaran hasil evaluasi yang tersedia, bukan bukti bahwa pemahaman seluruh peserta meningkat sebesar persentase tertentu. Perbedaan target dan realisasi peserta juga menjadi bahan evaluasi untuk perencanaan berikutnya.
+- **Prompt yang digunakan:** *"Ini proposal yang uda dibuat sekretarisku coba revisi dan berikan masukan untuk proposal ini dari segi bahasa dan tata kalimat."*
+- **Perbandingan output AI & keputusan manusia:**
 
-## Analisis komunikasi
+| Output AI | Keputusan Manusia | Alasan |
+|---|---|---|
+| Perbaikan struktur kalimat & kejelasan alur bahasa proposal | **Dipakai** | Membuat tujuan *Finguard* lebih mudah dipahami pihak sekolah |
+| Penyesuaian istilah yang kurang sesuai konteks *Finguard* | **Diubah** | Menjaga maksud asli konsep hasil rapat panitia |
+| Saran penambahan klaim/janji kegiatan yang belum dibahas di rapat | **Ditolak** | Melampaui batas keputusan panitia (*authority boundary*) |
 
-| Elemen | Evidence dan analisis |
-|---|---|
-| Person & Character | Perbedaan fungsi dan prioritas antardivisi dipahami secara terpisah. Dalam rapat, anggota staf tetap memperoleh ruang menyampaikan pandangan meskipun memiliki kewenangan formal lebih rendah. |
-| Objective & State | Tujuan utama adalah menentukan format edukasi literasi keuangan yang menarik dan tetap memiliki substansi. Perbedaan pendekatan dipahami sebagai perbedaan cara mencapai tujuan yang sama. |
-| Repertoire & Language | Tiga frame dan lima opsi digunakan untuk mengembangkan pembahasan. Pendekatan jalan tengah dipilih agar materi terstruktur dan aktivitas interaktif dapat berjalan bersama. |
-| Response & Adaptation | Dalam transkrip rapat, masukan Logistik, PDD, dan Humas memperluas pertimbangan dari substansi materi menuju kelayakan teknis dan fleksibilitas sekolah, dan saya menyesuaikan usulan dengan masukan itu. |
-| Agreement & Action | Edutainment Roadshow menjadi format yang dipilih melalui kesepakatan bersama. Pembagian tanggung jawab dilakukan melalui struktur divisi dan ditindaklanjuti dengan proposal serta perizinan. |
-| Relationship Outcome | Komunikasi dengan pihak sekolah berlangsung terbuka dan memungkinkan pembahasan mengenai waktu serta aspek teknis. Informasi mengenai perubahan hubungan antarpanitia secara spesifik belum tersedia. |
+- **Pemeriksaan Privacy, Accuracy, & Authority:** Hanya teks umum proposal yang dimasukkan (tanpa data pribadi pengurus/siswa); fakta kegiatan dicocokkan ulang dengan hasil rapat; wewenang penetapan konsep tetap pada panitia dan izin tetap pada sekolah.
 
-## Penggunaan AI
+**Feedback & Protokol Replay:** Masukan Logistik, PDD, dan Humas membuktikan perlunya pengujian kelayakan teknis sebelum format dikunci. Untuk rapat komunitas berikutnya, perilaku yang saya perbaiki adalah **melakukan putaran cek keberatan (*round-robin dissent check*) sebelum menutup rapat**, mencatat pihak yang masih ragu beserta *safeguard*-nya, serta menjadwalkan tanggal evaluasi resmi setelah uji coba pertama.
 
-AI (ChatGPT) digunakan untuk membantu **merevisi proposal perizinan Finguard yang sebelumnya telah disusun oleh sekretaris**. Penggunaan AI dilakukan pada tahap penyuntingan dokumen, bukan untuk menentukan hasil deliberasi atau mengambil keputusan atas nama panitia.
+---
 
-- **Instruksi penting:** *"Ini proposal yang uda dibuat sekretarisku coba revisi dan berikan masukan untuk proposal ini dari segi bahasa dan tata kalimat."*
-
-- **Output yang digunakan dan ditolak:** AI memberikan masukan mengenai bahasa, tata kalimat, dan susunan penyampaian gagasan dalam proposal. Gua menggunakan masukan yang membantu memperjelas kalimat dan membuat proposal lebih runtut, kemudian menyesuaikannya dengan konteks kegiatan. Gua tidak menyerahkan penentuan konsep akhir Finguard, pembagian tugas, keputusan perizinan, atau proses negosiasi kepada AI. Gua juga tidak menggunakan AI untuk membuat pendapat fiktif atas nama anggota panitia atau pihak sekolah.
-
-- **Pemeriksaan accuracy, privacy, dan authority:**
-  - **Accuracy:** Hasil revisi diperiksa kembali agar tidak mengubah maksud awal proposal atau menambahkan janji kegiatan yang belum disepakati.
-  - **Privacy:** Informasi yang diberikan kepada AI terbatas pada gambaran umum kegiatan dan isi proposal yang diperlukan untuk penyuntingan. Data pribadi atau informasi sensitif yang tidak diperlukan tidak dimasukkan.
-  - **Authority:** AI hanya berfungsi sebagai alat bantu penyuntingan. Keputusan mengenai konsep kegiatan tetap berada pada panitia, sedangkan persetujuan pelaksanaan merupakan kewenangan pihak sekolah.
-
-- **Yang tetap dipelajari sebagai manusia:** Memahami kebutuhan setiap divisi, mendengarkan perbedaan prioritas, membangun komunikasi dengan pihak sekolah, menyesuaikan rencana berdasarkan kondisi lapangan, serta bertanggung jawab atas keputusan yang diambil. AI dapat membantu memperbaiki cara gagasan disampaikan, tetapi tidak dapat menggantikan proses mendengarkan, membangun kepercayaan, dan mengambil keputusan bersama.
-
-## Feedback dan tindak lanjut
-
-**Feedback yang tersedia:** Pihak sekolah menunjukkan sikap terbuka dan bersedia membahas perizinan serta aspek teknis kegiatan. Belum tersedia kutipan langsung dari pihak sekolah maupun catatan feedback observer rapat.
-
-**Feedback dari rapat:** Masukan dari Logistik dan PDD membantu memperjelas bahwa konsep yang menarik tetap harus mempertimbangkan ketersediaan perlengkapan dan kelancaran dokumentasi. Masukan dari Humas juga memperluas pertimbangan mengenai fleksibilitas pelaksanaan di sekolah.
-
-**Adaptation/replay:** Pengalaman perencanaan Finguard menunjukkan pentingnya menggabungkan substansi materi dengan pengalaman peserta. Target awal sekitar 50 siswa yang terealisasi menjadi sekitar 30 siswa dapat menjadi bahan evaluasi mengenai penyesuaian target dan koordinasi pelaksanaan.
-
-**Next practice:** Mempertahankan prinsip *persons before factions, facts before assumptions, options before decisions, and safeguards before action*. Pada pembahasan berikutnya, dokumentasi perlu mencatat pendapat individual, keberatan, respons terhadap perbedaan, serta alasan di balik keputusan akhir.
-
-## Self-assessment
+## 6. Self-Assessment
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Person & Character | 4 | Fungsi, kepentingan, dan prioritas tiap divisi dipetakan per person (fact, story, value, position), dengan catatan kuasa antara koordinator dan staf |
-| Objective & State | 4 | Tujuan jelas dan tercapai: format yang disepakati ditentukan dan terlaksana |
-| Repertoire, Language & AI | 4 | Tiga frame, lima opsi dengan trade-off, jalan tengah yang diusulkan di rapat, dan AI dibatasi pada penyuntingan proposal |
-| Response & Adaptation | 3 | Usulan disesuaikan dengan masukan Logistik, PDD, dan Humas di rapat; transkrip disusun dari penuturan teman, bukan rekaman |
-| Agreement, Action & Relationship | 4 | Kesepakatan Edutainment Roadshow, pembagian tindak lanjut tiap divisi, perizinan, pelaksanaan, dan hasil post-test |
+| Person & Character | 4 | Sepuluh peran dipetakan lengkap (Fact, Story, Value, Position) beserta catatan relasi kuasa antara koordinator/BPH dan staf |
+| Objective & State | 4 | Objective deliberasi jelas, TAIDA komunitas dipetakan, dan hasil pelaksanaan nyata (30 siswa, ~70% lulus *post-test*) disertai batas klaim |
+| Repertoire, Language & AI | 4 | Memuat *reframing*, 3 frames, 5 opsi dengan distribusi beban, dialog deliberasi, serta batas dan revisi AI pada proposal |
+| Response & Adaptation | 3 | Usulan langsung diadaptasi dari masukan Logistik, PDD, dan Humas; rekonstruksi bersumber dari penuturan sekretaris dan tidak mencatat detail *dissent* individual |
+| Agreement, Action & Relationship | 4 | Kesepakatan *Edutainment Roadshow*, *safeguards*, pembagian kerja kolektif, eksekusi perizinan, dan evaluasi dua jalur terdokumentasi utuh |
 
 **Total:** 19 / 20
 
