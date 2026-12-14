@@ -4,12 +4,27 @@ title: "Review, Uji Pengguna, dan Revisi"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/02-review-dan-uji.qmd)
 
+**ID artefak, branch, dan commit perbaikan:** Artefak **S-C01 (`04.02.01`)** — [branch `07/04-02-01-skill`](https://github.com/Fkkhrri/uas-kipp-triune-academic-commons/tree/07/04-02-01-skill/notebooks) · [commit `b795ae0`](https://github.com/Fkkhrri/uas-kipp-triune-academic-commons/commit/b795ae0) · grafik tervalidasi [04_02_01_validasi_ipk.png](bukti/04_02_01_validasi_ipk.png).
 
-**ID artefak, PR, dan hasil validasi:** [Tautkan].
+## Ringkasan review lintas tim dan tindak lanjut
 
-| Bukti | Temuan/masukan | Tindakan dan hasil revisi | Kontributor dan tautan |
+| Bukti | Temuan / Masukan Reviewer | Tindakan & Hasil Revisi | Sumber & Tautan |
 |---|---|---|---|
-| Review lintas tim | [Isi reviewer, tanggal, komentar substantif] | [Isi] | [Isi] |
-| Uji pengguna di luar tim | [Isi tugas, minimal 2 pengguna, hasil dan batas uji] | [Isi] | [Isi] |
+| **Review lintas tim (Tim 08)** | 1. Output awal notebook mencetak path absolut laptop lokal (`/Users/.../UAS KIPP/...`) yang memaparkan struktur folder/username.<br>2. Belum ada bagian *Conclusion* dan daftar *References* di akhir notebook. | Memperbaiki cetak path menjadi relatif terhadap root repo (`DATA_PATH.relative_to(ROOT)`), menambahkan bagian kesimpulan (termasuk interpretasi `r = 0,727` dan penegasan *correlation ≠ causality*), serta menambahkan 6 daftar referensi. | Tim 08 → ditindaklanjuti di [`commit b795ae0`](https://github.com/Fkkhrri/uas-kipp-triune-academic-commons/commit/b795ae0) & dicatat di [paper.qmd](paper.qmd#L116) |
+| **Peer review terperinci (*Decision: Request changes*)** | **Yang sudah tervalidasi baik:** dataset 150 baris & hasil `n = 142` konsisten; korelasi Jam Belajar–IPK (`r = 0,727`) konsisten dengan garis regresi `y = 0,055x + 2,34`; skala IPK `0–4`; notebook berjalan berurutan (`In[1]`, `In[2]`, ...) dengan `assert`; data sintetis (`seed 42`) bebas kredensial/PII.<br><br>**Empat saran perbaikan:**<br>1. Tambah sel *Conclusion* + penjelasan singkat *mengapa* di tiap langkah pembersihan bagi pemula.<br>2. Ubah `print` path absolut (`/Users/fakhriathallah/UAS KIPP/...`) ke `DATA_PATH.relative_to(ROOT)`.<br>3. Pecah bagian pembuka yang terlalu padat menjadi sub-bagian ringkas.<br>4. Konfirmasi penamaan file gambar `04_04_01_korelasi_akademik.png`: apakah untuk artefak `C-C01` atau seharusnya `04_02_01_...`? | **Status per butir:**<br>• **Butir 1 & 2 (Kesimpulan, Referensi, & Path Relatif):** sudah ditindaklanjuti pada notebook S-C01 (`commit b795ae0`) dan diselaraskan dengan [paper.qmd](paper.qmd). Untuk penjelasan *mengapa* di tiap langkah pembersihan dan pemecahan blok pembuka di notebook eksternal, perlu diverifikasi/dipush pada file `.ipynb` di repo `Fkkhrri/uas-kipp-triune-academic-commons` (tidak berada di repo portfolio lokal ini).<br>• **Butir 4 (Klarifikasi penamaan gambar):** disengaja sesuai taksonomi Tema 04 (`K-C01 = 04.01.01`, `S-C01 = 04.02.01`, `P-C01 = 04.03.01`, `C-C01 = 04.04.01`). Grafik validasi distribusi IPK untuk **S-C01** memakai nama [`04_02_01_validasi_ipk.png`](bukti/04_02_01_validasi_ipk.png), sedangkan `04_04_01_korelasi_akademik.png` merujuk pada studi kasus korelasi di artefak **C-C01 (04.04.01)**. | Masukan reviewer rekan & [paper.qmd](paper.qmd#L62) |
+| **Uji pengguna di luar tim** | Belum tercatat secara independen di luar Tim 07 dan Tim 08. | Dicatat jujur sebagai batas bukti saat ini pada [paper.qmd](paper.qmd#L102); target uji selanjutnya adalah meminta minimal 2 mahasiswa di luar Tim 07–08 menjalankan *Restart & Run All* dan menulis 2 `assert` sendiri dalam ±20 menit. | Status terbuka (menunggu pelaksanaan uji luar tim) |
 
-Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.
+## Checklist paket perbaikan untuk notebook eksternal (`07/04-02-01-skill`)
+
+Karena berkas `.ipynb` berada di repositori eksternal tim (`Fkkhrri/uas-kipp-triune-academic-commons`), empat perbaikan berikut dirangkum agar siap dipastikan langsung di branch notebook:
+
+1. **Path relatif pada output:** pastikan seluruh `print(...)` menggunakan `DATA_PATH.relative_to(ROOT)` agar username/folder lokal tidak muncul di output sel tersimpan.
+2. **Blok pembuka ringkas:** pecah bagian pengantar menjadi sub-bagian terpisah (*Tujuan 20 Menit*, *Dependensi & Cara Jalan*, *Hubungan K-C01 → S-C01 → P-C01 → C-C01*).
+3. **Penjelasan *mengapa* di tiap sel pembersihan:** tambahkan 1–2 kalimat alasan domain sebelum kode dijalankan (mis. *mengapa* koma harus diganti titik sebelum `to_numeric`, *mengapa* nilai mustahil dikarantina menjadi `NaN` sebelum imputasi median, dan *mengapa* `assert` dipasang).
+4. **Sel *Conclusion* & *References* + konfirmasi nama gambar:** pastikan sel akhir memuat interpretasi `r = 0,727` (`y = 0,055x + 2,34`, korelasi bukan kausalitas), daftar pustaka [1]–[6], serta keterangan tegas pemisahan aset `04_02_01_validasi_ipk.png` (S-C01) dan `04_04_01_korelasi_akademik.png` (C-C01).
+
+## Deklarasi sumber & penggunaan AI
+
+- **Sumber yang diperiksa:** dokumentasi pandas (*Working with missing data*), Python `assert`, Rahm & Do (2000), Wickham (2014), McKinney (2022), serta output notebook `04_02_01_analisis_verifikasi_akademik.ipynb`.
+- **Penggunaan AI:** asisten AI generatif digunakan untuk membantu menyusun draf kode Putaran 1/2 serta draf struktur paper dan slide TAIDA. Semua kode hanya diterima setelah lolos 6 `assert`, seluruh angka dicocokkan ulang setelah *Restart & Run All*, dan saran narasi yang mengklaim korelasi `r = 0,727` sebagai bukti kausalitas ditolak.
+- **Privasi & izin:** dataset seluruhnya sintetis (*seed* 42) tanpa data pribadi mahasiswa nyata; temuan kebocoran path lokal dari review telah dihapus.

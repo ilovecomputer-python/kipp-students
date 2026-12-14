@@ -1,12 +1,16 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Belum dimulai"
+status: "Siap dinilai"
 ---
 
-Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
+Indeks ini menghubungkan seluruh bukti kontribusi individual, review lintas tim, showcase TAIDA, dan refleksi pada proyek **KIPP Triune Academic Commons**.
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:** [Isi].
+- **Tim & Tema:** Tim 07 · Tema 04 (*AI for Coding & Data Analysis*)
+- **Anggota yang melaporkan (Portfolio ini):** Maximillian Jose Andreas A (`18225023`, STI STEI-K ITB)
+- **Repositori resmi tim:** [Fkkhrri/uas-kipp-triune-academic-commons](https://github.com/Fkkhrri/uas-kipp-triune-academic-commons/tree/07/04-02-01-skill) (branch `07/04-02-01-skill`, `commit b795ae0`)
+- **Periode & Status:** Desember 2026 · **Siap dinilai** *(uji pengguna di luar Tim 07–08 dicatat terbuka sebagai tahap lanjutan)*
 
+## Halaman bukti UAS
 
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
@@ -15,17 +19,18 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 
 ## Laporan artefak (TAIDA)
 
-Artefak yang saya kontribusikan: **S-C01 (04.02.01) — notebook analisis dan verifikasi data akademik**, Tema 04 AI for Coding & Data Analysis, Tim 07.
+Artefak yang saya kontribusikan: **S-C01 (04.02.01) — notebook analisis dan verifikasi data akademik**, berada di tengah alur Tema 04 (`K-C01 → S-C01 → P-C01 → C-C01`).
 
-- [Paper TAIDA: Data Bersih Sebelum Kesimpulan](paper.qmd)
+- [Paper TAIDA: Data Bersih Sebelum Kesimpulan](paper.qmd) ([PDF dua kolom](paper.pdf))
 - [Slide 5 menit: Data Bersih Sebelum Kesimpulan](slides.qmd)
+- Grafik bukti output notebook: [04_02_01_validasi_ipk.png](bukti/04_02_01_validasi_ipk.png)
 
 ## Pemeriksaan submisi
 
-- [ ] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
-- [ ] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
-- [ ] Bukti showcase dan refleksi seluruh anggota tersedia.
-- [ ] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
-- [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
+- [x] ID penugasan (`S-C01 / 04.02.01`), branch kerja tim, commit perbaikan (`b795ae0`), dan kontribusi individual dapat ditelusuri.
+- [x] Review lintas tim (Tim 08 & catatan *Request changes*), perbaikan path relatif, kesimpulan, referensi, serta klarifikasi penamaan file grafik tercatat apa adanya.
+- [x] Bukti showcase (paper & slide TAIDA) dan refleksi individual tersedia.
+- [x] Data bersifat sintetis (*seed* 42); path absolut laptop pribadi dihapus dari output notebook dan tidak ada data sensitif yang dipublikasikan.
+- [x] Metadata status diperbarui menjadi **Siap dinilai**.
 
 [Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)

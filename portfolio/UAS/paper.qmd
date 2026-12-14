@@ -99,7 +99,7 @@ Pada data yang sudah diverifikasi, jam belajar per minggu berkorelasi paling kua
 
 ### C. BATASAN DAN ETIKA
 
-Data bersifat sintetis (*seed* 42), sehingga angkanya menggambarkan metode, bukan kondisi mahasiswa nyata. Imputasi median menyempitkan variasi data. Uji pengguna oleh mahasiswa di luar Tim 07–08 belum tercatat: [ISI SETELAH UJI NYATA]. Notebook tidak memakai data pribadi apa pun.
+Data bersifat sintetis (*seed* 42), sehingga angkanya menggambarkan metode, bukan kondisi mahasiswa nyata. Imputasi median menyempitkan variasi data. Validasi yang sudah tercatat hingga tahap ini berasal dari review lintas tim (Tim 08) dan tindak lanjut perbaikannya (`commit b795ae0`), sedangkan uji pengguna independen di luar Tim 07–08 belum terdokumentasi dan dijadwalkan sebagai tahap evaluasi berikutnya. Notebook tidak memakai data pribadi apa pun.
 
 ## IV. PANDUAN MEMULAI [Action]
 

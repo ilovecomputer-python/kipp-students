@@ -4,11 +4,18 @@ title: "Penugasan dan Kontribusi"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/01-penugasan-kontribusi.qmd)
 
+- **Tim & Tema:** Tim 07 · Tema 04 (*AI for Coding & Data Analysis*)
+- **Periode:** November–Desember 2026 (21 hari siklus Triune Academic Commons)
+- **Repositori resmi:** [Fkkhrri/uas-kipp-triune-academic-commons (branch `07/04-02-01-skill`)](https://github.com/Fkkhrri/uas-kipp-triune-academic-commons/tree/07/04-02-01-skill)
 
-**Tim, tema, periode dan tautan repo resmi:** [Isi].
+## Ringkasan penugasan dan kontribusi individual
 
-| ID artefak / alur belajar | Kebutuhan pengguna dan bukti discovery | Penulis/peran tiap anggota | Issue dan PR | Status |
+| ID artefak / alur belajar | Kebutuhan pengguna dan bukti discovery | Penulis / peran | Tautan kerja & commit | Status |
 |---|---|---|---|---|
-| [Isi] | [Ringkas temuan minimal 3 calon pengguna per tim] | [Isi] | [Tautkan] | [Isi status dan kendala] |
+| **S-C01 (04.02.01)** — Notebook analisis & verifikasi data akademik (bagian dari alur Tema 04: `K-C01 → S-C01 → P-C01 → C-C01`) | Mahasiswa pengguna AI *coding* sering memakai kode generik (`pd.to_numeric(errors="coerce")` + `dropna()`) yang berjalan tanpa *error*, padahal diam-diam membuang **44 dari 142** mahasiswa (karena koma desimal `"3,07"`) dan meloloskan **8 nilai mustahil** (IPK `4,78`, `-0,45`, kehadiran `122%`). Pengguna butuh alur pembersihan 5 langkah yang dapat diverifikasi dalam ±20 menit. | **Maximillian Jose Andreas A (`18225023`)** — merancang & menulis panduan S-C01, notebook `04_02_01_analisis_verifikasi_akademik.ipynb` (Putaran 1 naif vs Putaran 2 tervalidasi dengan 6 `assert`), grafik distribusi `04_02_01_validasi_ipk.png`, [paper TAIDA](paper.qmd), dan [slide showcase](slides.qmd). Kolaborasi lintas modul Tema 04 dilakukan bersama Tim 07 pada repositori tim. | [Folder notebooks `07/04-02-01-skill`](https://github.com/Fkkhrri/uas-kipp-triune-academic-commons/tree/07/04-02-01-skill/notebooks) · [Commit perbaikan `b795ae0`](https://github.com/Fkkhrri/uas-kipp-triune-academic-commons/commit/b795ae0) · [Grafik bukti](bukti/04_02_01_validasi_ipk.png) | Tindak lanjut review Tim 08 tercatat (`b795ae0`); uji pengguna independen di luar Tim 07–08 serta sinkronisasi catatan penjelas di notebook cabang eksternal dijelaskan pada [Review & Uji](02-review-dan-uji.qmd). |
 
-Cantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.
+## Rincian pekerjaan yang dapat ditelusuri
+
+1. **Perancangan logika validasi (Kecerdasan Individu / II):** menetapkan aturan domain (IPK `0,00–4,00`, kehadiran `0–100%`), urutan lima langkah pembersihan (koma ke titik 21 sel, dedup NIM 8 baris, karantina 8 nilai mustahil ke `NaN`, imputasi median 34 sel, penguncian dengan 6 pernyataan `assert`), dan batas klaim bahwa korelasi Jam Belajar–IPK (`r = 0,727`) bukan hubungan sebab-akibat.
+2. **Implementasi & pengujian berulang:** memastikan dataset sintetis 150 baris (*seed* 42) dijalankan berurutan (*Restart & Run All*) dan menghasilkan `142/142` mahasiswa unik, simpangan baku IPK turun dari `0,573` ke `0,374`, rentang IPK `2,09–3,98` (mean `3,17`), serta `6/6 assert` lulus.
+3. **Penyusunan materi komunikasi TAIDA:** menerjemahkan hasil teknis notebook menjadi [paper dua kolom](paper.qmd) dan [slide 5 menit](slides.qmd) agar pembaca dapat mencoba langsung dalam 20 menit.
