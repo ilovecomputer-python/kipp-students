@@ -269,8 +269,16 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Di halaman ini</h2>
+   
+  <ul>
+  <li><a href="#alur-showcase-taida" id="toc-alur-showcase-taida" class="nav-link active" data-scroll-target="#alur-showcase-taida">Alur Showcase (TAIDA)</a></li>
+  <li><a href="#peran-ii-ci-dan-ai-dalam-showcase" id="toc-peran-ii-ci-dan-ai-dalam-showcase" class="nav-link" data-scroll-target="#peran-ii-ci-dan-ai-dalam-showcase">Peran II, CI, dan AI dalam Showcase</a></li>
+  <li><a href="#pertanyaan-masukan-dan-tindak-lanjut" id="toc-pertanyaan-masukan-dan-tindak-lanjut" class="nav-link" data-scroll-target="#pertanyaan-masukan-dan-tindak-lanjut">Pertanyaan, Masukan, dan Tindak Lanjut</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
@@ -295,10 +303,40 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/03-showcase.html">Contoh</a></p>
-<p><strong>Tautan artefak/katalog dan bahan atau bukti showcase:</strong> [Isi].</p>
-<p>Jelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.</p>
+<p><strong>Tautan materi showcase:</strong> <a href="../../portfolio/UAS/paper.html">Paper TAIDA</a> · <a href="../../portfolio/UAS/slides.html">Slide 5 Menit</a> · <a href="https://github.com/Fkkhrri/uas-kipp-triune-academic-commons/tree/07/04-02-01-skill/notebooks">Branch Notebook Tim 07</a> · <a href="bukti/04_02_01_validasi_ipk.png">Grafik Bukti Validasi</a></p>
+<section id="alur-showcase-taida" class="level2">
+<h2 class="anchored" data-anchor-id="alur-showcase-taida">Alur Showcase (TAIDA)</h2>
+<ol type="1">
+<li><strong>Attention:</strong> Showcase dibuka dengan dilema nyata mahasiswa pengguna AI <em>coding</em>: kode pembersihan data generik (<code>pd.to_numeric(errors="coerce")</code> + <code>dropna()</code>) berjalan mulus tanpa satu pun pesan <em>error</em>, tetapi diam-diam membuang <strong>44 dari 142 mahasiswa valid</strong> (31%) dan tetap meloloskan <strong>IPK 4,78</strong> serta <strong>kehadiran 122%</strong>.</li>
+<li><strong>Target:</strong> Dalam ±20 menit setelah melihat showcase, audiens mampu menjalankan notebook S-C01 (<em>Restart &amp; Run All</em>), menjelaskan lima langkah pembersihan beserta alasannya, dan menulis minimal dua pernyataan <code>assert</code> untuk data mereka sendiri.</li>
+<li><strong>Interest:</strong> Masalah yang sama muncul di data praktikum, kepanitiaan, dan survei formulir daring mahasiswa (koma desimal lokal <code>"3,07"</code>, duplikat pengisian, sel kosong, dan nilai di luar rentang).</li>
+<li><strong>Desire (Peragaan &amp; Hasil Uji):</strong> Diperagakan perbandingan Putaran 1 (naif) vs Putaran 2 (pipeline 5 langkah S-C01) pada dataset sintetis 150 baris (<em>seed</em> 42):
+<ul>
+<li>Mahasiswa unik terjaga: <strong>98/142 → 142/142</strong>.</li>
+<li>Nilai mustahil yang lolos: <strong>8 → 0</strong> (<code>6/6 assert</code> berstatus <code>[PASS]</code>).</li>
+<li>Simpangan baku IPK menyusut wajar dari <strong>0,573 → 0,374</strong> (rentang IPK <strong>2,09–3,98</strong>, rata-rata <strong>3,17</strong>).</li>
+<li>Korelasi tertinggi pada data bersih tercatat pada jam belajar vs IPK (<code>r = 0,727</code>), yang ditegaskan sebagai asosiasi, bukan sebab-akibat.</li>
+</ul></li>
+<li><strong>Action:</strong> Audiens diarahkan membuka notebook di repo tim, menjalankan <em>Restart &amp; Run All</em>, mengganti CSV dengan data sintetis/anonim masing-masing, lalu mengirim temuan atau saran lewat Issue/PR.</li>
+</ol>
+</section>
+<section id="peran-ii-ci-dan-ai-dalam-showcase" class="level2">
+<h2 class="anchored" data-anchor-id="peran-ii-ci-dan-ai-dalam-showcase">Peran II, CI, dan AI dalam Showcase</h2>
+<ul>
+<li><strong>Kecerdasan Individu (II):</strong> menentukan aturan domain (rentang IPK <code>0–4</code>, kehadiran <code>0–100%</code>), merancang 6 <code>assert</code>, dan menjaga batas interpretasi statistik.</li>
+<li><strong>Kecerdasan Kolektif (CI):</strong> review lintas tim dari Tim 08 dan catatan peer review rekan yang menguji kejelasan narasi bagi pemula serta menemukan cetak path lokal, absennya kesimpulan/referensi, dan perlunya klarifikasi aset <code>04_02_01</code> vs <code>04_04_01</code>.</li>
+<li><strong>Kecerdasan Artifisial (AI):</strong> membantu penulisan draf kode pembersihan serta draf paper/slide, dengan syarat seluruh keluaran harus lolos uji eksekusi notebook dan pemeriksaan manual.</li>
+</ul>
+</section>
+<section id="pertanyaan-masukan-dan-tindak-lanjut" class="level2">
+<h2 class="anchored" data-anchor-id="pertanyaan-masukan-dan-tindak-lanjut">Pertanyaan, Masukan, dan Tindak Lanjut</h2>
+<ul>
+<li><strong>Tanggapan reviewer terkait keterbacaan &amp; privasi:</strong> menanyakan keberadaan daftar referensi, kelengkapan kesimpulan (<code>r = 0,727</code> bukan kausalitas), path lokal yang tercetak di output sel, alasan <em>mengapa</em> di tiap sel pembersihan, serta kejelasan nama file grafik <code>04_04_01_korelasi_akademik.png</code>.</li>
+<li><strong>Tindak lanjut:</strong> path relatif, kesimpulan, dan enam rujukan ditambahkan di <code>commit b795ae0</code>; grafik validasi distribusi IPK S-C01 memakai <code>04_02_01_validasi_ipk.png</code> dan keterbatasannya (data sintetis <em>seed</em> 42, imputasi median mempersempit variasi, serta uji pengguna luar Tim 07–08 belum terlaksana) disampaikan secara eksplisit dalam showcase.</li>
+</ul>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

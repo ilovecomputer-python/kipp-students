@@ -269,8 +269,15 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Di halaman ini</h2>
+   
+  <ul>
+  <li><a href="#ringkasan-penugasan-dan-kontribusi-individual" id="toc-ringkasan-penugasan-dan-kontribusi-individual" class="nav-link active" data-scroll-target="#ringkasan-penugasan-dan-kontribusi-individual">Ringkasan penugasan dan kontribusi individual</a></li>
+  <li><a href="#rincian-pekerjaan-yang-dapat-ditelusuri" id="toc-rincian-pekerjaan-yang-dapat-ditelusuri" class="nav-link" data-scroll-target="#rincian-pekerjaan-yang-dapat-ditelusuri">Rincian pekerjaan yang dapat ditelusuri</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
@@ -295,37 +302,44 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/01-penugasan-kontribusi.html">Contoh</a></p>
-<p><strong>Tim, tema, periode dan tautan repo resmi:</strong> [Isi].</p>
+<ul>
+<li><strong>Tim &amp; Tema:</strong> Tim 07 · Tema 04 (<em>AI for Coding &amp; Data Analysis</em>)</li>
+<li><strong>Periode:</strong> November–Desember 2026 (21 hari siklus Triune Academic Commons)</li>
+<li><strong>Repositori resmi:</strong> <a href="https://github.com/Fkkhrri/uas-kipp-triune-academic-commons/tree/07/04-02-01-skill">Fkkhrri/uas-kipp-triune-academic-commons (branch <code>07/04-02-01-skill</code>)</a></li>
+</ul>
+<section id="ringkasan-penugasan-dan-kontribusi-individual" class="level2">
+<h2 class="anchored" data-anchor-id="ringkasan-penugasan-dan-kontribusi-individual">Ringkasan penugasan dan kontribusi individual</h2>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-</colgroup>
 <thead>
 <tr class="header">
 <th>ID artefak / alur belajar</th>
 <th>Kebutuhan pengguna dan bukti discovery</th>
-<th>Penulis/peran tiap anggota</th>
-<th>Issue dan PR</th>
+<th>Penulis / peran</th>
+<th>Tautan kerja &amp; commit</th>
 <th>Status</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>[Isi]</td>
-<td>[Ringkas temuan minimal 3 calon pengguna per tim]</td>
-<td>[Isi]</td>
-<td>[Tautkan]</td>
-<td>[Isi status dan kendala]</td>
+<td><strong>S-C01 (04.02.01)</strong> — Notebook analisis &amp; verifikasi data akademik (bagian dari alur Tema 04: <code>K-C01 → S-C01 → P-C01 → C-C01</code>)</td>
+<td>Mahasiswa pengguna AI <em>coding</em> sering memakai kode generik (<code>pd.to_numeric(errors="coerce")</code> + <code>dropna()</code>) yang berjalan tanpa <em>error</em>, padahal diam-diam membuang <strong>44 dari 142</strong> mahasiswa (karena koma desimal <code>"3,07"</code>) dan meloloskan <strong>8 nilai mustahil</strong> (IPK <code>4,78</code>, <code>-0,45</code>, kehadiran <code>122%</code>). Pengguna butuh alur pembersihan 5 langkah yang dapat diverifikasi dalam ±20 menit.</td>
+<td><strong>Maximillian Jose Andreas A (<code>18225023</code>)</strong> — merancang &amp; menulis panduan S-C01, notebook <code>04_02_01_analisis_verifikasi_akademik.ipynb</code> (Putaran 1 naif vs Putaran 2 tervalidasi dengan 6 <code>assert</code>), grafik distribusi <code>04_02_01_validasi_ipk.png</code>, <a href="../../portfolio/UAS/paper.html">paper TAIDA</a>, dan <a href="../../portfolio/UAS/slides.html">slide showcase</a>. Kolaborasi lintas modul Tema 04 dilakukan bersama Tim 07 pada repositori tim.</td>
+<td><a href="https://github.com/Fkkhrri/uas-kipp-triune-academic-commons/tree/07/04-02-01-skill/notebooks">Folder notebooks <code>07/04-02-01-skill</code></a> · <a href="https://github.com/Fkkhrri/uas-kipp-triune-academic-commons/commit/b795ae0">Commit perbaikan <code>b795ae0</code></a> · <a href="bukti/04_02_01_validasi_ipk.png">Grafik bukti</a></td>
+<td>Tindak lanjut review Tim 08 tercatat (<code>b795ae0</code>); uji pengguna independen di luar Tim 07–08 serta sinkronisasi catatan penjelas di notebook cabang eksternal dijelaskan pada <a href="../../portfolio/UAS/02-review-dan-uji.html">Review &amp; Uji</a>.</td>
 </tr>
 </tbody>
 </table>
-<p>Cantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.</p>
+</section>
+<section id="rincian-pekerjaan-yang-dapat-ditelusuri" class="level2">
+<h2 class="anchored" data-anchor-id="rincian-pekerjaan-yang-dapat-ditelusuri">Rincian pekerjaan yang dapat ditelusuri</h2>
+<ol type="1">
+<li><strong>Perancangan logika validasi (Kecerdasan Individu / II):</strong> menetapkan aturan domain (IPK <code>0,00–4,00</code>, kehadiran <code>0–100%</code>), urutan lima langkah pembersihan (koma ke titik 21 sel, dedup NIM 8 baris, karantina 8 nilai mustahil ke <code>NaN</code>, imputasi median 34 sel, penguncian dengan 6 pernyataan <code>assert</code>), dan batas klaim bahwa korelasi Jam Belajar–IPK (<code>r = 0,727</code>) bukan hubungan sebab-akibat.</li>
+<li><strong>Implementasi &amp; pengujian berulang:</strong> memastikan dataset sintetis 150 baris (<em>seed</em> 42) dijalankan berurutan (<em>Restart &amp; Run All</em>) dan menghasilkan <code>142/142</code> mahasiswa unik, simpangan baku IPK turun dari <code>0,573</code> ke <code>0,374</code>, rentang IPK <code>2,09–3,98</code> (mean <code>3,17</code>), serta <code>6/6 assert</code> lulus.</li>
+<li><strong>Penyusunan materi komunikasi TAIDA:</strong> menerjemahkan hasil teknis notebook menjadi <a href="../../portfolio/UAS/paper.html">paper dua kolom</a> dan <a href="../../portfolio/UAS/slides.html">slide 5 menit</a> agar pembaca dapat mencoba langsung dalam 20 menit.</li>
+</ol>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

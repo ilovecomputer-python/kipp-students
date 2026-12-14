@@ -2061,7 +2061,18 @@
     "href": "portfolio/UAS/index.html",
     "title": "Portfolio UAS — KIPP Triune Academic Commons",
     "section": "",
-    "text": "Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.\nTim, anggota/NIM, tema, repo resmi, periode dan status: [Isi].",
+    "text": "Indeks ini menghubungkan seluruh bukti kontribusi individual, review lintas tim, showcase TAIDA, dan refleksi pada proyek KIPP Triune Academic Commons.",
+    "crumbs": [
+      "Beranda",
+      "Portfolio UAS — KIPP Triune Academic Commons"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/index.html#halaman-bukti-uas",
+    "href": "portfolio/UAS/index.html#halaman-bukti-uas",
+    "title": "Portfolio UAS — KIPP Triune Academic Commons",
+    "section": "Halaman bukti UAS",
+    "text": "Halaman bukti UAS\n\nPenugasan dan Kontribusi\nReview, Uji Pengguna, dan Revisi\nShowcase dan Hasil\nRefleksi Individual",
     "crumbs": [
       "Beranda",
       "Portfolio UAS — KIPP Triune Academic Commons"
@@ -2072,7 +2083,7 @@
     "href": "portfolio/UAS/index.html#laporan-artefak-taida",
     "title": "Portfolio UAS — KIPP Triune Academic Commons",
     "section": "Laporan artefak (TAIDA)",
-    "text": "Laporan artefak (TAIDA)\nArtefak yang saya kontribusikan: S-C01 (04.02.01) — notebook analisis dan verifikasi data akademik, Tema 04 AI for Coding & Data Analysis, Tim 07.\n\nPaper TAIDA: Data Bersih Sebelum Kesimpulan\nSlide 5 menit: Data Bersih Sebelum Kesimpulan",
+    "text": "Laporan artefak (TAIDA)\nArtefak yang saya kontribusikan: S-C01 (04.02.01) — notebook analisis dan verifikasi data akademik, berada di tengah alur Tema 04 (K-C01 → S-C01 → P-C01 → C-C01).\n\nPaper TAIDA: Data Bersih Sebelum Kesimpulan (PDF dua kolom)\nSlide 5 menit: Data Bersih Sebelum Kesimpulan\nGrafik bukti output notebook: 04_02_01_validasi_ipk.png",
     "crumbs": [
       "Beranda",
       "Portfolio UAS — KIPP Triune Academic Commons"
@@ -2083,7 +2094,7 @@
     "href": "portfolio/UAS/index.html#pemeriksaan-submisi",
     "title": "Portfolio UAS — KIPP Triune Academic Commons",
     "section": "Pemeriksaan submisi",
-    "text": "Pemeriksaan submisi\n\nID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.\nReview tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.\nBukti showcase dan refleksi seluruh anggota tersedia.\nAssessor dapat membuka tautan; data sensitif tidak dipublikasikan.\nUbah metadata status menjadi Siap dinilai dan kirim indeks melalui kanal kelas.\n\nPanduan UAS · Penilaian",
+    "text": "Pemeriksaan submisi\n\nID penugasan (S-C01 / 04.02.01), branch kerja tim, commit perbaikan (b795ae0), dan kontribusi individual dapat ditelusuri.\nReview lintas tim (Tim 08 & catatan Request changes), perbaikan path relatif, kesimpulan, referensi, serta klarifikasi penamaan file grafik tercatat apa adanya.\nBukti showcase (paper & slide TAIDA) dan refleksi individual tersedia.\nData bersifat sintetis (seed 42); path absolut laptop pribadi dihapus dari output notebook dan tidak ada data sensitif yang dipublikasikan.\nMetadata status diperbarui menjadi Siap dinilai.\n\nPanduan UAS · Penilaian",
     "crumbs": [
       "Beranda",
       "Portfolio UAS — KIPP Triune Academic Commons"
@@ -2094,14 +2105,49 @@
     "href": "portfolio/UAS/03-showcase.html",
     "title": "Showcase dan Hasil",
     "section": "",
-    "text": "Indeks · Contoh\nTautan artefak/katalog dan bahan atau bukti showcase: [Isi].\nJelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.\n\n\n\n Kembali ke atas"
+    "text": "Indeks · Contoh\nTautan materi showcase: Paper TAIDA · Slide 5 Menit · Branch Notebook Tim 07 · Grafik Bukti Validasi"
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#alur-showcase-taida",
+    "href": "portfolio/UAS/03-showcase.html#alur-showcase-taida",
+    "title": "Showcase dan Hasil",
+    "section": "Alur Showcase (TAIDA)",
+    "text": "Alur Showcase (TAIDA)\n\nAttention: Showcase dibuka dengan dilema nyata mahasiswa pengguna AI coding: kode pembersihan data generik (pd.to_numeric(errors=\"coerce\") + dropna()) berjalan mulus tanpa satu pun pesan error, tetapi diam-diam membuang 44 dari 142 mahasiswa valid (31%) dan tetap meloloskan IPK 4,78 serta kehadiran 122%.\nTarget: Dalam ±20 menit setelah melihat showcase, audiens mampu menjalankan notebook S-C01 (Restart & Run All), menjelaskan lima langkah pembersihan beserta alasannya, dan menulis minimal dua pernyataan assert untuk data mereka sendiri.\nInterest: Masalah yang sama muncul di data praktikum, kepanitiaan, dan survei formulir daring mahasiswa (koma desimal lokal \"3,07\", duplikat pengisian, sel kosong, dan nilai di luar rentang).\nDesire (Peragaan & Hasil Uji): Diperagakan perbandingan Putaran 1 (naif) vs Putaran 2 (pipeline 5 langkah S-C01) pada dataset sintetis 150 baris (seed 42):\n\nMahasiswa unik terjaga: 98/142 → 142/142.\nNilai mustahil yang lolos: 8 → 0 (6/6 assert berstatus [PASS]).\nSimpangan baku IPK menyusut wajar dari 0,573 → 0,374 (rentang IPK 2,09–3,98, rata-rata 3,17).\nKorelasi tertinggi pada data bersih tercatat pada jam belajar vs IPK (r = 0,727), yang ditegaskan sebagai asosiasi, bukan sebab-akibat.\n\nAction: Audiens diarahkan membuka notebook di repo tim, menjalankan Restart & Run All, mengganti CSV dengan data sintetis/anonim masing-masing, lalu mengirim temuan atau saran lewat Issue/PR."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#peran-ii-ci-dan-ai-dalam-showcase",
+    "href": "portfolio/UAS/03-showcase.html#peran-ii-ci-dan-ai-dalam-showcase",
+    "title": "Showcase dan Hasil",
+    "section": "Peran II, CI, dan AI dalam Showcase",
+    "text": "Peran II, CI, dan AI dalam Showcase\n\nKecerdasan Individu (II): menentukan aturan domain (rentang IPK 0–4, kehadiran 0–100%), merancang 6 assert, dan menjaga batas interpretasi statistik.\nKecerdasan Kolektif (CI): review lintas tim dari Tim 08 dan catatan peer review rekan yang menguji kejelasan narasi bagi pemula serta menemukan cetak path lokal, absennya kesimpulan/referensi, dan perlunya klarifikasi aset 04_02_01 vs 04_04_01.\nKecerdasan Artifisial (AI): membantu penulisan draf kode pembersihan serta draf paper/slide, dengan syarat seluruh keluaran harus lolos uji eksekusi notebook dan pemeriksaan manual."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#pertanyaan-masukan-dan-tindak-lanjut",
+    "href": "portfolio/UAS/03-showcase.html#pertanyaan-masukan-dan-tindak-lanjut",
+    "title": "Showcase dan Hasil",
+    "section": "Pertanyaan, Masukan, dan Tindak Lanjut",
+    "text": "Pertanyaan, Masukan, dan Tindak Lanjut\n\nTanggapan reviewer terkait keterbacaan & privasi: menanyakan keberadaan daftar referensi, kelengkapan kesimpulan (r = 0,727 bukan kausalitas), path lokal yang tercetak di output sel, alasan mengapa di tiap sel pembersihan, serta kejelasan nama file grafik 04_04_01_korelasi_akademik.png.\nTindak lanjut: path relatif, kesimpulan, dan enam rujukan ditambahkan di commit b795ae0; grafik validasi distribusi IPK S-C01 memakai 04_02_01_validasi_ipk.png dan keterbatasannya (data sintetis seed 42, imputasi median mempersempit variasi, serta uji pengguna luar Tim 07–08 belum terlaksana) disampaikan secara eksplisit dalam showcase."
   },
   {
     "objectID": "portfolio/UAS/01-penugasan-kontribusi.html",
     "href": "portfolio/UAS/01-penugasan-kontribusi.html",
     "title": "Penugasan dan Kontribusi",
     "section": "",
-    "text": "Indeks · Contoh\nTim, tema, periode dan tautan repo resmi: [Isi].\n\n\n\n\n\n\n\n\n\n\nID artefak / alur belajar\nKebutuhan pengguna dan bukti discovery\nPenulis/peran tiap anggota\nIssue dan PR\nStatus\n\n\n\n\n[Isi]\n[Ringkas temuan minimal 3 calon pengguna per tim]\n[Isi]\n[Tautkan]\n[Isi status dan kendala]\n\n\n\nCantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.\n\n\n\n Kembali ke atas"
+    "text": "Indeks · Contoh"
+  },
+  {
+    "objectID": "portfolio/UAS/01-penugasan-kontribusi.html#ringkasan-penugasan-dan-kontribusi-individual",
+    "href": "portfolio/UAS/01-penugasan-kontribusi.html#ringkasan-penugasan-dan-kontribusi-individual",
+    "title": "Penugasan dan Kontribusi",
+    "section": "Ringkasan penugasan dan kontribusi individual",
+    "text": "Ringkasan penugasan dan kontribusi individual\n\n\n\nID artefak / alur belajar\nKebutuhan pengguna dan bukti discovery\nPenulis / peran\nTautan kerja & commit\nStatus\n\n\n\n\nS-C01 (04.02.01) — Notebook analisis & verifikasi data akademik (bagian dari alur Tema 04: K-C01 → S-C01 → P-C01 → C-C01)\nMahasiswa pengguna AI coding sering memakai kode generik (pd.to_numeric(errors=\"coerce\") + dropna()) yang berjalan tanpa error, padahal diam-diam membuang 44 dari 142 mahasiswa (karena koma desimal \"3,07\") dan meloloskan 8 nilai mustahil (IPK 4,78, -0,45, kehadiran 122%). Pengguna butuh alur pembersihan 5 langkah yang dapat diverifikasi dalam ±20 menit.\nMaximillian Jose Andreas A (18225023) — merancang & menulis panduan S-C01, notebook 04_02_01_analisis_verifikasi_akademik.ipynb (Putaran 1 naif vs Putaran 2 tervalidasi dengan 6 assert), grafik distribusi 04_02_01_validasi_ipk.png, paper TAIDA, dan slide showcase. Kolaborasi lintas modul Tema 04 dilakukan bersama Tim 07 pada repositori tim.\nFolder notebooks 07/04-02-01-skill · Commit perbaikan b795ae0 · Grafik bukti\nTindak lanjut review Tim 08 tercatat (b795ae0); uji pengguna independen di luar Tim 07–08 serta sinkronisasi catatan penjelas di notebook cabang eksternal dijelaskan pada Review & Uji."
+  },
+  {
+    "objectID": "portfolio/UAS/01-penugasan-kontribusi.html#rincian-pekerjaan-yang-dapat-ditelusuri",
+    "href": "portfolio/UAS/01-penugasan-kontribusi.html#rincian-pekerjaan-yang-dapat-ditelusuri",
+    "title": "Penugasan dan Kontribusi",
+    "section": "Rincian pekerjaan yang dapat ditelusuri",
+    "text": "Rincian pekerjaan yang dapat ditelusuri\n\nPerancangan logika validasi (Kecerdasan Individu / II): menetapkan aturan domain (IPK 0,00–4,00, kehadiran 0–100%), urutan lima langkah pembersihan (koma ke titik 21 sel, dedup NIM 8 baris, karantina 8 nilai mustahil ke NaN, imputasi median 34 sel, penguncian dengan 6 pernyataan assert), dan batas klaim bahwa korelasi Jam Belajar–IPK (r = 0,727) bukan hubungan sebab-akibat.\nImplementasi & pengujian berulang: memastikan dataset sintetis 150 baris (seed 42) dijalankan berurutan (Restart & Run All) dan menghasilkan 142/142 mahasiswa unik, simpangan baku IPK turun dari 0,573 ke 0,374, rentang IPK 2,09–3,98 (mean 3,17), serta 6/6 assert lulus.\nPenyusunan materi komunikasi TAIDA: menerjemahkan hasil teknis notebook menjadi paper dua kolom dan slide 5 menit agar pembaca dapat mencoba langsung dalam 20 menit."
   },
   {
     "objectID": "lk/lk-UTS/konsep-dan-strategi-uts-kipp-v2.html",
@@ -6133,21 +6179,42 @@
     "href": "portfolio/UAS/02-review-dan-uji.html",
     "title": "Review, Uji Pengguna, dan Revisi",
     "section": "",
-    "text": "Indeks · Contoh\nID artefak, PR, dan hasil validasi: [Tautkan].\n\n\n\n\n\n\n\n\n\nBukti\nTemuan/masukan\nTindakan dan hasil revisi\nKontributor dan tautan\n\n\n\n\nReview lintas tim\n[Isi reviewer, tanggal, komentar substantif]\n[Isi]\n[Isi]\n\n\nUji pengguna di luar tim\n[Isi tugas, minimal 2 pengguna, hasil dan batas uji]\n[Isi]\n[Isi]\n\n\n\nCantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.\n\n\n\n Kembali ke atas"
+    "text": "Indeks · Contoh\nID artefak, branch, dan commit perbaikan: Artefak S-C01 (04.02.01) — branch 07/04-02-01-skill · commit b795ae0 · grafik tervalidasi 04_02_01_validasi_ipk.png."
+  },
+  {
+    "objectID": "portfolio/UAS/02-review-dan-uji.html#ringkasan-review-lintas-tim-dan-tindak-lanjut",
+    "href": "portfolio/UAS/02-review-dan-uji.html#ringkasan-review-lintas-tim-dan-tindak-lanjut",
+    "title": "Review, Uji Pengguna, dan Revisi",
+    "section": "Ringkasan review lintas tim dan tindak lanjut",
+    "text": "Ringkasan review lintas tim dan tindak lanjut\n\n\n\nBukti\nTemuan / Masukan Reviewer\nTindakan & Hasil Revisi\nSumber & Tautan\n\n\n\n\nReview lintas tim (Tim 08)\n1. Output awal notebook mencetak path absolut laptop lokal (/Users/.../UAS KIPP/...) yang memaparkan struktur folder/username.2. Belum ada bagian Conclusion dan daftar References di akhir notebook.\nMemperbaiki cetak path menjadi relatif terhadap root repo (DATA_PATH.relative_to(ROOT)), menambahkan bagian kesimpulan (termasuk interpretasi r = 0,727 dan penegasan correlation ≠ causality), serta menambahkan 6 daftar referensi.\nTim 08 → ditindaklanjuti di commit b795ae0 & dicatat di paper.qmd\n\n\nPeer review terperinci (Decision: Request changes)\nYang sudah tervalidasi baik: dataset 150 baris & hasil n = 142 konsisten; korelasi Jam Belajar–IPK (r = 0,727) konsisten dengan garis regresi y = 0,055x + 2,34; skala IPK 0–4; notebook berjalan berurutan (In[1], In[2], …) dengan assert; data sintetis (seed 42) bebas kredensial/PII.Empat saran perbaikan:1. Tambah sel Conclusion + penjelasan singkat mengapa di tiap langkah pembersihan bagi pemula.2. Ubah print path absolut (/Users/fakhriathallah/UAS KIPP/...) ke DATA_PATH.relative_to(ROOT).3. Pecah bagian pembuka yang terlalu padat menjadi sub-bagian ringkas.4. Konfirmasi penamaan file gambar 04_04_01_korelasi_akademik.png: apakah untuk artefak C-C01 atau seharusnya 04_02_01_...?\nStatus per butir:• Butir 1 & 2 (Kesimpulan, Referensi, & Path Relatif): sudah ditindaklanjuti pada notebook S-C01 (commit b795ae0) dan diselaraskan dengan paper.qmd. Untuk penjelasan mengapa di tiap langkah pembersihan dan pemecahan blok pembuka di notebook eksternal, perlu diverifikasi/dipush pada file .ipynb di repo Fkkhrri/uas-kipp-triune-academic-commons (tidak berada di repo portfolio lokal ini).• Butir 4 (Klarifikasi penamaan gambar): disengaja sesuai taksonomi Tema 04 (K-C01 = 04.01.01, S-C01 = 04.02.01, P-C01 = 04.03.01, C-C01 = 04.04.01). Grafik validasi distribusi IPK untuk S-C01 memakai nama 04_02_01_validasi_ipk.png, sedangkan 04_04_01_korelasi_akademik.png merujuk pada studi kasus korelasi di artefak C-C01 (04.04.01).\nMasukan reviewer rekan & paper.qmd\n\n\nUji pengguna di luar tim\nBelum tercatat secara independen di luar Tim 07 dan Tim 08.\nDicatat jujur sebagai batas bukti saat ini pada paper.qmd; target uji selanjutnya adalah meminta minimal 2 mahasiswa di luar Tim 07–08 menjalankan Restart & Run All dan menulis 2 assert sendiri dalam ±20 menit.\nStatus terbuka (menunggu pelaksanaan uji luar tim)"
+  },
+  {
+    "objectID": "portfolio/UAS/02-review-dan-uji.html#checklist-paket-perbaikan-untuk-notebook-eksternal-0704-02-01-skill",
+    "href": "portfolio/UAS/02-review-dan-uji.html#checklist-paket-perbaikan-untuk-notebook-eksternal-0704-02-01-skill",
+    "title": "Review, Uji Pengguna, dan Revisi",
+    "section": "Checklist paket perbaikan untuk notebook eksternal (07/04-02-01-skill)",
+    "text": "Checklist paket perbaikan untuk notebook eksternal (07/04-02-01-skill)\nKarena berkas .ipynb berada di repositori eksternal tim (Fkkhrri/uas-kipp-triune-academic-commons), empat perbaikan berikut dirangkum agar siap dipastikan langsung di branch notebook:\n\nPath relatif pada output: pastikan seluruh print(...) menggunakan DATA_PATH.relative_to(ROOT) agar username/folder lokal tidak muncul di output sel tersimpan.\nBlok pembuka ringkas: pecah bagian pengantar menjadi sub-bagian terpisah (Tujuan 20 Menit, Dependensi & Cara Jalan, Hubungan K-C01 → S-C01 → P-C01 → C-C01).\nPenjelasan mengapa di tiap sel pembersihan: tambahkan 1–2 kalimat alasan domain sebelum kode dijalankan (mis. mengapa koma harus diganti titik sebelum to_numeric, mengapa nilai mustahil dikarantina menjadi NaN sebelum imputasi median, dan mengapa assert dipasang).\nSel Conclusion & References + konfirmasi nama gambar: pastikan sel akhir memuat interpretasi r = 0,727 (y = 0,055x + 2,34, korelasi bukan kausalitas), daftar pustaka [1]–[6], serta keterangan tegas pemisahan aset 04_02_01_validasi_ipk.png (S-C01) dan 04_04_01_korelasi_akademik.png (C-C01)."
+  },
+  {
+    "objectID": "portfolio/UAS/02-review-dan-uji.html#deklarasi-sumber-penggunaan-ai",
+    "href": "portfolio/UAS/02-review-dan-uji.html#deklarasi-sumber-penggunaan-ai",
+    "title": "Review, Uji Pengguna, dan Revisi",
+    "section": "Deklarasi sumber & penggunaan AI",
+    "text": "Deklarasi sumber & penggunaan AI\n\nSumber yang diperiksa: dokumentasi pandas (Working with missing data), Python assert, Rahm & Do (2000), Wickham (2014), McKinney (2022), serta output notebook 04_02_01_analisis_verifikasi_akademik.ipynb.\nPenggunaan AI: asisten AI generatif digunakan untuk membantu menyusun draf kode Putaran 1/2 serta draf struktur paper dan slide TAIDA. Semua kode hanya diterima setelah lolos 6 assert, seluruh angka dicocokkan ulang setelah Restart & Run All, dan saran narasi yang mengklaim korelasi r = 0,727 sebagai bukti kausalitas ditolak.\nPrivasi & izin: dataset seluruhnya sintetis (seed 42) tanpa data pribadi mahasiswa nyata; temuan kebocoran path lokal dari review telah dihapus."
   },
   {
     "objectID": "portfolio/UAS/04-refleksi-individual.html",
     "href": "portfolio/UAS/04-refleksi-individual.html",
     "title": "Refleksi Individual",
     "section": "",
-    "text": "Indeks · Contoh\nUlangi untuk setiap anggota atau tautkan halaman refleksi masing-masing."
+    "text": "Indeks · Contoh"
   },
   {
-    "objectID": "portfolio/UAS/04-refleksi-individual.html#nama-nim",
-    "href": "portfolio/UAS/04-refleksi-individual.html#nama-nim",
+    "objectID": "portfolio/UAS/04-refleksi-individual.html#maximillian-jose-andreas-a-18225023",
+    "href": "portfolio/UAS/04-refleksi-individual.html#maximillian-jose-andreas-a-18225023",
     "title": "Refleksi Individual",
-    "section": "[Nama — NIM]",
-    "text": "[Nama — NIM]\n\nKontribusi: [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].\nKomunikasi dan kolaborasi: [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].\nIntegritas AI: [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].\nPembelajaran: [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa]."
+    "section": "Maximillian Jose Andreas A — 18225023",
+    "text": "Maximillian Jose Andreas A — 18225023\n\nKontribusi: Saya mengerjakan artefak keterampilan S-C01 (04.02.01) dalam Tema 04 (AI for Coding & Data Analysis, Tim 07), mencakup penyusunan pipeline 5 langkah pembersihan dan 6 assert pada notebook 04_02_01_analisis_verifikasi_akademik.ipynb (branch 07/04-02-01-skill), perbaikan lintas review pada commit b795ae0, grafik distribusi 04_02_01_validasi_ipk.png, paper TAIDA, serta slide presentasi 5 menit.\nKomunikasi dan kolaborasi: Masukan paling menentukan datang dari review Tim 08 dan catatan Request changes rekan. Walaupun secara teknis angka 150 baris, n = 142, dan r = 0,727 sudah konsisten, reviewer menunjukkan hal yang terlewat dari perspektif pembaca baru: output sel sempat mencetak path absolut folder pribadi (/Users/.../UAS KIPP/...), bagian pembuka terlalu padat, belum ada penjelasan mengapa di tiap langkah pembersihan, dan bagian akhir belum ditutup dengan kesimpulan serta referensi. Masukan itu mengubah cara saya memandang artefak teknis—notebook pembelajaran tidak cukup benar secara kode, tetapi harus aman secara privasi dan mudah diikuti pemula.\nIntegritas AI: AI generatif membantu menyusun draf kode pandas dan merapikan draf narasi paper/slide. Saya memverifikasi seluruh klaim dengan menjalankan ulang notebook (Restart & Run All), mengunci hasil dengan 6 assert, menolak penyederhanaan yang mengabaikan desimal koma, dan menolak framing yang menyamakan korelasi (r = 0,727) dengan sebab-akibat. Keterbatasan yang tetap saya akui: data masih sintetis (seed 42), imputasi median mempersempit variasi data, dan uji pengguna independen di luar Tim 07–08 masih perlu didokumentasikan.\nPembelajaran: Pelajaran utama saya di UAS adalah “kode yang berjalan tanpa error belum tentu benar secara domain, dan notebook yang benar bagi pembuatnya belum tentu siap dipakai oleh pembaca lain.” Langkah perbaikan terukur berikutnya adalah memastikan seluruh sub-bagian pembuka serta penjelasan why pada notebook cabang tim sinkron dengan paper.qmd, lalu mengujinya bersama minimal dua mahasiswa di luar Tim 07–08 untuk memperoleh umpan balik eksekusi langsung."
   },
   {
     "objectID": "portfolio/UAS/paper.html",
@@ -6175,7 +6242,7 @@
     "href": "portfolio/UAS/paper.html#iii.-artefak-dan-hasil-pengujian-desire",
     "title": "Data Bersih Sebelum Kesimpulan: Notebook S-C01 untuk Analisis Data Akademik Berbantuan AI yang Terverifikasi",
     "section": "III. ARTEFAK DAN HASIL PENGUJIAN [Desire]",
-    "text": "III. ARTEFAK DAN HASIL PENGUJIAN [Desire]\n\nA. RANCANGAN ARTEFAK\nS-C01 (04.02.01) terdiri atas halaman panduan keterampilan dan notebook 04_02_01_analisis_verifikasi_akademik.ipynb [6]. Artefak ini berada di tengah alur Tema 04: konsep (K-C01) → notebook (S-C01) → prompt terkendali (P-C01) → studi kasus (C-C01). Pembagian perannya mengikuti prinsip Triune:\n\nKecerdasan individu (II): pengguna menetapkan aturan domain, misalnya IPK 0,00–4,00 dan kehadiran 0–100%.\nKecerdasan kolektif (CI): rekan menjalankan ulang notebook dan memberi review. Review Tim 08 sudah ditindaklanjuti.\nAI: membantu menulis draf kode, tetapi hasilnya hanya diterima setelah lolos assert.\n\nNotebook menjalankan dua putaran. Putaran 1 meniru kode naif. Putaran 2 menerapkan lima langkah berurutan:\n\nganti koma menjadi titik sebelum konversi angka;\nhapus duplikat berdasarkan NIM;\nkarantina nilai di luar rentang menjadi NaN;\nisi sel kosong dengan median;\nkunci hasilnya dengan enam assert [5].\n\nPrinsip struktur tabel rapi mengikuti Wickham [1] dan praktik pandas [3].\n\n\nB. HASIL PENGUJIAN\nTABEL I membandingkan kedua putaran pada dataset yang sama. Gambar 1 memperlihatkan distribusi IPK sebelum dan sesudah validasi.\n\nTABEL I. Hasil pembersihan naif dan tervalidasi\n\n\nMetrik (dataset 150 baris)\nPutaran 1 (naif)\nPutaran 2 (S-C01)\n\n\n\n\nMahasiswa unik tersisa\n98 dari 142\n142 dari 142\n\n\nNilai mustahil yang lolos\n8\n0\n\n\nSimpangan baku IPK\n0,573\n0,374\n\n\nRentang IPK\n−0,45 sampai 4,78\n2,09 sampai 3,98\n\n\nPemeriksaan assert\ntidak ada\n6 dari 6 lulus\n\n\n\n\n\n\n\n\n\nGambar 1: Distribusi IPK pada Putaran 1 dan Putaran 2 (output notebook S-C01).\n\n\n\nPada data yang sudah diverifikasi, jam belajar per minggu berkorelasi paling kuat dengan IPK (r = 0,727). Angka ini sengaja dilaporkan sebagai asosiasi, bukan sebab-akibat.\n\n\nC. BATASAN DAN ETIKA\nData bersifat sintetis (seed 42), sehingga angkanya menggambarkan metode, bukan kondisi mahasiswa nyata. Imputasi median menyempitkan variasi data. Uji pengguna oleh mahasiswa di luar Tim 07–08 belum tercatat: [ISI SETELAH UJI NYATA]. Notebook tidak memakai data pribadi apa pun."
+    "text": "III. ARTEFAK DAN HASIL PENGUJIAN [Desire]\n\nA. RANCANGAN ARTEFAK\nS-C01 (04.02.01) terdiri atas halaman panduan keterampilan dan notebook 04_02_01_analisis_verifikasi_akademik.ipynb [6]. Artefak ini berada di tengah alur Tema 04: konsep (K-C01) → notebook (S-C01) → prompt terkendali (P-C01) → studi kasus (C-C01). Pembagian perannya mengikuti prinsip Triune:\n\nKecerdasan individu (II): pengguna menetapkan aturan domain, misalnya IPK 0,00–4,00 dan kehadiran 0–100%.\nKecerdasan kolektif (CI): rekan menjalankan ulang notebook dan memberi review. Review Tim 08 sudah ditindaklanjuti.\nAI: membantu menulis draf kode, tetapi hasilnya hanya diterima setelah lolos assert.\n\nNotebook menjalankan dua putaran. Putaran 1 meniru kode naif. Putaran 2 menerapkan lima langkah berurutan:\n\nganti koma menjadi titik sebelum konversi angka;\nhapus duplikat berdasarkan NIM;\nkarantina nilai di luar rentang menjadi NaN;\nisi sel kosong dengan median;\nkunci hasilnya dengan enam assert [5].\n\nPrinsip struktur tabel rapi mengikuti Wickham [1] dan praktik pandas [3].\n\n\nB. HASIL PENGUJIAN\nTABEL I membandingkan kedua putaran pada dataset yang sama. Gambar 1 memperlihatkan distribusi IPK sebelum dan sesudah validasi.\n\nTABEL I. Hasil pembersihan naif dan tervalidasi\n\n\nMetrik (dataset 150 baris)\nPutaran 1 (naif)\nPutaran 2 (S-C01)\n\n\n\n\nMahasiswa unik tersisa\n98 dari 142\n142 dari 142\n\n\nNilai mustahil yang lolos\n8\n0\n\n\nSimpangan baku IPK\n0,573\n0,374\n\n\nRentang IPK\n−0,45 sampai 4,78\n2,09 sampai 3,98\n\n\nPemeriksaan assert\ntidak ada\n6 dari 6 lulus\n\n\n\n\n\n\n\n\n\nGambar 1: Distribusi IPK pada Putaran 1 dan Putaran 2 (output notebook S-C01).\n\n\n\nPada data yang sudah diverifikasi, jam belajar per minggu berkorelasi paling kuat dengan IPK (r = 0,727). Angka ini sengaja dilaporkan sebagai asosiasi, bukan sebab-akibat.\n\n\nC. BATASAN DAN ETIKA\nData bersifat sintetis (seed 42), sehingga angkanya menggambarkan metode, bukan kondisi mahasiswa nyata. Imputasi median menyempitkan variasi data. Validasi yang sudah tercatat hingga tahap ini berasal dari review lintas tim (Tim 08) dan tindak lanjut perbaikannya (commit b795ae0), sedangkan uji pengguna independen di luar Tim 07–08 belum terdokumentasi dan dijadwalkan sebagai tahap evaluasi berikutnya. Notebook tidak memakai data pribadi apa pun."
   },
   {
     "objectID": "portfolio/UAS/paper.html#iv.-panduan-memulai-action",
