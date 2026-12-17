@@ -77,35 +77,6 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
 
 </head>
 
@@ -218,13 +189,13 @@ window.Quarto = {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/week-04.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Intra-Self Communication Journal</span></a>
+ <span class="menu-text">Five-Language Translation Portfolio</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/week-05.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Intra-Self Communication Journal</span></a>
+ <span class="menu-text">Professional Discovery Interview</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -327,6 +298,20 @@ window.Quarto = {
   <li><a href="#u007---mahasiswa---tahap-f-hasil-refleksi" id="toc-u007---mahasiswa---tahap-f-hasil-refleksi" class="nav-link" data-scroll-target="#u007---mahasiswa---tahap-f-hasil-refleksi">U007 - Mahasiswa - Tahap F: Hasil &amp; Refleksi</a></li>
   <li><a href="#ai007---fasilitator---tahap-g-konfirmasi-final" id="toc-ai007---fasilitator---tahap-g-konfirmasi-final" class="nav-link" data-scroll-target="#ai007---fasilitator---tahap-g-konfirmasi-final">AI007 - Fasilitator - Tahap G: Konfirmasi Final</a></li>
   <li><a href="#u008---mahasiswa---tahap-g-konfirmasi-final" id="toc-u008---mahasiswa---tahap-g-konfirmasi-final" class="nav-link" data-scroll-target="#u008---mahasiswa---tahap-g-konfirmasi-final">U008 - Mahasiswa - Tahap G: Konfirmasi Final</a></li>
+  <li><a href="#sesi-lanjutan-17-desember-2026" id="toc-sesi-lanjutan-17-desember-2026" class="nav-link" data-scroll-target="#sesi-lanjutan-17-desember-2026">Sesi lanjutan — 17 Desember 2026</a>
+  <ul class="collapse">
+  <li><a href="#ai008---fasilitator---dialog-diri-awal-dan-respons-batin" id="toc-ai008---fasilitator---dialog-diri-awal-dan-respons-batin" class="nav-link" data-scroll-target="#ai008---fasilitator---dialog-diri-awal-dan-respons-batin">AI008 - Fasilitator - Dialog Diri Awal dan Respons Batin</a></li>
+  <li><a href="#u009---mahasiswa---dialog-diri-awal-dan-respons-batin" id="toc-u009---mahasiswa---dialog-diri-awal-dan-respons-batin" class="nav-link" data-scroll-target="#u009---mahasiswa---dialog-diri-awal-dan-respons-batin">U009 - Mahasiswa - Dialog Diri Awal dan Respons Batin</a></li>
+  <li><a href="#ai009---fasilitator---validasi-dugaan-dan-revisi-dialog-diri" id="toc-ai009---fasilitator---validasi-dugaan-dan-revisi-dialog-diri" class="nav-link" data-scroll-target="#ai009---fasilitator---validasi-dugaan-dan-revisi-dialog-diri">AI009 - Fasilitator - Validasi Dugaan dan Revisi Dialog Diri</a></li>
+  <li><a href="#u010---mahasiswa---validasi-dugaan-dan-revisi-dialog-diri" id="toc-u010---mahasiswa---validasi-dugaan-dan-revisi-dialog-diri" class="nav-link" data-scroll-target="#u010---mahasiswa---validasi-dugaan-dan-revisi-dialog-diri">U010 - Mahasiswa - Validasi Dugaan dan Revisi Dialog Diri</a></li>
+  <li><a href="#ai010---fasilitator---uji-ulang-dengan-hambatan-baru" id="toc-ai010---fasilitator---uji-ulang-dengan-hambatan-baru" class="nav-link" data-scroll-target="#ai010---fasilitator---uji-ulang-dengan-hambatan-baru">AI010 - Fasilitator - Uji Ulang dengan Hambatan Baru</a></li>
+  <li><a href="#u011---mahasiswa---uji-ulang-dengan-hambatan-baru" id="toc-u011---mahasiswa---uji-ulang-dengan-hambatan-baru" class="nav-link" data-scroll-target="#u011---mahasiswa---uji-ulang-dengan-hambatan-baru">U011 - Mahasiswa - Uji Ulang dengan Hambatan Baru</a></li>
+  <li><a href="#ai011---fasilitator---penerapan-nyata-presentasi-optisense-minggu-13" id="toc-ai011---fasilitator---penerapan-nyata-presentasi-optisense-minggu-13" class="nav-link" data-scroll-target="#ai011---fasilitator---penerapan-nyata-presentasi-optisense-minggu-13">AI011 - Fasilitator - Penerapan Nyata: Presentasi OptiSense (Minggu 13)</a></li>
+  <li><a href="#u012---mahasiswa---penerapan-nyata-presentasi-optisense-minggu-13" id="toc-u012---mahasiswa---penerapan-nyata-presentasi-optisense-minggu-13" class="nav-link" data-scroll-target="#u012---mahasiswa---penerapan-nyata-presentasi-optisense-minggu-13">U012 - Mahasiswa - Penerapan Nyata: Presentasi OptiSense (Minggu 13)</a></li>
+  <li><a href="#ai012---fasilitator---refleksi-dan-batas-transfer" id="toc-ai012---fasilitator---refleksi-dan-batas-transfer" class="nav-link" data-scroll-target="#ai012---fasilitator---refleksi-dan-batas-transfer">AI012 - Fasilitator - Refleksi dan Batas Transfer</a></li>
+  <li><a href="#u013---mahasiswa---refleksi-dan-batas-transfer" id="toc-u013---mahasiswa---refleksi-dan-batas-transfer" class="nav-link" data-scroll-target="#u013---mahasiswa---refleksi-dan-batas-transfer">U013 - Mahasiswa - Refleksi dan Batas Transfer</a></li>
+  <li><a href="#ai013---fasilitator---penutup-sesi-lanjutan" id="toc-ai013---fasilitator---penutup-sesi-lanjutan" class="nav-link" data-scroll-target="#ai013---fasilitator---penutup-sesi-lanjutan">AI013 - Fasilitator - Penutup Sesi Lanjutan</a></li>
+  </ul></li>
   </ul></li>
   <li><a href="#d-hasil-evaluasi-dan-refleksi" id="toc-d-hasil-evaluasi-dan-refleksi" class="nav-link" data-scroll-target="#d-hasil-evaluasi-dan-refleksi">D) Hasil, Evaluasi, dan Refleksi</a>
   <ul class="collapse">
@@ -382,6 +367,7 @@ window.Quarto = {
 </div>
 <div class="callout-body-container callout-body">
 <p>Laporan Sesi 1 telah terisi lengkap berdasarkan proses simulasi, dialog cermin pembanding, uji ulang, refleksi, dan konfirmasi akhir.</p>
+<p><strong>Revisi 17 Desember 2026:</strong> transkrip U001–U008 dan AI001–AI007 tidak diubah. Ditambahkan sesi lanjutan AI008–AI013 dan U009–U013: respons batin terhadap pesan awal, pemeriksaan dugaan, uji ulang dengan hambatan baru, penerapan nyata pada presentasi OptiSense (Minggu 13), serta refleksi dan batas transfer. Jawaban U009–U013 ditulis mahasiswa dan dirapikan formatnya dengan bantuan AI tanpa mengubah isi. Bagian D diperbarui mengikuti bukti tersebut.</p>
 </div>
 </div>
 <section id="a-identitas" class="level1">
@@ -440,7 +426,7 @@ window.Quarto = {
 </tr>
 <tr class="odd">
 <td>Kelengkapan transkrip</td>
-<td>Lengkap (seluruh 15 giliran dialog dari U001–U008 dan AI001–AI007 terekam utuh)</td>
+<td>Lengkap (U001–U008 dan AI001–AI007 dari sesi 14 Oktober 2026, ditambah sesi lanjutan AI008–AI013 dan U009–U013 pada 17 Desember 2026)</td>
 </tr>
 <tr class="even">
 <td>Nama laporan menurut paket</td>
@@ -732,6 +718,109 @@ window.Quarto = {
 <h3 class="anchored" data-anchor-id="u008---mahasiswa---tahap-g-konfirmasi-final">U008 - Mahasiswa - Tahap G: Konfirmasi Final</h3>
 <p>Saya mengonfirmasi bahwa ringkasan identitas, tujuan, dan refleksi sesi sudah sesuai. Target utama saya adalah mengembangkan kemampuan public speaking dan komunikasi asertif agar dalam satu tahun ke depan saya mampu memandu kegiatan himpunan atau kampus di depan audiens baru tanpa terlalu bergantung pada catatan dan tanpa kehilangan arah ketika merasa gugup. Simulasi bersama Dimas membantu saya memahami bahwa keberhasilan komunikasi tidak hanya bergantung pada kepercayaan diri, tetapi juga pada kemampuan menyampaikan gagasan secara konkret, terstruktur, dan sesuai dengan kebutuhan audiens. Ketika Dimas mempertanyakan ukuran keberhasilan yang jelas, saya belajar bahwa pendekatan komunikasi perlu dilengkapi indikator yang dapat dievaluasi. Sementara itu, latihan menyusun self-talk membantu saya mengubah kekhawatiran tentang kemungkinan blank atau berbicara terbata-bata menjadi langkah konkret, seperti mengatur napas, menyiapkan tiga poin utama, dan berhenti sejenak untuk menyusun kembali pikiran. Kedua proses ini berkaitan langsung dengan target saya: simulasi bersama Dimas melatih kemampuan beradaptasi dengan karakter audiens, sedangkan self-talk menjadi strategi untuk mengelola kecemasan saat memandu diskusi. Saya menyadari bahwa kemampuan tersebut belum dapat dinyatakan sepenuhnya berhasil hanya berdasarkan simulasi, sehingga saya perlu mengujinya dalam latihan nyata. Sebagai tindak lanjut, minggu ini saya akan berlatih memimpin diskusi mandiri selama 5–10 menit dengan menyiapkan tiga poin utama dan dua pertanyaan terbuka, kemudian merekam latihan tersebut untuk mengevaluasi keteraturan penyampaian, kemampuan mengatasi jeda, dan kejelasan komunikasi. Hasil evaluasi ini akan menjadi dasar untuk memperbaiki latihan berikutnya secara bertahap hingga saya lebih siap memandu kegiatan himpunan atau kampus dalam satu tahun ke depan.</p>
 </section>
+<section id="sesi-lanjutan-17-desember-2026" class="level2">
+<h2 class="anchored" data-anchor-id="sesi-lanjutan-17-desember-2026">Sesi lanjutan — 17 Desember 2026</h2>
+<section id="ai008---fasilitator---dialog-diri-awal-dan-respons-batin" class="level3">
+<h3 class="anchored" data-anchor-id="ai008---fasilitator---dialog-diri-awal-dan-respons-batin">AI008 - Fasilitator - Dialog Diri Awal dan Respons Batin</h3>
+<p>Bayangkan lima menit lagi Anda harus memandu diskusi dengan orang-orang yang belum Anda kenal. Bacakan pesan untuk diri sendiri di U002 (“Rasa gugup di depan orang baru itu nyata, tapi bukan tanda kamu tidak mampu. Kamu sudah nyaman berbicara dengan banyak orang, itu modal…”). Apa yang terasa? Bagian mana yang membantu dan mana yang tidak? Kalau Anda tiba-tiba <em>blank</em>, apakah pesan itu memberi tahu apa yang harus dilakukan?</p>
+</section>
+<section id="u009---mahasiswa---dialog-diri-awal-dan-respons-batin" class="level3">
+<h3 class="anchored" data-anchor-id="u009---mahasiswa---dialog-diri-awal-dan-respons-batin">U009 - Mahasiswa - Dialog Diri Awal dan Respons Batin</h3>
+<p>Saya merasa cukup terbantu dan sedikit lebih tenang, meskipun belum sepenuhnya percaya diri. Pesan tersebut mengingatkan saya bahwa rasa gugup merupakan sesuatu yang wajar dan bukan bukti bahwa saya tidak mampu berbicara.</p>
+<p>Bagian yang paling membantu adalah kalimat bahwa rasa gugup di depan orang baru bukan berarti saya tidak mampu. Sebelumnya, saya cenderung melihat kegugupan sebagai sesuatu yang harus dihilangkan agar dapat tampil dengan baik.</p>
+<p>Namun, pesan tersebut lebih banyak memberikan dukungan secara mental daripada petunjuk praktis. Apabila saya tiba-tiba <em>blank</em> ketika memandu diskusi, pesan tersebut belum memberikan arahan yang jelas; saya hanya diingatkan untuk percaya diri, tetapi belum diberi langkah konkret untuk melanjutkan pembicaraan. Saya mungkin masih akan merasa bingung. Oleh karena itu, pesan untuk diri sendiri seharusnya tidak hanya memberikan motivasi, tetapi juga menjadi pengingat mengenai strategi yang dapat langsung diterapkan.</p>
+</section>
+<section id="ai009---fasilitator---validasi-dugaan-dan-revisi-dialog-diri" class="level3">
+<h3 class="anchored" data-anchor-id="ai009---fasilitator---validasi-dugaan-dan-revisi-dialog-diri">AI009 - Fasilitator - Validasi Dugaan dan Revisi Dialog Diri</h3>
+<p>Mari periksa beberapa dugaan di laporan Anda. (a) U002 menyebut Anda <em>extrovert</em> dan nyaman bersosialisasi, tetapi saat memimpin doa di SMA Anda terbata-bata. Apakah nyaman mengobrol santai sama dengan siap berbicara di depan banyak orang? (b) Apakah <em>blank</em> Anda lebih karena cemas, karena materi belum siap, atau keduanya, dan seberapa yakin Anda? (c) U002 menargetkan tampil tanpa gugup, sedangkan U007 menyimpulkan gugup tidak harus hilang; target mana yang realistis? (d) U006 menyuruh “lihat catatanmu”, sedangkan U008 menargetkan “tanpa terlalu bergantung pada catatan”; bagaimana menyelaraskannya? (e) Tulis ulang pesan untuk diri sendiri dan amati respons batin Anda.</p>
+</section>
+<section id="u010---mahasiswa---validasi-dugaan-dan-revisi-dialog-diri" class="level3">
+<h3 class="anchored" data-anchor-id="u010---mahasiswa---validasi-dugaan-dan-revisi-dialog-diri">U010 - Mahasiswa - Validasi Dugaan dan Revisi Dialog Diri</h3>
+<p><strong>a.</strong> Nyaman mengobrol santai tidak selalu berarti siap berbicara di depan banyak orang. Dalam percakapan santai, komunikasi lebih fleksibel dan saya bisa menyesuaikan jawaban berdasarkan respons lawan bicara. Di depan banyak orang, saya perlu menyampaikan gagasan secara terstruktur, menjaga perhatian audiens, mengatur alur, dan menghadapi pertanyaan tak terduga, ditambah tekanan karena perhatian banyak orang tertuju kepada saya. Pengalaman memimpin doa di SMA menunjukkan bahwa kemampuan bersosialisasi tidak otomatis membuat saya percaya diri di depan audiens. Kemampuan komunikasi interpersonal dan berbicara di depan umum saling berkaitan, tetapi tidak sepenuhnya sama.</p>
+<p><strong>b.</strong> Kondisi <em>blank</em> saya kemungkinan disebabkan kombinasi kecemasan dan persiapan materi yang kurang matang. Saya belum bisa memastikan mana yang lebih besar pengaruhnya, tetapi cukup yakin keduanya saling memengaruhi. Dari sisi kecemasan, saya terkadang terlalu memikirkan bagaimana orang lain menilai penampilan saya sehingga konsentrasi terganggu. Dari sisi materi, saya pernah presentasi dengan persiapan seadanya sehingga tidak cukup menguasai materi untuk mengantisipasi pertanyaan. Keduanya bisa membentuk lingkaran: persiapan kurang membuat saya tidak yakin, lalu ketika gugup muncul saya makin sulit mengingat poin yang disiapkan. Saya perlu membedakan kedua penyebab ini agar solusinya tepat.</p>
+<p><strong>c.</strong> Target yang lebih realistis adalah tetap mampu melanjutkan pembicaraan meskipun masih gugup. Target awal tanpa gugup terlalu ideal karena gugup tidak selalu dapat saya kendalikan sepenuhnya. Indikator baru saya:</p>
+<ol type="1">
+<li>Mampu memulai pembicaraan tanpa menunda terlalu lama karena gugup.</li>
+<li>Mampu menyampaikan poin-poin utama secara runtut meskipun kalimatnya tidak selalu sempurna.</li>
+<li>Ketika <em>blank</em>, mampu mengambil jeda sejenak lalu melanjutkan.</li>
+<li>Mampu menggunakan catatan sebagai alat bantu tanpa terus-menerus membacanya.</li>
+<li>Mampu merespons pertanyaan audiens dengan tenang, termasuk mengakui hal yang belum saya kuasai.</li>
+</ol>
+<p><strong>d.</strong> Menggunakan catatan dan tidak bergantung pada catatan bukan dua hal yang bertentangan. Saya akan melakukannya bertahap: awalnya catatan cukup lengkap untuk memahami alur, lalu dikurangi menjadi poin utama, kata kunci, dan beberapa data penting. Saya membiasakan diri menjelaskan setiap poin dengan bahasa sendiri, dan ketika <em>blank</em> saya bisa melihat kata kunci untuk kembali ke alur. Tujuannya bukan menghilangkan catatan, melainkan menjadikannya alat bantu, bukan ketergantungan.</p>
+<p><strong>e.</strong> Pesan baru untuk diri sendiri:</p>
+<blockquote class="blockquote">
+<p>“Kamu tidak harus menghilangkan rasa gugup untuk bisa berbicara dengan baik. Fokuslah pada tiga poin utama yang ingin kamu sampaikan, ambil jeda dan tarik napas ketika mulai kehilangan arah, lalu lanjutkan dari bagian yang paling kamu pahami. Jika ada pertanyaan yang belum kamu kuasai, tidak masalah untuk mengakuinya dan menjelaskan bahwa kamu perlu memastikan jawabannya terlebih dahulu.”</p>
+</blockquote>
+<p>Setelah membacanya, saya merasa lebih siap dibandingkan saat membaca pesan awal di U002. Pesan ini tidak hanya memberi dorongan mental, tetapi juga langkah konkret ketika menghadapi kesulitan. Pesan ini lebih realistis karena tidak menuntut saya tampil sempurna, sehingga saya lebih berfokus pada proses komunikasi daripada mengkhawatirkan penilaian orang lain.</p>
+</section>
+<section id="ai010---fasilitator---uji-ulang-dengan-hambatan-baru" class="level3">
+<h3 class="anchored" data-anchor-id="ai010---fasilitator---uji-ulang-dengan-hambatan-baru">AI010 - Fasilitator - Uji Ulang dengan Hambatan Baru</h3>
+<p>Anda memandu diskusi 15 menit dengan mahasiswa jurusan lain. Pada menit ketujuh, seorang peserta bertanya hal yang tidak Anda kuasai, lalu semua diam dan menatap Anda. Anda mulai <em>blank</em>. (a) Apa yang Anda katakan kepada diri sendiri? (b) Apa kalimat yang Anda ucapkan kepada peserta? (c) Apakah pesan baru di U010 cukup, atau perlu langkah tambahan?</p>
+</section>
+<section id="u011---mahasiswa---uji-ulang-dengan-hambatan-baru" class="level3">
+<h3 class="anchored" data-anchor-id="u011---mahasiswa---uji-ulang-dengan-hambatan-baru">U011 - Mahasiswa - Uji Ulang dengan Hambatan Baru</h3>
+<p><strong>a.</strong> Kepada diri sendiri:</p>
+<blockquote class="blockquote">
+<p>“Tenang, saya tidak harus mengetahui semua jawaban saat ini juga. Ambil jeda sebentar, pahami kembali pertanyaannya, dan jawab berdasarkan hal yang memang saya ketahui. Kalau belum tahu, tidak perlu memaksakan jawaban. Saya masih bisa mengarahkan diskusi agar tetap berjalan.”</p>
+</blockquote>
+<p>Saya perlu mengingatkan diri bahwa tidak mengetahui suatu jawaban bukan berarti saya gagal memimpin diskusi.</p>
+<p><strong>b.</strong> Kepada peserta:</p>
+<blockquote class="blockquote">
+<p>“Terima kasih atas pertanyaannya. Menurut saya, itu merupakan hal yang cukup menarik untuk dibahas. Untuk bagian tersebut, saya belum memiliki informasi yang cukup untuk memberikan jawaban yang benar-benar tepat. Namun, berdasarkan hal yang saya pahami sejauh ini, ada beberapa aspek yang bisa kita pertimbangkan. Mungkin kita bisa mulai dari aspek tersebut terlebih dahulu, kemudian kita lihat apakah ada tambahan pandangan dari teman-teman yang lain.”</p>
+</blockquote>
+<p>Kalimat ini memungkinkan saya merespons tanpa memberikan informasi yang belum tentu benar, sekaligus mengembalikan diskusi kepada peserta lain. Sebagai pemandu, tanggung jawab saya bukan selalu menjadi orang yang paling tahu, tetapi memastikan setiap peserta punya kesempatan berpendapat dan diskusi tetap terarah.</p>
+<p><strong>c.</strong> Pesan baru di U010 sudah cukup membantu, tetapi masih butuh satu langkah tambahan. Pesan itu mengingatkan untuk mengambil jeda, menarik napas, dan kembali ke poin yang dipahami, tetapi belum memuat strategi untuk pertanyaan yang benar-benar tidak saya kuasai. Langkah tambahannya: <strong>mengakui keterbatasan pengetahuan, mengklarifikasi pertanyaan bila perlu, lalu mengajak peserta lain memberikan perspektif.</strong> Ini mengubah pandangan saya tentang peran moderator: moderator tidak harus menjadi pusat informasi, tetapi harus menjaga komunikasi tetap produktif dalam situasi yang tidak terduga.</p>
+</section>
+<section id="ai011---fasilitator---penerapan-nyata-presentasi-optisense-minggu-13" class="level3">
+<h3 class="anchored" data-anchor-id="ai011---fasilitator---penerapan-nyata-presentasi-optisense-minggu-13">AI011 - Fasilitator - Penerapan Nyata: Presentasi OptiSense (Minggu 13)</h3>
+<p>Setelah UTS, Anda mempresentasikan <em>pitch deck</em> OptiSense di depan kelas besar WI2001 dan menerima kritik bahwa alatnya agak mahal. (a) Apakah Anda gugup atau sempat <em>blank</em>? (b) Apakah Anda memakai strategi UTS-1? (c) Apa yang Anda rasakan dan bagaimana Anda merespons kritik harga? (d) Apa yang berhasil, apa yang tidak, dan apa yang akan Anda ubah?</p>
+</section>
+<section id="u012---mahasiswa---penerapan-nyata-presentasi-optisense-minggu-13" class="level3">
+<h3 class="anchored" data-anchor-id="u012---mahasiswa---penerapan-nyata-presentasi-optisense-minggu-13">U012 - Mahasiswa - Penerapan Nyata: Presentasi OptiSense (Minggu 13)</h3>
+<p><em>(Rekonstruksi dari ingatan; presentasi tidak direkam dan tanggal pastinya tidak dicatat.)</em></p>
+<p><strong>a.</strong> Presentasi di depan kelas besar memiliki tekanan tersendiri karena audiensnya cukup banyak dan saya perlu menyampaikan gagasan secara jelas; situasinya berbeda dengan percakapan santai. Saya tidak mengingat secara pasti apakah saat itu saya sempat <em>blank</em> atau terbata-bata pada bagian tertentu, sehingga saya tidak ingin mengklaim presentasi tersebut berlangsung tanpa hambatan sama sekali. Yang penting, saya benar-benar melaksanakan presentasi di depan audiens dan mendapat respons langsung, bukan hanya melalui latihan atau simulasi.</p>
+<p><strong>b.</strong> Saya belum dapat memastikan bahwa saya menerapkan strategi UTS-1 secara sadar dan berurutan, seperti mengatur napas, mengingat tiga poin utama, dan mengambil jeda. Persiapan struktur <em>pitch deck</em> dan pemahaman materi tetap membantu saya menyampaikan presentasi. Ini menunjukkan bahwa strategi yang sudah dipelajari belum tentu langsung menjadi kebiasaan otomatis; saat presentasi sebenarnya, saya lebih berfokus pada penyampaian materi dan alur. Strategi mengatasi gugup perlu dilatih berulang agar bisa dipakai secara alami.</p>
+<p><strong>c.</strong> Kritik bahwa alatnya agak mahal menurut saya relevan karena harga adalah pertimbangan penting bagi calon pengguna. Saya melihatnya sebagai tantangan: saya tidak cukup menjelaskan fitur dan manfaat, tetapi juga perlu menunjukkan mengapa produk layak dipilih. Saya tidak mengingat secara pasti kalimat yang saya ucapkan saat menanggapi komentar tersebut, sehingga saya tidak ingin mengarang respons seolah-olah saya masih mengingat percakapan persisnya. Bila menghadapi pertanyaan yang sama, saya akan menjelaskan hubungan antara harga, manfaat, dan nilai OptiSense, bukan sekadar membantah kritik. Kritik itu juga menjadi bahan evaluasi: berarti nilai dan manfaat produk belum tersampaikan cukup jelas.</p>
+<p><strong>d.</strong> Yang berhasil: saya mampu membawa gagasan OptiSense ke forum kelas besar dan mendapat respons nyata, termasuk kritik harga. Yang perlu diperbaiki: penjelasan nilai produk, yaitu mengapa produk relevan, siapa yang membutuhkan, dan apakah manfaatnya sebanding dengan biayanya. Bila presentasi lagi, saya akan memperdalam penguasaan materi pada aspek yang berpotensi ditanyakan, menyiapkan pertanyaan kritis (harga, kelayakan penggunaan, manfaat), menyusun poin utama agar tidak bergantung pada teks <em>pitch deck</em>, dan membiasakan diri mengambil jeda sebelum menjawab pertanyaan. Kemampuan berbicara di depan umum tidak hanya diuji saat menyampaikan materi yang sudah dipersiapkan, tetapi juga saat merespons kritik dan pertanyaan secara langsung.</p>
+</section>
+<section id="ai012---fasilitator---refleksi-dan-batas-transfer" class="level3">
+<h3 class="anchored" data-anchor-id="ai012---fasilitator---refleksi-dan-batas-transfer">AI012 - Fasilitator - Refleksi dan Batas Transfer</h3>
+<p>Bandingkan pesan awal U002, revisi U006, pesan baru U010, uji ulang U011, dan pengalaman U012. (a) Dugaan apa tentang diri Anda yang perlu dikoreksi? (b) Apakah pendekatan berbasis metrik dan data yang Anda pelajari dari Dimas (U005) cocok untuk diri Anda sendiri? (c) Dalam situasi apa strategi Anda tidak berlaku? (d) Apa satu hal yang akan Anda lakukan berbeda pada kesempatan berbicara berikutnya?</p>
+</section>
+<section id="u013---mahasiswa---refleksi-dan-batas-transfer" class="level3">
+<h3 class="anchored" data-anchor-id="u013---mahasiswa---refleksi-dan-batas-transfer">U013 - Mahasiswa - Refleksi dan Batas Transfer</h3>
+<p><strong>a.</strong> Ada beberapa dugaan yang perlu saya koreksi:</p>
+<ol type="1">
+<li>Karena saya <em>extrovert</em> dan nyaman bersosialisasi, saya menganggap seharusnya saya juga percaya diri di depan banyak orang. Kenyataannya, kemampuan berinteraksi santai tidak otomatis membuat saya siap untuk situasi formal (U010a).</li>
+<li>Saya menganggap keberhasilan berbicara ditandai tidak adanya rasa gugup. Yang lebih penting adalah tetap melanjutkan dan mengelola situasi saat kesulitan (U010c).</li>
+<li>Saya melihat catatan sebagai sumber ketergantungan. Padahal catatan bisa menjadi alat bantu selama saya memahami materi; ketergantungannya yang dikurangi bertahap (U010d).</li>
+<li>Saya menganggap <em>blank</em> selalu disebabkan gugup. Kurangnya persiapan dan penguasaan materi juga bisa menjadi penyebab, sehingga saya perlu memperbaiki aspek mental sekaligus teknis (U010b).</li>
+<li>Keberhasilan presentasi tidak hanya diukur dari kelancaran berbicara, tetapi juga dari kemampuan memahami kebutuhan audiens, menerima kritik, dan memberi respons yang relevan (U012).</li>
+</ol>
+<p><strong>b.</strong> Pendekatan berbasis metrik dan data dari Dimas dapat diterapkan pada diri saya, tetapi tidak secara kaku. Untuk pengembangan komunikasi pribadi, pendekatan yang terlalu berorientasi angka berpotensi menjadi tekanan baru; misalnya target tanpa kesalahan, tidak boleh terbata-bata, atau harus mendapat respons positif dari semua audiens justru membuat saya memikirkan hasil akhir daripada proses. Saya ingin memakai metrik sebagai alat evaluasi, bukan standar mutlak:</p>
+<ol type="1">
+<li>Apakah saya mampu menyampaikan gagasan utama secara jelas?</li>
+<li>Apakah saya mampu mempertahankan alur ketika mengalami gangguan atau <em>blank</em>?</li>
+<li>Apakah saya dapat menjawab pertanyaan berdasarkan pemahaman yang benar?</li>
+<li>Apakah saya menggunakan catatan secara efektif tanpa terus-menerus membacanya?</li>
+<li>Apakah saya dapat menerima masukan dan menggunakannya untuk presentasi berikutnya?</li>
+</ol>
+<p><strong>c.</strong> Strategi saya tidak berlaku begitu saja dalam beberapa situasi:</p>
+<ol type="1">
+<li>Presentasi formal yang menuntut penguasaan materi mendalam: napas dan tiga poin utama tidak cukup; saya tetap harus menguasai substansi, data pendukung, dan kemungkinan pertanyaan.</li>
+<li>Ujian lisan: saya tidak bisa mengandalkan strategi mengarahkan diskusi atau mengajak orang lain berpendapat; saya dituntut menjawab berdasarkan pemahaman pribadi.</li>
+<li>Pertanyaan di luar pengetahuan saya: strategi komunikasi tidak dapat menggantikan pengetahuan. Saya bisa mengambil jeda, mengklarifikasi, dan mengakui keterbatasan, tetapi tidak boleh memaksakan jawaban yang belum tentu benar.</li>
+<li>Waktu yang sangat terbatas: saya perlu menyesuaikan agar tidak mengambil jeda terlalu lama atau melebar dari topik.</li>
+</ol>
+<p>Strategi komunikasi membantu saya mengelola penyampaian dan respons dalam situasi sulit, tetapi tetap harus didukung penguasaan materi, persiapan, dan pemahaman konteks.</p>
+<p><strong>d.</strong> Pada kesempatan berbicara berikutnya, saya akan berlatih presentasi dengan <strong>simulasi pertanyaan tak terduga</strong> sebelum tampil: menjelaskan materi dengan tiga sampai lima poin utama, lalu mencoba menjawab pertanyaan kritis yang mungkin diajukan audiens, sambil membiasakan diri mengambil jeda dan memahami pertanyaan sebelum menjawab. Latihan ini menggabungkan dua aspek yang perlu saya kembangkan, yaitu penguasaan materi dan pengelolaan kecemasan.</p>
+<p>Kesimpulannya, permasalahan utama saya bukan ketidakmampuan berkomunikasi, melainkan mengelola kemampuan yang sudah saya miliki dalam situasi yang lebih formal dan menekan. Saya tidak harus menghilangkan seluruh rasa gugup untuk menjadi pembicara yang baik; saya perlu tetap melanjutkan ketika gugup, mengakui keterbatasan, dan menggunakan masukan sebagai bahan evaluasi.</p>
+</section>
+<section id="ai013---fasilitator---penutup-sesi-lanjutan" class="level3">
+<h3 class="anchored" data-anchor-id="ai013---fasilitator---penutup-sesi-lanjutan">AI013 - Fasilitator - Penutup Sesi Lanjutan</h3>
+<p>Sesi lanjutan selesai. Jawaban U009–U013 dimasukkan ke laporan Sesi 1 sebagai tambahan atas transkrip U001–U008, dan bagian D diperbarui mengikuti bukti tersebut.</p>
+</section>
+</section>
 </section>
 <section id="d-hasil-evaluasi-dan-refleksi" class="level1">
 <h1>D) Hasil, Evaluasi, dan Refleksi</h1>
@@ -756,32 +845,39 @@ window.Quarto = {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Persepsi/kesimpulan SWOT</td>
-<td>Ekstroversi dikira jaminan kelancaran; kelemahan dianggap hambatan tak terkelola.</td>
-<td>Kelemahan dapat diatasi melalui instruksi taktis (<em>napas, 3 poin, jeda</em>) dan metrik latihan.</td>
-<td>U002, U007</td>
-<td>Laporan diri &amp; refleksi kritis setelah simulasi cermin.</td>
+<td>Tujuan dan indikator</td>
+<td>Tampil 1 jam “tidak terpatah-patah dan gugup” (U002).</td>
+<td>Tetap mampu melanjutkan walaupun gugup, dengan lima indikator yang dapat diamati: memulai tanpa menunda, poin runtut, jeda lalu lanjut saat <em>blank</em>, catatan sebagai alat bantu, mengakui hal yang belum dikuasai.</td>
+<td>U002, U010c</td>
+<td>Revisi target oleh mahasiswa; belum diuji dalam latihan terukur.</td>
 </tr>
 <tr class="even">
-<td>Attitude</td>
-<td>Kurang percaya diri, cemas timbul <em>blank</em>, dan menuntut penampilan sempurna.</td>
-<td>Menerima rasa gugup sebagai hal alami; berfokus mengelola kecemasan agar tugas selesai.</td>
-<td>U002, U006, U007</td>
-<td>Demonstrasi penyusunan pesan <em>self-talk</em> operasional.</td>
+<td>Persepsi/kesimpulan SWOT</td>
+<td>Ekstroversi dianggap modal yang otomatis membuat lancar.</td>
+<td>Komunikasi interpersonal dan berbicara di depan umum berkaitan tetapi berbeda; modal sosial tetap perlu ditopang struktur dan persiapan.</td>
+<td>U002, U010a, U013a</td>
+<td>Koreksi dugaan berdasarkan pengalaman memimpin doa di SMA.</td>
 </tr>
 <tr class="odd">
-<td>Knowledge</td>
-<td>Persiapan seadanya; belum memiliki strategi penyusunan materi &amp; penanganan kecemasan.</td>
-<td>Memahami regulasi emosi fisik, penyusunan 3 poin panduan, dan metrik evaluasi obrolan.</td>
-<td>U002, U006, U007</td>
-<td>Laporan pengetahuan taktis dan indikator terukur.</td>
+<td>Attitude</td>
+<td>Kurang percaya diri, cemas <em>blank</em>, menuntut penampilan tanpa gugup.</td>
+<td>Menerima gugup sebagai hal wajar; fokus pada kelanjutan pembicaraan dan peran moderator, bukan kesempurnaan.</td>
+<td>U006, U009, U010c, U011c</td>
+<td>Laporan diri dan respons batin dalam simulasi.</td>
 </tr>
 <tr class="even">
+<td>Knowledge</td>
+<td>Penyebab <em>blank</em> dianggap kecemasan; persiapan seadanya.</td>
+<td>Penyebab <em>blank</em> dinilai sebagai kombinasi kecemasan dan kesiapan materi yang saling memperkuat; strategi komunikasi tidak menggantikan penguasaan materi.</td>
+<td>U002, U010b, U013c</td>
+<td>Dugaan dengan ketidakpastian yang diakui (“belum bisa memastikan mana yang lebih besar”).</td>
+</tr>
+<tr class="odd">
 <td>Skill/kesiapan</td>
-<td>Keterampilan belum teruji; rentan terbata-bata saat berhadapan dengan audiens baru.</td>
-<td>Memiliki skrip <em>self-talk</em> operasional dan rencana latihan mandiri berdurasi 5–10 menit.</td>
-<td>U002, U006, U007</td>
-<td>Kesiapan simulasi/rencana aksi; skill fisik nyata membutuhkan rekaman latihan mandiri.</td>
+<td>Keterampilan belum teruji di depan audiens baru.</td>
+<td>Sudah tampil nyata dalam presentasi OptiSense di kelas besar WI2001 dan menerima kritik harga; strategi UTS-1 belum menjadi kebiasaan otomatis.</td>
+<td>U012</td>
+<td>Rekonstruksi dari ingatan; tidak ada rekaman, tanggal tidak dicatat.</td>
 </tr>
 </tbody>
 </table>
@@ -812,25 +908,57 @@ window.Quarto = {
 <td>Ep 1 (U003 / AI003)</td>
 <td>Dimas skeptis terhadap klaim motivasi tanpa metrik (AI002).</td>
 <td><em>“Menurut saya, pendekatan ini jauh lebih baik karena mulai dari hal kecil…”</em></td>
-<td><em>“Mungkin itu masuk akal untuk motivasi… Tapi bagaimana mengukurnya secara objektif?”</em></td>
-<td>Knowledge Awal: Fokus pada motivasi &amp; rasa nyaman internal.</td>
-<td>Mahasiswa menyadari pentingnya indikator kualitatif (U004).</td>
+<td><em>“Bagaimana kita bisa mengukur… secara objektif?”</em></td>
+<td>Klaim “jauh lebih baik” belum didukung bukti.</td>
+<td>Mahasiswa beralih ke ukuran kualitas obrolan (U004).</td>
 </tr>
 <tr class="even">
 <td>Ep 2 (U004 / AI004)</td>
 <td>Dimas membutuhkan batasan eksperimen dan efisiensi waktu (AI003).</td>
 <td><em>“Menurutku dapat diukur dengan kualitas obrolan yang terjalin…”</em></td>
-<td><em>“Sangat abstrak… Saya butuh parameter yang lebih konkrit (durasi/jumlah info).”</em></td>
-<td>Knowledge Reflektif: Menyadari gagasan kualitatif belum cukup untuk karakter analitis.</td>
-<td>Adaptasi Total: Menyusun gagasan berbasis metrik, data, dan struktur analitis (U005).</td>
+<td><em>“Masih terlalu abstrak… butuh parameter yang lebih konkrit.”</em></td>
+<td>Menyadari gagasan kualitatif belum cukup untuk karakter analitis.</td>
+<td>Menyusun gagasan berbasis indikator untuk audiens analitis (U005).</td>
 </tr>
 <tr class="odd">
 <td>Ep 3 (U006 / AI006)</td>
-<td>Uji Ulang Diri pada situasi bertekanan tinggi (jadwal padat &amp; orang baru).</td>
-<td>Formulasi <em>self-talk</em> taktis (<em>napas 3x, 3 poin utama, jeda sejenak jika blank</em>).</td>
-<td>Respons Diri: Kecemasan terkelola, fokus bergeser dari sempurna ke memandu diskusi.</td>
-<td>Attitude &amp; Skill: Mampu mengarahkan perilaku secara mandiri meski tetap merasa gugup.</td>
-<td>Penetapan 5 indikator evaluasi keberhasilan terukur (U006).</td>
+<td>Uji ulang pertama: jadwal padat dan peserta baru.</td>
+<td><em>Self-talk</em> taktis: napas tiga kali, tiga poin utama, jeda saat <em>blank</em>.</td>
+<td>Respons diri belum diamati pada sesi awal; yang tersedia rumusan pesan dan indikator.</td>
+<td>Arah pesan bergeser dari menuntut sempurna ke memandu diskusi.</td>
+<td>Lima indikator evaluasi (U006).</td>
+</tr>
+<tr class="even">
+<td>Ep 4 (U009 / AI008)</td>
+<td>Pesan awal U002 dibacakan ulang menjelang memandu diskusi.</td>
+<td><em>“Rasa gugup… bukan tanda kamu tidak mampu… itu modal.”</em></td>
+<td>Respons batin: sedikit lebih tenang, tetapi bingung saat <em>blank</em> karena tidak ada langkah konkret.</td>
+<td>Pesan motivasi tanpa langkah tidak menolong saat <em>blank</em>.</td>
+<td>Pesan perlu memuat strategi yang langsung dapat diterapkan.</td>
+</tr>
+<tr class="odd">
+<td>Ep 5 (U010 / AI009)</td>
+<td>Dugaan ekstroversi, penyebab <em>blank</em>, target tanpa gugup, dan catatan diperiksa.</td>
+<td>Pesan baru: tiga poin, jeda dan napas, lanjut dari bagian yang dipahami, akui pertanyaan yang belum dikuasai.</td>
+<td>Respons batin: lebih siap dibandingkan pesan U002; fokus pada proses.</td>
+<td>Target dan indikator direvisi; catatan dikurangi bertahap.</td>
+<td>Pesan baru menggantikan pesan U002.</td>
+</tr>
+<tr class="even">
+<td>Ep 6 (U011 / AI010)</td>
+<td>Uji ulang kedua: pertanyaan di luar penguasaan, peserta diam menatap.</td>
+<td>Dialog diri “tidak harus mengetahui semua jawaban” dan kalimat kepada peserta yang mengakui keterbatasan lalu membuka forum.</td>
+<td>Pesan baru dinilai belum cukup untuk pertanyaan di luar penguasaan.</td>
+<td>Pandangan tentang peran moderator berubah: menjaga diskusi tetap produktif, bukan pusat informasi.</td>
+<td>Langkah tambahan: akui keterbatasan, klarifikasi, ajak peserta lain.</td>
+</tr>
+<tr class="odd">
+<td>Ep 7 (U012 / AI011)</td>
+<td>Penerapan nyata: presentasi OptiSense di kelas besar WI2001.</td>
+<td>Presentasi <em>pitch deck</em> dan tanggapan atas kritik harga.</td>
+<td>Kritik “agak mahal” dari audiens; strategi UTS-1 tidak dipastikan dipakai secara sadar.</td>
+<td>Strategi belum menjadi kebiasaan; nilai produk perlu dijelaskan lebih jelas.</td>
+<td>Latihan berulang dan persiapan pertanyaan kritis (U013d).</td>
 </tr>
 </tbody>
 </table>
@@ -856,18 +984,25 @@ window.Quarto = {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Dialog Cermin (U003–U005)</td>
-<td>Menghargai pertanyaan kritis Dimas dan berusaha menjelaskan relevansi latihan.</td>
-<td>Dimas terbuka menjelaskan kebutuhannya akan efisiensi dan metrik terukur.</td>
-<td><strong>Awal:</strong> Sedang (skeptis).<br><strong>Akhir:</strong> Tinggi (bersedia memberi masukan parameter).</td>
-<td>Meningkatkan <em>Knowledge</em> mahasiswa bahwa lawan bicara analitis membutuhkan bukti konkret.</td>
+<td>Dialog cermin (U003–U005)</td>
+<td>Menjawab pertanyaan kritis Dimas dan mencoba menjelaskan relevansi latihan.</td>
+<td>Dimas menjelaskan kebutuhannya akan efisiensi dan parameter terukur (AI003–AI004).</td>
+<td>Dimas tetap skeptis tetapi memberi contoh parameter; belum ada kesepakatan eksperimen.</td>
+<td>Menambah <em>Knowledge</em> bahwa audiens analitis membutuhkan indikator konkret. Simulasi teks; tokoh fiktif.</td>
 </tr>
 <tr class="even">
-<td>Self-Talk Diri (U006)</td>
-<td>Pesan empati &amp; instruksi taktis kepada diri sendiri: <em>“Kamu tidak harus menjadi pembicara sempurna…”</em></td>
-<td>Diri merasa lebih tenang dan fokus pada langkah operasional.</td>
-<td><strong>Awal:</strong> Rendah (cemas/blank).<br><strong>Akhir:</strong> Tinggi (memiliki kendali dan kepastian aksi).</td>
-<td>Memperkuat <em>Attitude</em> (penerimaan emosi) dan <em>Skill</em> (regulasi diri instan).</td>
+<td>Pesan diri awal (U002 → U009)</td>
+<td>Validasi gugup dan pengingat modal sosial.</td>
+<td>Sedikit lebih tenang, tetapi tidak memberi pegangan saat <em>blank</em>.</td>
+<td>Rasa aman sementara; kepercayaan diri belum terbentuk.</td>
+<td>Pesan motivasi saja tidak cukup. Respons batin dilaporkan diri.</td>
+</tr>
+<tr class="odd">
+<td>Pesan diri baru (U010e, U011a)</td>
+<td>Menerima gugup, tiga poin, jeda, lanjut dari bagian yang dipahami, boleh mengakui keterbatasan.</td>
+<td>Lebih siap; fokus bergeser ke proses dan peran memandu.</td>
+<td>Tekanan berkurang karena tidak menuntut sempurna.</td>
+<td>Memperkuat <em>Attitude</em> dan <em>Skill</em> regulasi diri; efektivitas belum diuji di depan audiens.</td>
 </tr>
 </tbody>
 </table>
@@ -888,29 +1023,30 @@ window.Quarto = {
 <tbody>
 <tr class="odd">
 <td>Kendala baru atau peristiwa sejenis</td>
-<td>Situasi hipotetis: Diminta mewakili himpunan memandu diskusi bersama mahasiswa jurusan lain di tengah tenggat tugas kuliah yang sangat padat (U006).</td>
+<td>Uji ulang 1: memandu diskusi dengan mahasiswa jurusan lain di tengah tenggat padat (U006). Uji ulang 2: pertanyaan di luar penguasaan pada menit ketujuh dan peserta diam menatap (U011). Peristiwa nyata: presentasi OptiSense dan kritik harga (U012).</td>
 </tr>
 <tr class="even">
 <td>Respons awal dibanding uji ulang</td>
-<td><strong>Awal:</strong> Cemas, terbata-bata, dan mengalami <em>blank</em> karena menuntut kesempurnaan (U002).<br><strong>Uji Ulang:</strong> Melakukan napas dalam 3 kali, fokus pada 3 poin utama, dan mengambil jeda sejenak jika terbata-bata (U006).</td>
+<td><strong>Awal:</strong> pesan motivasi tanpa langkah; bingung saat <em>blank</em> (U002, U009).<br><strong>Uji ulang 1:</strong> napas, tiga poin, jeda (U006).<br><strong>Uji ulang 2:</strong> mengakui keterbatasan, menjawab dari yang dipahami, membuka forum (U011).</td>
 </tr>
 <tr class="odd">
 <td>Revisi rencana/dukungan</td>
-<td>Menyusun <em>self-talk</em> taktis berbasis instruksi kerja langsung dan menetapkan 5 indikator evaluasi terukur (U006).</td>
+<td>Pesan diri direvisi (U010e) lalu ditambah langkah untuk pertanyaan di luar penguasaan (U011c). Catatan dikurangi bertahap (U010d).</td>
 </tr>
 <tr class="even">
 <td>Indikator perbaikan</td>
-<td>Pengelolaan kecemasan (napas 3x), kelancaran (sampaikan 3 poin), penanganan hambatan (jeda &amp; lihat catatan), serta keterlibatan peserta (minimal 2 pertanyaan terbuka) (U006).</td>
+<td>Lima indikator U010c dan lima pertanyaan evaluasi U013b, dipakai sebagai alat evaluasi, bukan standar mutlak.</td>
 </tr>
 <tr class="odd">
 <td>Transfer dan keterbatasan</td>
-<td><strong>Diperagakan:</strong> Keberhasilan merumuskan strategi regulasi diri dan rencana evaluasi terstruktur.<br><strong>Batas:</strong> Praktik fisik nyata di depan audiens massa belum diuji secara langsung pada sesi ini.</td>
+<td><strong>Diperagakan:</strong> revisi pesan diri, dua uji ulang, dan satu penerapan nyata yang direkonstruksi.<br><strong>Batas:</strong> strategi tidak menggantikan penguasaan materi; tidak berlaku begitu saja untuk ujian lisan, presentasi formal yang menuntut substansi, atau waktu sangat terbatas (U013c). Presentasi OptiSense tidak direkam dan penggunaan strategi UTS-1 di sana tidak dapat dipastikan (U012).</td>
 </tr>
 </tbody>
 </table>
 </section>
 <section id="penilaian-enam-dimensi" class="level2">
 <h2 class="anchored" data-anchor-id="penilaian-enam-dimensi">Penilaian enam dimensi</h2>
+<p>Nilai resmi Sesi 1 sebelum revisi: 75/100 (ditetapkan dosen). Tabel berikut adalah usulan penilaian diri atas versi revisi; nilai akhir tetap ditetapkan dosen.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 21%">
@@ -930,52 +1066,52 @@ window.Quarto = {
 <tr class="odd">
 <td>Tujuan dan konteks</td>
 <td style="text-align: center;">4</td>
-<td><strong>U002:</strong> <em>“Tanda berhasil: dalam 1 tahun, saya tampil dalam minimal satu jam di depan audiens massa himpunan…”</em></td>
-<td>Menetapkan tujuan pengembangan diri yang spesifik, relevan, terukur, dan memiliki indikator waktu jernih.</td>
+<td><strong>U010c:</strong> <em>“Target yang lebih realistis adalah tetap mampu melanjutkan pembicaraan meskipun masih gugup.”</em></td>
+<td>Tujuan awal yang bertentangan dengan pelajaran sendiri direvisi dengan alasan, disertai lima indikator yang dapat diamati.</td>
 </tr>
 <tr class="even">
 <td>Persepsi dan validasi profil/status</td>
 <td style="text-align: center;">4</td>
-<td><strong>U002 &amp; U005:</strong> <em>“Dari pengalaman berdialog dengan Dimas, saya perlu menyesuaikan gaya komunikasi dengan menyampaikan gagasan secara lebih konkret…”</em></td>
-<td>Memahami profil diri secara kritis melalui SWOT/ASK, serta mampu membaca karakter Dimas yang analitis.</td>
+<td><strong>U010a–b:</strong> <em>“Saya belum bisa memastikan mana yang lebih besar pengaruhnya, tetapi cukup yakin keduanya saling memengaruhi.”</em></td>
+<td>Dugaan tentang ekstroversi dan penyebab <em>blank</em> diperiksa dengan bukti pengalaman dan ketidakpastian diakui.</td>
 </tr>
 <tr class="odd">
 <td>Pemilihan dan urutan repertoar</td>
 <td style="text-align: center;">4</td>
-<td><strong>U006:</strong> <em>“Jose, tarik napas dalam-dalam sebanyak tiga kali… Baca kembali tiga poin utama…”</em></td>
-<td>Urutan langkah komunikasi sangat logis: regulasi fisik, pengarahan fokus, dan penanganan instruksional saat <em>blank</em>.</td>
+<td><strong>U010e, U011c:</strong> jeda dan napas, tiga poin, lanjut dari bagian yang dipahami, lalu akui keterbatasan, klarifikasi, ajak peserta lain.</td>
+<td>Repertoar dipilih dan ditambah sesuai hambatan yang berbeda.</td>
 </tr>
 <tr class="even">
 <td>Eksekusi jelas, peduli dan konsisten</td>
-<td style="text-align: center;">4</td>
-<td><strong>U006:</strong> <em>“Kamu mungkin merasa gugup, tetapi kamu tetap bisa menjalankan tugasmu meskipun rasa gugup itu belum sepenuhnya hilang.”</em></td>
-<td>Pesan disampaikan secara tulus, empatik pada diri sendiri, lugas, dan operasional tanpa sekadar slogan motivasi.</td>
+<td style="text-align: center;">3</td>
+<td><strong>U011b:</strong> <em>“…saya belum memiliki informasi yang cukup untuk memberikan jawaban yang benar-benar tepat…”</em></td>
+<td>Pesan jelas, peduli, dan jujur; eksekusi nyata belum dapat dipastikan karena U012 tidak mengingat kalimat yang diucapkan.</td>
 </tr>
 <tr class="odd">
 <td>Evaluasi dan adaptasi</td>
 <td style="text-align: center;">4</td>
-<td><strong>U005 &amp; U006:</strong> <em>“Mengalihkan fokus dari keinginan untuk tampil sempurna menuju tujuan memandu diskusi…”</em></td>
-<td>Beradaptasi secara langsung dari pengalaman cermin pembanding untuk merevisi strategi komunikasi menjadi terstruktur.</td>
+<td><strong>U009, U011c, U012b:</strong> respons batin pesan awal, pesan baru dinilai belum cukup, strategi belum menjadi kebiasaan.</td>
+<td>Respons diri diperiksa setelah setiap versi pesan dan pendekatan diubah; penerapan nyata dievaluasi tanpa klaim berlebih.</td>
 </tr>
 <tr class="even">
 <td>Refleksi dan lesson learned</td>
 <td style="text-align: center;">4</td>
-<td><strong>U007 &amp; U008:</strong> <em>“Pelajaran terbesar dari sesi ini adalah bahwa saya tidak harus menunggu sampai rasa gugup hilang untuk mulai berbicara…”</em></td>
-<td>Merumuskan <em>lesson learned</em> tingkat tinggi tentang <em>self-leadership</em> dan menyusun rencana aksi mingguan yang terukur.</td>
+<td><strong>U013a–c:</strong> lima dugaan yang dikoreksi, batas metrik dari Dimas, empat situasi tempat strategi tidak berlaku.</td>
+<td>Membandingkan pesan awal, revisi, uji ulang, dan penerapan nyata, beserta batas transfer.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Nilai sesi:</strong> <strong>100.00</strong> (Usulan skor AI, memerlukan moderasi dosen). Rumus: <span class="math inline">\((24 / 24) \times 100 = 100.00\)</span>.</p>
+<p><strong>Usulan nilai sesi:</strong> 23/24 × 100 = 95,83 (penilaian diri; memerlukan penetapan dosen).</p>
 </section>
 <section id="refleksi-dan-lesson-learned-mahasiswa" class="level2">
 <h2 class="anchored" data-anchor-id="refleksi-dan-lesson-learned-mahasiswa">Refleksi dan lesson learned mahasiswa</h2>
 <ul>
-<li><strong>Dugaan yang dikoreksi:</strong> Awalnya menganggap ekstroversi sudah cukup untuk <em>public speaking</em> dan rasa gugup harus dihilangkan total sebelum berbicara. Terkoreksi bahwa rasa gugup adalah hal alami yang harus dikelola dengan instruksi taktis, serta lawan bicara analitis membutuhkan metrik terukur.</li>
-<li><strong>Stimulus efektif/tidak efektif:</strong> <em>Self-talk</em> berformat instruksi operasional spesifik (<em>napas 3x, baca 3 poin, jeda</em>) sangat efektif. Sekadar slogan motivasi (“kamu pasti bisa/harus percaya diri”) tidak efektif karena tidak memberi pegangan saat <em>blank</em>.</li>
-<li><strong>Pertumbuhan PASK/ASK diri:</strong> Sikap (<em>Attitude</em>) menjadi lebih adaptif dan menerima ketidaksempurnaan; Pengetahuan (<em>Knowledge</em>) bertambah mengenai pentingnya metrik dan struktur; Keterampilan (<em>Skill</em>) meningkat dalam regulasi diri instruksional.</li>
-<li><strong>Relasi:</strong> Penghormatan pada otonomi, waktu, dan kebutuhan efisiensi lawan bicara (seperti pada Dimas) membangun rasa dipercaya dan dihargai.</li>
-<li><strong>Preferensi, peran, budaya:</strong> Menyadari pentingnya fleksibilitas gaya komunikasi—beralih dari pendekatan relasional-kehangatan ke pendekatan analitis-metrik sesuai karakter audiens.</li>
-<li><strong>Pelajaran untuk situasi berikutnya:</strong> Persiapan 3 poin utama dan strategi jeda adalah kunci mengendalikan situasi bertekanan tinggi saat memandu acara atau berbicara di depan audiens baru.</li>
+<li><strong>Dugaan yang dikoreksi:</strong> ekstroversi tidak sama dengan siap berbicara di depan banyak orang; keberhasilan tidak berarti tanpa gugup; catatan adalah alat bantu yang dikurangi bertahap; <em>blank</em> bisa berasal dari kecemasan dan kesiapan materi sekaligus (U010, U013a).</li>
+<li><strong>Stimulus efektif/tidak efektif:</strong> pesan motivasi saja (U002) tidak menolong saat <em>blank</em> (U009). Pesan berisi langkah konkret (U010e) lebih membantu, tetapi perlu ditambah langkah untuk pertanyaan di luar penguasaan (U011c).</li>
+<li><strong>Pertumbuhan ASK diri:</strong> <em>Attitude</em> menerima gugup dan keterbatasan; <em>Knowledge</em> membedakan penyebab <em>blank</em> dan batas strategi; <em>Skill</em> masih perlu dilatih berulang karena belum otomatis saat presentasi nyata (U012b).</li>
+<li><strong>Relasi:</strong> pendekatan metrik cocok untuk audiens analitis seperti Dimas, tetapi untuk diri sendiri dipakai sebagai alat evaluasi, bukan standar mutlak (U013b).</li>
+<li><strong>Peran:</strong> moderator tidak harus menjadi pusat informasi, tetapi menjaga diskusi tetap produktif (U011c).</li>
+<li><strong>Pelajaran untuk situasi berikutnya:</strong> latihan dengan simulasi pertanyaan tak terduga untuk menggabungkan penguasaan materi dan pengelolaan kecemasan (U013d).</li>
 </ul>
 </section>
 <section id="tindak-lanjut-dan-batas-bukti" class="level2">
@@ -1003,15 +1139,31 @@ window.Quarto = {
 <tr class="odd">
 <td>Latihan memimpin diskusi mandiri (5–10 menit)</td>
 <td>Maximillian (Mahasiswa)</td>
-<td>Minggu ini (1 minggu)</td>
+<td>Rencana sejak Oktober 2026</td>
 <td>Alat rekaman (HP/laptop) &amp; lembar 3 poin utama</td>
-<td>Kelancaran penyampaian 3 poin utama, penanganan jeda/terbata, dan kejelasan 2 pertanyaan terbuka melalui evaluasi rekaman</td>
-<td>Rencana siap dieksekusi minggu ini</td>
+<td>Kelancaran tiga poin, penanganan jeda, kejelasan dua pertanyaan terbuka melalui rekaman</td>
+<td>Rencana; hasil latihan belum dilaporkan di sini</td>
+</tr>
+<tr class="even">
+<td>Presentasi <em>pitch deck</em> OptiSense (Minggu 13)</td>
+<td>Maximillian bersama tim</td>
+<td>Setelah UTS; tanggal tidak dicatat</td>
+<td>Struktur <em>pitch deck</em></td>
+<td>Respons audiens, termasuk kritik harga</td>
+<td>Terlaksana; direkonstruksi dari ingatan (U012)</td>
+</tr>
+<tr class="odd">
+<td>Latihan presentasi dengan simulasi pertanyaan tak terduga</td>
+<td>Maximillian (Mahasiswa)</td>
+<td>Sebelum kesempatan berbicara berikutnya</td>
+<td>Tiga sampai lima poin utama dan daftar pertanyaan kritis</td>
+<td>Lima pertanyaan evaluasi U013b</td>
+<td>Rencana</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Batas bukti:</strong> Hasil simulasi menunjukkan kesiapan perencanaan dan regulasi diri dalam bentuk teks (<em>self-talk</em>), namun eksekusi fisik langsung di depan audiens nyata dan rekaman mandiri masih harus dilakukan pada tahap tindak lanjut mingguan.</p>
-<p><strong>Konfirmasi akhir:</strong> U008 dan AI007 (Mahasiswa telah mengonfirmasi secara penuh identitas, tujuan, hasil simulasi, refleksi, dan rencana tindak lanjut pada tanggal 14 Oktober 2026).</p>
+<p><strong>Batas bukti:</strong> sesi awal dan sesi lanjutan adalah simulasi tertulis. Penerapan nyata hanya presentasi OptiSense yang direkonstruksi dari ingatan tanpa rekaman; laporan ini tidak membuktikan prosodi, bahasa tubuh, atau performa lisan di depan audiens.</p>
+<p><strong>Konfirmasi akhir:</strong> U008 dan AI007 (14 Oktober 2026) untuk sesi awal; jawaban sesi lanjutan U009–U013 diserahkan mahasiswa pada 17 Desember 2026.</p>
 </section>
 <section id="bobot-dan-nilai-akhir-uts" class="level2">
 <h2 class="anchored" data-anchor-id="bobot-dan-nilai-akhir-uts">Bobot dan nilai akhir UTS</h2>
